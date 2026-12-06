@@ -138,6 +138,8 @@ function renderFinance(){
  const colors=["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"];let cumulative=0;const gradient=f.map((v,i)=>{const start=cumulative;cumulative+=v.value/total*100;return colors[i]+" "+start+"% "+cumulative+"%";}).join(",");
  $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${gradient})"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${colors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
  $("#chart-own-revenue").innerHTML=moneyBarChart(intelligence.finance_2025.own_revenue.slice().sort((a,b)=>b.value-a.value));
+ const tax=intelligence.tax_resources_origin_2025.items,taxTotal=intelligence.tax_resources_origin_2025.total_tax_resources,taxColors=["#2f796e","#d9b77d","#b9c9bd"];let taxPos=0;const taxGradient=tax.map((v,i)=>{const start=taxPos;taxPos+=v.value/taxTotal*100;return taxColors[i]+" "+start+"% "+taxPos+"%";}).join(",");
+ $("#chart-tax-origin").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${taxGradient})"><div class="donut-hole"><strong>$8.714 M</strong><small>tributos 2025</small></div></div><div class="donut-legend">${tax.map((v,i)=>`<span><i style="background:${taxColors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M · ${pct(v.value/taxTotal*100)}</span>`).join("")}</div></div>`;
  renderBudgetExecution();
  const q=intelligence.finance_2026_q1_4;
  $("#finance-summary").innerHTML=[
