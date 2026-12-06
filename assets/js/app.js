@@ -1,15 +1,15 @@
 const MODULES = [
-{id:"territorio",name:"Territorio y suelo",icon:"⌖",description:"Barrios, sectores, parajes, usos del suelo, expansión y límites de referencia.",scope:["Unidades territoriales y delimitaciones documentadas","Ocupación y usos del suelo","Expansión urbana y rural","Conectividad territorial y distancias","Zonas de riesgo y restricciones ambientales"]},
-{id:"poblacion",name:"Población y hogares",icon:"◉",description:"Dinámica demográfica y condiciones agregadas, sin exponer personas ni hogares identificables.",scope:["Población por escala estadística disponible","Hogares y composición agregada","Estructura etaria y evolución","Indicadores sociales publicados","Brechas territoriales agregadas"]},
-{id:"infraestructura",name:"Infraestructura",icon:"⌁",description:"Redes, equipamientos, conectividad y estado de la infraestructura básica.",scope:["Agua, saneamiento, electricidad y gas","Caminos, calles y drenajes","Riego y canales","Conectividad digital","Espacios públicos y equipamientos"]},
-{id:"servicios",name:"Servicios y comercios",icon:"▦",description:"Oferta de servicios públicos, privados, profesionales y comerciales.",scope:["Salud, educación y transporte","Comercios y abastecimiento","Servicios profesionales y técnicos","Servicios municipales","Cobertura, horarios y accesibilidad"]},
-{id:"instituciones",name:"Instituciones y comunidad",icon:"⌂",description:"Organizaciones, redes comunitarias, capacidades y espacios de participación.",scope:["Instituciones educativas y sanitarias","Clubes, asociaciones y cooperativas","Organizaciones culturales y sociales","Organismos públicos","Redes de colaboración"]},
-{id:"economia",name:"Economía y producción",icon:"↗",description:"Actividad económica, producción regional, empleo y cadenas de valor.",scope:["Comercio y servicios","Chacras, cultivos y productores","Bodegas y agroindustria","Logística y proveedores","Empleo y capacidades productivas"]},
-{id:"movilidad",name:"Movilidad y conectividad",icon:"⇄",description:"Desplazamientos agregados, accesibilidad y vínculos entre sectores.",scope:["Transporte público y privado","Movilidad laboral y educativa agregada","Tránsito y cargas","Accesibilidad peatonal y ciclista","Conexiones entre parajes y centralidades"]},
-{id:"ambiente",name:"Ambiente y riesgos",icon:"♧",description:"Recursos naturales, calidad ambiental, amenazas y resiliencia territorial.",scope:["Agua, río y sistema de riego","Residuos y saneamiento ambiental","Arbolado y espacios verdes","Suelo, biodiversidad y aire","Amenazas, exposición y prevención"]},
-{id:"cultura",name:"Cultura y patrimonio",icon:"✧",description:"Memoria local, patrimonio, expresiones culturales, saberes y turismo.",scope:["Patrimonio material e inmaterial","Artistas, oficios y saberes","Historia y memoria territorial","Espacios y circuitos culturales","Turismo de naturaleza y cultura"]},
-{id:"proyectos",name:"Proyectos y obras",icon:"▤",description:"Iniciativas, obras, inversiones y acciones con seguimiento verificable.",scope:["Obras públicas y privadas publicadas","Proyectos comunitarios","Estado, etapa y responsables institucionales","Presupuesto y plazos cuando sean públicos","Resultados y evaluación"]},
-{id:"indicadores",name:"Indicadores y análisis",icon:"∿",description:"Indicadores trazables, comparaciones temporales y relaciones entre dimensiones.",scope:["Definición y fórmula de cada indicador","Fuente, período y escala","Series temporales comparables","Brechas y relaciones espaciales","Hipótesis y oportunidades por validar"]}
+{id:"territorio",name:"Territorio y suelo",icon:"⌖",status:"Cartografía oficial pendiente",description:"Barrios, sectores, parajes, usos del suelo, expansión y límites de referencia.",scope:["Unidades territoriales y delimitaciones documentadas","Ocupación y usos del suelo","Expansión urbana y rural","Conectividad territorial y distancias","Zonas de riesgo y restricciones ambientales"]},
+{id:"poblacion",name:"Población y hogares",icon:"◉",status:"Censo 2022 · cobertura parcial",description:"Dinámica demográfica y condiciones agregadas, sin exponer personas ni hogares identificables.",scope:["Población por escala estadística disponible","Hogares y composición agregada","Estructura etaria y evolución","Indicadores sociales publicados","Brechas territoriales agregadas"]},
+{id:"infraestructura",name:"Infraestructura",icon:"⌁",status:"Proyectos y obras · cobertura parcial",description:"Redes, equipamientos, conectividad y estado de la infraestructura básica.",scope:["Agua, saneamiento, electricidad y gas","Caminos, calles y drenajes","Riego y canales","Conectividad digital","Espacios públicos y equipamientos"]},
+{id:"servicios",name:"Servicios y comercios",icon:"▦",status:"Inventario local pendiente",description:"Oferta de servicios públicos, privados, profesionales y comerciales.",scope:["Salud, educación y transporte","Comercios y abastecimiento","Servicios profesionales y técnicos","Servicios municipales","Cobertura, horarios y accesibilidad"]},
+{id:"instituciones",name:"Instituciones y comunidad",icon:"⌂",status:"Inventario local pendiente",description:"Organizaciones, redes comunitarias, capacidades y espacios de participación.",scope:["Instituciones educativas y sanitarias","Clubes, asociaciones y cooperativas","Organizaciones culturales y sociales","Organismos públicos","Redes de colaboración"]},
+{id:"economia",name:"Economía y producción",icon:"↗",status:"Datos iniciales · cobertura parcial",description:"Actividad económica, producción regional, empleo y cadenas de valor.",scope:["Comercio y servicios","Chacras, cultivos y productores","Bodegas y agroindustria","Logística y proveedores","Empleo y capacidades productivas"]},
+{id:"movilidad",name:"Movilidad y conectividad",icon:"⇄",status:"Datos insuficientes",description:"Desplazamientos agregados, accesibilidad y vínculos entre sectores.",scope:["Transporte público y privado","Movilidad laboral y educativa agregada","Tránsito y cargas","Accesibilidad peatonal y ciclista","Conexiones entre parajes y centralidades"]},
+{id:"ambiente",name:"Ambiente y riesgos",icon:"♧",status:"Antecedentes identificados · actualización pendiente",description:"Recursos naturales, calidad ambiental, amenazas y resiliencia territorial.",scope:["Agua, río y sistema de riego","Residuos y saneamiento ambiental","Arbolado y espacios verdes","Suelo, biodiversidad y aire","Amenazas, exposición y prevención"]},
+{id:"cultura",name:"Cultura y patrimonio",icon:"✧",status:"Oferta inicial · relevamiento pendiente",description:"Memoria local, patrimonio, expresiones culturales, saberes y turismo.",scope:["Patrimonio material e inmaterial","Artistas, oficios y saberes","Historia y memoria territorial","Espacios y circuitos culturales","Turismo de naturaleza y cultura"]},
+{id:"proyectos",name:"Proyectos y obras",icon:"▤",status:"9 iniciativas + 11 renglones presupuestarios",description:"Iniciativas, obras, inversiones y acciones con seguimiento verificable.",scope:["Obras públicas y privadas publicadas","Proyectos comunitarios","Estado, etapa y responsables institucionales","Presupuesto y plazos cuando sean públicos","Resultados y evaluación"]},
+{id:"indicadores",name:"Indicadores y análisis",icon:"∿",status:"15 indicadores iniciales",description:"Indicadores trazables, comparaciones temporales y relaciones entre dimensiones.",scope:["Definición y fórmula de cada indicador","Fuente, período y escala","Series temporales comparables","Brechas y relaciones espaciales","Hipótesis y oportunidades por validar"]}
 ];
 const $ = (selector, root=document) => root.querySelector(selector);
 const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
@@ -21,7 +21,7 @@ const fmt = (n,d=0) => new Intl.NumberFormat("es-AR",{maximumFractionDigits:d}).
 const pct = n => (n>0?"+":"")+fmt(n,1)+"%";
 function renderModules(){
  domainList.innerHTML=MODULES.map(m=>`<button class="domain-link" data-module="${m.id}">${m.name}</button>`).join("");
- moduleGrid.innerHTML=MODULES.map((m,i)=>`<button class="module-card" data-module="${m.id}"><div class="module-top"><span class="module-icon">${m.icon}</span><span class="module-index">0${i+1}</span></div><h3>${m.name}</h3><p>${m.description}</p><span class="module-status">○ PENDIENTE DE RELEVAMIENTO</span></button>`).join("");
+ moduleGrid.innerHTML=MODULES.map((m,i)=>`<button class="module-card" data-module="${m.id}"><div class="module-top"><span class="module-icon">${m.icon}</span><span class="module-index">0${i+1}</span></div><h3>${m.name}</h3><p>${m.description}</p><span class="module-status">○ ${m.status||"PENDIENTE DE RELEVAMIENTO"}</span></button>`).join("");
 }
 function showView(name){
  views.forEach(v=>v.classList.toggle("active",v.id===`view-${name}`));
@@ -34,6 +34,7 @@ function showModule(id){
  $("#detail-kicker").textContent="DIMENSIÓN DE ANÁLISIS";
  $("#detail-title").textContent=m.name;$("#detail-description").textContent=m.description;
  $("#detail-content").innerHTML=`<h3>Qué vamos a conocer</h3><ul>${m.scope.map(item=>`<li>${item}</li>`).join("")}</ul><h3>Condiciones para incorporar información</h3><ul><li>Identificar fuente y fecha de referencia.</li><li>Definir escala geográfica y cobertura.</li><li>Registrar método y responsable de verificación.</li><li>Asignar nivel de acceso y revisar posibles datos personales.</li></ul>`;
+ $("#detail-aside").innerHTML=`<div class="panel-kicker">ESTADO DE INFORMACIÓN</div><div class="empty-state"><span>◉</span><strong>${m.status||"Pendiente de relevamiento"}</strong><p>La cobertura depende de las fuentes y registros actualmente incorporados.</p></div><div class="divider"></div><p class="small-note">Los datos disponibles se consultan en Análisis e informes, Inventario de datos y Fuentes y verificación.</p>`;
  showView("detalle");
 }
 function lineChart(series){
@@ -126,7 +127,8 @@ function renderFinance(){
  $("#finance-summary").innerHTML=[
   ["$"+fmt(q.transfers_total/1e9,2)+" mil millones","Transferencias provinciales","Enero–abril de 2026"],
   ["$"+fmt(q.own_revenue_total/1e9,2)+" mil millones","Recaudación municipal","Enero–abril de 2026"],
-  [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"]
+  [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"],
+  ["$"+fmt(intelligence.provincial_works_2026.total_budget_ars/1e9,2)+" mil M","Obras previstas","Presupuesto provincial 2026"]
  ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
 }
 
