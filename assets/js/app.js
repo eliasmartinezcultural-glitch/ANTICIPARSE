@@ -82,7 +82,14 @@ function renderOpportunities(){
  $("#opportunities-board").innerHTML=intelligence.opportunities.map((o,i)=>`<article class="panel opportunity-card"><div class="panel-kicker">HIPÓTESIS ${String(i+1).padStart(2,"0")} · ${o.priority.replaceAll("_"," ").toUpperCase()}</div><h3>${o.title}</h3><p><strong>Señal:</strong> ${o.signal}</p><p><strong>Necesidad:</strong> ${o.need}</p><p><strong>Posible respuesta:</strong> ${o.possible_response}</p><p><strong>Falta investigar:</strong> ${o.missing}</p><span class="status-pill">NO VALIDADA · REQUIERE INVESTIGACIÓN</span></article>`).join("");
 }
 
-function renderFinance(){
+
+function moneyBarChart(rows){
+ const W=760,rowH=39,H=rows.length*rowH+20,L=205,R=95,max=Math.max(...rows.map(r=>r.value));
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Recaudación propia municipal por concepto, año 2025">`;
+ rows.forEach((r,i)=>{const yy=8+i*rowH+5,w=r.value/max*420;svg+=`<text x="${L-10}" y="${yy+11}" text-anchor="end" font-size="11" fill="#536b63">${r.name}</text><rect x="${L}" y="${yy-3}" width="420" height="15" rx="4" fill="#f0f3f0"/><rect x="${L}" y="${yy-3}" width="${w}" height="15" rx="4" fill="#5e9581"/><text x="${L+420+10}" y="${yy+10}" font-size="10" fill="#536b63">${fmt(r.value/1e6,1)} M</text>`;});
+ svg+="</svg>";return svg;
+}
+\nfunction renderFinance(){
  const s=intelligence.employment_series;
  const W=760,H=250,L=54,R=18,T=18,B=38,lo=280,hi=380;
  const x=i=>L+i*(W-L-R)/(s.values.length-1),y=v=>H-B-(v-lo)*(H-T-B)/(hi-lo);
@@ -94,6 +101,7 @@ function renderFinance(){
  const f=intelligence.finance_2025.transfers,total=f.reduce((a,b)=>a+b.value,0),share=f[0].value/total*100;
  const colors=["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"];let cumulative=0;const gradient=f.map((v,i)=>{const start=cumulative;cumulative+=v.value/total*100;return colors[i]+" "+start+"% "+cumulative+"%";}).join(",");
  $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${gradient})"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${colors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
+ $("#chart-own-revenue").innerHTML=moneyBarChart(intelligence.finance_2025.own_revenue.slice().sort((a,b)=>b.value-a.value));
  const q=intelligence.finance_2026_q1_4;
  $("#finance-summary").innerHTML=[
   ["$"+fmt(q.transfers_total/1e9,2)+" mil millones","Transferencias provinciales","Enero–abril de 2026"],
