@@ -4,5 +4,5 @@
 @media(max-width:950px){.analysis-preview-grid{grid-template-columns:1fr 1fr}.analysis-kpis{grid-template-columns:repeat(2,1fr)}.analysis-grid{grid-template-columns:1fr}.chart-wide{grid-column:auto}}
 @media(max-width:650px){.analysis-preview-grid,.analysis-kpis,.conclusion-list,.projects-board,.opportunities-board{grid-template-columns:1fr}.report-link-panel{align-items:flex-start;flex-direction:column}.analysis-preview{min-height:0}.project-head{align-items:flex-start;flex-direction:column}.chart-panel{padding:16px}}
 
-.finance-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}.finance-summary .metric-card{min-height:112px}
+.finance-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.finance-summary .metric-card{min-height:112px}
 @media(max-width:760px){.finance-summary{grid-template-columns:1fr}}
