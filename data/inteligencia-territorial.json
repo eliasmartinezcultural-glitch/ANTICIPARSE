@@ -222,6 +222,42 @@
       "source_id": "ECONOMIA-NQN-MUNI-2026",
       "plain": "La ficha provincial registra $1.600 millones de recaudación municipal acumulada entre enero y abril de 2026.",
       "caution": "Cuatro meses; pesos nominales; revisar conceptos y criterios contables antes de calcular autonomía fiscal."
+    },
+    {
+      "id": "prov-transfers-2025",
+      "name": "Transferencias provinciales acumuladas",
+      "value": 9567613995,
+      "unit": "ARS nominales",
+      "period": "2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "formula": "Suma de cuatro componentes publicados",
+      "plain": "La ficha provincial informa transferencias por aproximadamente $9.568 millones durante 2025.",
+      "caution": "Pesos nominales; no es presupuesto total ni ejecución presupuestaria completa."
+    },
+    {
+      "id": "municipal-own-revenue-2025",
+      "name": "Recaudación propia municipal",
+      "value": 2734429148.7799997,
+      "unit": "ARS nominales",
+      "period": "2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "formula": "Suma de nueve conceptos publicados en el gráfico de recaudación 2025",
+      "plain": "La suma de los conceptos publicados de recaudación propia alcanza aproximadamente $2.734 millones en 2025.",
+      "caution": "Pesos nominales; revisar alcance contable y conceptos antes de usar como indicador de autonomía fiscal."
+    },
+    {
+      "id": "transfer-own-revenue-ratio-2025",
+      "name": "Relación transferencias provinciales / recaudación propia",
+      "value": 3.4989438286483714,
+      "unit": "veces",
+      "period": "2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "formula": "9.567.613.995 / 2.734.429.148,78",
+      "plain": "Las transferencias provinciales publicadas equivalen a unas 3,5 veces la recaudación propia publicada en 2025.",
+      "caution": "No es un índice definitivo de dependencia ni de autonomía fiscal: no incluye todo el presupuesto, financiamiento, gastos ni criterios contables."
     }
   ],
   "series": [
