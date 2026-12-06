@@ -44,7 +44,15 @@ Una ficha provincial municipal consigna 10.888 habitantes para el gobierno local
 
 **Lectura clara:** existe una cartera de iniciativas de distinto tipo y estado. No debe sumarse como si fueran servicios ya disponibles. SITCHA debe seguir cada proyecto por etapas: anuncio, financiamiento, licitación, adjudicación, inicio, avance, recepción, habilitación y operación.
 
-## 5. Oportunidades a investigar, no promesas
+## 5. Finanzas y empleo municipal: señales de gestión
+
+El informe provincial municipal de mayo de 2026 publica una serie de personal municipal: 357 empleados en enero de 2025, 341 en diciembre de 2025 y 312 en marzo de 2026. La variación entre enero de 2025 y marzo de 2026 es de aproximadamente -12,6%. Es personal municipal, no empleo total de la localidad. El documento también informa transferencias provinciales por $9.567,6 millones durante 2025 y recaudación propia aproximada de $2.734,4 millones, sumando los conceptos publicados. La relación aritmética entre ambas magnitudes es de unas 3,5 veces.
+
+Para enero–abril de 2026, la misma ficha informa $3.027,0 millones en transferencias provinciales y $1.600,8 millones en recaudación municipal. Son períodos parciales y montos nominales; no deben compararse directamente con el año completo 2025 ni usarse como medida concluyente de autonomía fiscal. Para un análisis presupuestario real se necesitan presupuesto vigente, ejecución por objeto y finalidad, deuda, transferencias, recursos propios y estados contables completos.
+
+**Lectura clara:** los datos permiten iniciar un análisis de estructura de ingresos y empleo municipal, pero todavía no permiten evaluar eficiencia, solvencia, calidad del gasto ni dependencia fiscal de manera integral.
+
+## 6. Oportunidades a investigar, no promesas
 
 1. **Servicios de reconversión y eficiencia frutícola.** La contracción de superficie y el peso provincial que conserva la localidad justifican investigar necesidades de riego, poda, renovación, sanidad, frío, logística, comercialización y asistencia técnica.
 2. **Activación de la sala de elaboración.** Puede convertirse en infraestructura para agregar valor, pero su potencial depende de habilitaciones, gestión, costos, capacidad, productos y demanda.
@@ -52,11 +60,11 @@ Una ficha provincial municipal consigna 10.888 habitantes para el gobierno local
 4. **Vinculación educación técnica–economía local.** La nueva EPET puede abrir oportunidades de formación, prácticas y proveedores; se necesita conocer matrícula, orientaciones y demanda de perfiles.
 5. **Economía cultural y turismo de cercanía.** La oferta publicada debe convertirse en inventario actualizado de prestadores, experiencias, accesibilidad, calendario y capacidad.
 
-## 6. Qué no sabemos todavía
+## 7. Qué no sabemos todavía
 
 No existe aún un inventario actual verificado de barrios y unidades territoriales; tampoco una cartografía de redes, un padrón actual de servicios, un censo de comercios y productores, series locales de empleo, datos de producción por hectárea, disponibilidad y consumo de agua por actividad, ni un seguimiento independiente de obras. Estas brechas limitan cualquier conclusión sobre cobertura, causalidad y viabilidad.
 
-## 7. Próximas investigaciones prioritarias
+## 8. Próximas investigaciones prioritarias
 
 1. Recuperar cartografía oficial y delimitar unidades territoriales.
 2. Descargar y procesar los cuadros del Censo 2022 por gobierno local, radios y fracciones con cuidado de escala.
@@ -68,7 +76,7 @@ No existe aún un inventario actual verificado de barrios y unidades territorial
 
 ## Fuentes principales
 
-- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
+- [Informe municipal San Patricio del Chañar — mayo 2026, Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/12774), finanzas y empleo municipal.\n- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
 - [Ficha municipal — Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/10803), población Censo 2022 y datos fiscales históricos.
 - [EPET 26 — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion).
 - [Sala de elaboración — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento).
