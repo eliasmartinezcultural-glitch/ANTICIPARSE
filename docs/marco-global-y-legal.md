@@ -52,7 +52,7 @@ Texto: https://www.argentina.gob.ar/normativa/nacional/265949/texto
 
 Marco específico para el libre acceso a información pública ambiental. Complementa el enfoque de Escazú. Verificar su aplicación y los canales correspondientes en cada jurisdicción.
 
-Referencia normativa: https://www.argentina.gob.ar/jefatura/turismo-y-ambiente/ambiente/articulacion-ambiental/normativa
+Texto legal: https://www.argentina.gob.ar/normativa/nacional/norma-91548/texto
 
 ## 5. Ley 25.326 — Protección de Datos Personales
 
