@@ -24,6 +24,7 @@
         <button class="nav-link" data-view="territorio"><span>⌖</span> Territorio y mapa</button>
         <button class="nav-link" data-view="datos"><span>▤</span> Inventario de datos</button>
         <button class="nav-link" data-view="analisis"><span>∿</span> Análisis e informes</button>
+        <button class="nav-link" data-view="laboratorio"><span>▥</span> Laboratorio económico</button>
         <button class="nav-link" data-view="anticipacion"><span>◉</span> Centro de anticipación</button>
         <button class="nav-link" data-view="oportunidades"><span>✳</span> Oportunidades</button>
         <button class="nav-link" data-view="proyectos"><span>↗</span> Proyectos y seguimiento</button>
@@ -127,6 +128,41 @@
         </tbody></table></div></div>
       </section>
 
+      <section class="page-view" id="view-laboratorio">
+        <div class="lab-hero">
+          <div class="lab-hero-copy">
+            <div class="eyebrow">SITCHA · INTELIGENCIA ECONÓMICA Y PRODUCTIVA</div>
+            <h1>Entender la economía.<br><em>Encontrar dónde actuar.</em></h1>
+            <p>Un laboratorio para cruzar producción, empleo municipal, finanzas públicas, infraestructura y capacidades locales. Cada lectura conserva su escala, período y limitaciones.</p>
+            <span id="lab-cutoff" class="anticipation-cutoff">Cargando corte de datos…</span>
+          </div>
+          <div class="lab-emblem" aria-hidden="true"><div class="lab-emblem-ring"></div><div class="lab-emblem-core">EC<br><small>INTEL</small></div><span class="lab-dot one"></span><span class="lab-dot two"></span><span class="lab-dot three"></span></div>
+        </div>
+        <div class="lab-rule"><strong>Lectura responsable</strong><span>Los datos fiscales son nominales; los presupuestos previstos no son ejecución; el empleo municipal no equivale al empleo local; los datos regionales no se atribuyen automáticamente al Chañar.</span></div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">PANEL DE CONTROL</div><h2>Indicadores clave</h2></div><span class="section-note">Datos publicados y cálculos derivados.</span></div>
+        <div class="lab-kpis" id="lab-kpis"><div class="panel empty-forecast">Cargando indicadores…</div></div>
+        <div class="lab-section-head"><div><div class="eyebrow">01 · PRODUCCIÓN</div><h2>Base frutícola y concentración regional</h2><p>Superficie registrada de frutas de pepita, sin confundir hectáreas con productividad o rentabilidad.</p></div></div>
+        <div class="lab-chart-grid">
+          <article class="panel lab-chart-card"><div class="lab-card-heading"><div><span class="panel-kicker">SERIE HISTÓRICA</span><h3>Superficie de pepita · Chañar</h3></div><span class="lab-unit">HECTÁREAS</span></div><div id="lab-pepita-chart" class="lab-chart"></div><p class="lab-source-note">SENASA · serie 2016–2025. La evolución describe superficie registrada, no explica causas.</p></article>
+          <article class="panel lab-chart-card"><div class="lab-card-heading"><div><span class="panel-kicker">CAPACIDAD LABORAL</span><h3>Personal municipal informado</h3></div><span class="lab-unit">PERSONAS</span></div><div id="lab-employment-chart" class="lab-chart"></div><p class="lab-source-note">Ministerio de Economía provincial · enero 2025 a marzo 2026. No representa el empleo total de la localidad.</p></article>
+        </div>
+        <div class="lab-section-head"><div><div class="eyebrow">02 · FINANZAS PÚBLICAS</div><h2>Flujos y ejecución</h2><p>Separación entre recursos propios, transferencias y ratios presupuestarios.</p></div></div>
+        <div class="lab-chart-grid">
+          <article class="panel lab-chart-card"><div class="lab-card-heading"><div><span class="panel-kicker">ENERO–ABRIL 2026</span><h3>Transferencias y recursos propios</h3></div><span class="lab-unit">MILLONES ARS</span></div><div id="lab-finance-chart" class="lab-chart"></div><p class="lab-source-note">Importes nominales de cuatro meses. No anualizar ni proyectar como tendencia.</p></article>
+          <article class="panel lab-chart-card"><div class="lab-card-heading"><div><span class="panel-kicker">EJERCICIO 2025</span><h3>Ratios de ejecución reportados</h3></div><span class="lab-unit">PORCENTAJE</span></div><div id="lab-budget-chart" class="lab-chart"></div><p class="lab-source-note">Los reportes de recursos y gastos tienen perímetros contables distintos.</p></article>
+        </div>
+        <div class="lab-section-head"><div><div class="eyebrow">03 · INVERSIÓN Y OBRA PÚBLICA</div><h2>Cartera provincial prevista</h2><p>Renglones del presupuesto provincial 2026 vinculados al municipio.</p></div></div>
+        <article class="panel lab-chart-card"><div class="lab-card-heading"><div><span class="panel-kicker">PRESUPUESTO PREVISTO · 2026</span><h3>Principales renglones por monto</h3></div><span class="lab-unit">MILLONES ARS</span></div><div id="lab-works-chart" class="lab-chart"></div><p class="lab-source-note">El monto previsto no prueba licitación, adjudicación, contratación, certificación ni ejecución.</p></article>
+        <div class="lab-section-head"><div><div class="eyebrow">04 · LECTURA ESTRATÉGICA</div><h2>Qué nos dicen los datos y qué no</h2><p>Interpretaciones iniciales con advertencias explícitas.</p></div></div>
+        <div class="lab-insights-grid" id="lab-insights"><div class="panel empty-forecast">Preparando lecturas…</div></div>
+        <div class="lab-section-head"><div><div class="eyebrow">05 · CAPACIDADES PRODUCTIVAS</div><h2>Viticultura, horticultura y agregado de valor</h2><p>Activos y capacidades que necesitan actualización de campo y contraste documental.</p></div></div>
+        <div class="lab-capacity-grid">
+          <article class="panel lab-capacity-card"><span class="panel-kicker">VITIVINICULTURA</span><h3>Dos cortes publicados, no una tendencia comparable</h3><div id="lab-viticulture"></div></article>
+          <article class="panel lab-capacity-card"><span class="panel-kicker">CHACRA MUNICIPAL</span><h3>Capacidad declarada y brechas de información</h3><div id="lab-farm"></div></article>
+        </div>
+        <div class="lab-export-row"><div><strong>Trabajar con los datos</strong><span>Descargá las series y los registros usados en este laboratorio para continuar el análisis.</span></div><button id="lab-export" class="primary-button">Exportar datos del laboratorio ↓</button></div>
+      </section>
+
       <section class="page-view" id="view-anticipacion">
         <div class="anticipation-hero">
           <div class="anticipation-hero-copy">
@@ -192,5 +228,6 @@
   </div>
   <script src="assets/js/app.js"></script>
   <script src="assets/js/anticipacion.js"></script>
+  <script src="assets/js/laboratorio.js"></script>
 </body>
 </html>
