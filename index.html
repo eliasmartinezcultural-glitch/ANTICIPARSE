@@ -24,6 +24,7 @@
         <button class="nav-link" data-view="territorio"><span>⌖</span> Territorio y mapa</button>
         <button class="nav-link" data-view="datos"><span>▤</span> Inventario de datos</button>
         <button class="nav-link" data-view="analisis"><span>∿</span> Análisis e informes</button>
+        <button class="nav-link" data-view="anticipacion"><span>◉</span> Centro de anticipación</button>
         <button class="nav-link" data-view="oportunidades"><span>✳</span> Oportunidades</button>
         <button class="nav-link" data-view="proyectos"><span>↗</span> Proyectos y seguimiento</button>
         <button class="nav-link" data-view="fuentes"><span>◷</span> Fuentes y verificación</button>
@@ -126,6 +127,34 @@
         </tbody></table></div></div>
       </section>
 
+      <section class="page-view" id="view-anticipacion">
+        <div class="anticipation-hero">
+          <div class="anticipation-hero-copy">
+            <div class="eyebrow">INTELIGENCIA ANTICIPATIVA · SITCHA</div>
+            <h1>Ver las señales.<br><em>Prepararse antes.</em></h1>
+            <p>Un centro de vigilancia documental que conecta cambios, proyectos, brechas de información y oportunidades. No adivina el futuro: identifica qué merece atención y qué evidencia falta.</p>
+            <span class="anticipation-cutoff" id="anticipation-cutoff">Cargando fecha de corte…</span>
+          </div>
+          <div class="anticipation-orbit" aria-hidden="true"><span class="orbit-ring ring-a"></span><span class="orbit-ring ring-b"></span><span class="orbit-ring ring-c"></span><span class="orbit-center">S</span><i class="orbit-node node-a"></i><i class="orbit-node node-b"></i><i class="orbit-node node-c"></i></div>
+        </div>
+        <div class="anticipation-principle"><strong>Regla de lectura</strong><span>Una señal no es una causa; una hipótesis no es una oportunidad validada; un anuncio no es una obra terminada. Cada conclusión conserva fuente, fecha, alcance y próximo paso de verificación.</span></div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">CAPACIDAD DE OBSERVACIÓN</div><h2>El conocimiento disponible</h2></div><span class="section-note">Cifras del repositorio, no indicadores del municipio.</span></div>
+        <div class="analysis-kpis" id="anticipation-kpis"><div class="panel empty-forecast">Cargando indicadores de la base…</div></div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">RADAR TERRITORIAL</div><h2>Señales que merecen atención</h2></div><span class="section-note">Hallazgos documentales y brechas de conocimiento.</span></div>
+        <div class="radar-grid" id="anticipation-signals"><div class="panel empty-forecast">Analizando señales registradas…</div></div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">AGENDA DE CONTROL</div><h2>Qué debemos verificar</h2></div><span class="section-note">Seguimiento documental de los proyectos registrados.</span></div>
+        <div class="panel agenda-panel"><div class="agenda-intro"><strong>Próximas verificaciones</strong><span>El estado se conserva tal como fue reportado por la fuente; no se actualiza automáticamente.</span></div><div id="anticipation-agenda"><div class="empty-forecast">Preparando agenda…</div></div></div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">MOTOR DE HIPÓTESIS</div><h2>Oportunidades para investigar</h2></div><span class="section-note" id="anticipation-results-count">Cargando hipótesis…</span></div>
+        <div class="anticipation-filters">
+          <input id="anticipation-search" type="search" placeholder="Buscar tema, señal o necesidad…" aria-label="Buscar hipótesis">
+          <select id="anticipation-priority" aria-label="Filtrar por prioridad"><option value="todas">Todas las prioridades</option><option value="alta">Prioridad alta</option><option value="media">Prioridad media</option></select>
+          <select id="anticipation-area" aria-label="Filtrar por área"><option value="todas">Todas las áreas</option><option>Producción</option><option>Infraestructura</option><option>Social</option><option>Gestión y datos</option><option>Cultura y turismo</option><option>Territorio</option></select>
+          <button class="text-button" data-anticipation-export>Exportar hipótesis CSV ↧</button>
+        </div>
+        <div class="forecast-grid" id="anticipation-opportunities"><div class="panel empty-forecast">Cargando hipótesis…</div></div>
+        <div class="panel anticipation-method"><div class="panel-kicker">LÍMITES DEL SISTEMA</div><h3>Anticipar no significa pronosticar sin evidencia</h3><p>Esta primera versión ordena señales publicadas y preguntas pendientes. Todavía no calcula probabilidades, no predice eventos y no reemplaza el trabajo de campo. Una fase posterior podrá incorporar series temporales, umbrales, escenarios y alertas automáticas, siempre que existan datos suficientes, reglas explicables y revisión humana.</p></div>
+      </section>
+
       <section class="page-view" id="view-oportunidades">
         <div class="detail-head"><div class="eyebrow">ANÁLISIS ESTRATÉGICO</div><h1>Oportunidades</h1><p>El sistema no adivina el futuro: detecta señales, conecta evidencia y propone preguntas que merecen ser investigadas.</p></div>
         <div class="opportunity-framework">
@@ -162,5 +191,6 @@
     </main>
   </div>
   <script src="assets/js/app.js"></script>
+  <script src="assets/js/anticipacion.js"></script>
 </body>
 </html>
