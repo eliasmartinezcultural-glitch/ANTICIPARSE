@@ -249,6 +249,39 @@
       "scope": "23 gobiernos locales; más de 47.000 consultas digitales agregadas en municipios conectados",
       "confidence": "media_alta_como_balance_oficial_provincial",
       "limitations": "Las 47.000 consultas corresponden al conjunto provincial conectado; no atribuirlas a San Patricio del Chañar."
+    },
+    {
+      "id": "NQN-GESTION-2025",
+      "name": "Informe de Gestión 2025 — Gobierno de Neuquén",
+      "institution": "Gobierno de la Provincia del Neuquén",
+      "date": "2025 (publicación consultada 2026)",
+      "url": "https://www.economianqn.gob.ar/contenido/file/12430",
+      "type": "informe_de_gestion",
+      "scope": "Acciones provinciales, obras, asistencia técnica y programas con referencias a la Región Vaca Muerta y San Patricio del Chañar",
+      "confidence": "media_alta_como_reporte_institucional",
+      "limitations": "Diferenciar datos provinciales, regionales y locales; los montos de inversión de obras pueden corresponder a cortes o alcances distintos."
+    },
+    {
+      "id": "ESTADISTICA-NQN-ESTIMATES-2010-25",
+      "name": "Metodología de estimaciones municipales de población 2010–2025",
+      "institution": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "date": "metodología histórica",
+      "url": "https://www.estadisticaneuquen.gob.ar/static/archivos/proyecciones/Metodologia_proyeccion.pdf",
+      "type": "metodologia_demografica",
+      "scope": "Estimaciones municipales por sexo y grupos de edad para municipios de primera categoría, incluido San Patricio del Chañar",
+      "confidence": "alta_como_documentacion_metodologica",
+      "limitations": "La metodología no reemplaza las tablas de resultados ni las cifras censales actualizadas."
+    },
+    {
+      "id": "ESTADISTICA-NQN-VISOR",
+      "name": "Visor de mapas estadísticos de Neuquén",
+      "institution": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "date": "consulta 2026-12-05",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/visor/",
+      "type": "visor_geoespacial_oficial",
+      "scope": "Capas de población, densidad, grupos etarios, viviendas y radios censales, según disponibilidad",
+      "confidence": "alta_como_portal_institucional",
+      "limitations": "Las capas deben descargarse y validarse con metadatos, escala, fecha, geometría y geografía aplicable."
     }
   ],
   "indicators": [
@@ -648,7 +681,21 @@
       "date": "2026-09-26",
       "area_m2": 4940,
       "source_id": "NQN-OBRA-EPET26-2026",
-      "next_check": "Certificación de avance actual, finalización, equipamiento y habilitación."
+      "next_check": "Certificación de avance actual, finalización, equipamiento y habilitación.",
+      "investment_context": [
+        {
+          "year": 2025,
+          "amount_ars": 11095471121,
+          "source_id": "NQN-GESTION-2025",
+          "note": "Inversión estimada informada en el Informe de Gestión 2025."
+        },
+        {
+          "year": 2026,
+          "amount_ars": 7157908864,
+          "source_id": "ECONOMIA-NQN-MUNI-2026",
+          "note": "Renglón de obra provincial prevista en el perfil municipal 2026; alcance y corte pueden diferir."
+        }
+      ]
     },
     {
       "id": "P-SALA-ALIMENTOS",
@@ -659,7 +706,15 @@
       "date": "2026-10-02",
       "area_m2": 190,
       "source_id": "NQN-OBRA-SALA-2026",
-      "next_check": "Avance actualizado, habilitación sanitaria, modelo de gestión, capacidad y usuarios."
+      "next_check": "Avance actualizado, habilitación sanitaria, modelo de gestión, capacidad y usuarios.",
+      "investment_context": [
+        {
+          "year": 2025,
+          "amount_ars": 140000000,
+          "source_id": "NQN-GESTION-2025",
+          "note": "Inversión informada para la primera etapa de 190 m²; no comparar con otros presupuestos sin revisar alcance."
+        }
+      ]
     },
     {
       "id": "P-CLOACAS-347",
@@ -750,6 +805,54 @@
       "date": "2025-03-17",
       "source_id": "NQN-CAMINO-VINO-2025",
       "next_check": "Verificar proyecto ejecutivo, puentes y obras hídricas, financiamiento, contratación, accesibilidad y apertura."
+    },
+    {
+      "id": "P-CPEM31-EXP",
+      "name": "Ampliación integral del CPEM N.º 31",
+      "stage": "finalizada_reportada",
+      "progress": 100,
+      "progress_note": "El Informe de Gestión 2025 informa la finalización de la ampliación integral",
+      "date": "2025",
+      "investment_context": [
+        {
+          "year": 2025,
+          "amount_ars": 410890818,
+          "source_id": "NQN-GESTION-2025",
+          "note": "Monto estimado informado en el reporte de gestión."
+        },
+        {
+          "year": 2026,
+          "amount_ars": 210000000,
+          "source_id": "ECONOMIA-NQN-MUNI-2026",
+          "note": "Existe otro renglón CPEM 31 en obras provinciales previstas 2026; verificar si es una intervención diferente."
+        }
+      ],
+      "source_id": "NQN-GESTION-2025",
+      "next_check": "Verificar acta de recepción y determinar si el renglón presupuestario 2026 corresponde a otra etapa o intervención."
+    },
+    {
+      "id": "P-PRIMARIA364",
+      "name": "Nuevo edificio de la Escuela Primaria N.º 364",
+      "stage": "ejecucion_reportada_2025_estado_actual_pendiente",
+      "progress": null,
+      "progress_note": "El Informe de Gestión 2025 la menciona en ejecución; el perfil municipal 2026 incluye otro renglón presupuestario para la escuela",
+      "date": "2025–2026",
+      "investment_context": [
+        {
+          "year": 2025,
+          "amount_ars": 2199711581,
+          "source_id": "NQN-GESTION-2025",
+          "note": "Inversión informada en el Informe de Gestión 2025."
+        },
+        {
+          "year": 2026,
+          "amount_ars": 156709481,
+          "source_id": "ECONOMIA-NQN-MUNI-2026",
+          "note": "Renglón de obra prevista en el perfil municipal 2026; alcance a reconciliar."
+        }
+      ],
+      "source_id": "NQN-GESTION-2025",
+      "next_check": "Verificar avance físico actual, contrato, certificaciones, presupuesto por etapa y puesta en servicio."
     }
   ],
   "opportunities": [
@@ -1082,6 +1185,26 @@
       "geography": "23 gobiernos locales neuquinos en conjunto",
       "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/02/268230-menos-papeles-mas-tramites-resueltos-municipios-neuquinos-avanzan-hacia-un-estado-conectado",
       "caution": "Dato provincial agregado; no corresponde al uso de SANPI ni al Chañar exclusivamente."
+    },
+    {
+      "id": "regional-technical-assistance-2025",
+      "name": "Asistencias técnicas a productores y bodegas",
+      "value": 50,
+      "unit": "asistencias aproximadas",
+      "period": "2025",
+      "geography": "Región Vaca Muerta",
+      "source_url": "https://www.economianqn.gob.ar/contenido/file/12430",
+      "caution": "Dato regional; incluye bodegas y productores avícolas, forrajeros, hongos comestibles y frutos secos. No es exclusivo de San Patricio del Chañar."
+    },
+    {
+      "id": "regional-finance-beneficiaries-2025",
+      "name": "Asistencia financiera a beneficiarios de sectores productivos",
+      "value": 107000000,
+      "unit": "ARS nominales",
+      "period": "2025",
+      "geography": "Región Vaca Muerta; 15 beneficiarios de sectores frutícola, vitivinícola y Oil & Gas",
+      "source_url": "https://www.economianqn.gob.ar/contenido/file/12430",
+      "caution": "Monto regional agregado; no asignar a la localidad ni a un único sector."
     }
   ],
   "asset_inventory": {
