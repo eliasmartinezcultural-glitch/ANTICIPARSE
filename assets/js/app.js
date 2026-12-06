@@ -75,6 +75,19 @@ function renderAnalysis(){
   ["Hay obras en etapas muy distintas","Algunas iniciativas están habilitadas o avanzadas; otras sólo tienen financiamiento o licitación convocada. No deben contarse como servicios disponibles.","Seguimiento de proyectos; verificar hitos y resultados."]
  ].map(c=>`<article class="panel conclusion-card"><h3>${c[0]}</h3><p>${c[1]}</p><small>${c[2]}</small></article>`).join("");
 }
+function renderDataTables(){
+ const indicatorRows=intelligence.indicators.map(i=>"<tr><td>"+i.name+"</td><td>"+fmt(i.value,1)+" "+i.unit+"</td><td>"+i.period+"</td><td>"+i.status.replaceAll("_"," ")+"</td><td>"+i.plain+"<br><small>"+i.caution+"</small></td></tr>").join("");
+ $("#indicator-table").innerHTML="<table><thead><tr><th>INDICADOR</th><th>VALOR</th><th>PERÍODO</th><th>TIPO</th><th>LECTURA</th></tr></thead><tbody>"+indicatorRows+"</tbody></table>";
+ const sourceRows=intelligence.sources.map(s=>"<tr><td>"+s.name+"</td><td>"+s.institution+"</td><td>"+s.date+"</td><td>"+s.scope+"</td><td><a href=\""+s.url+"\" target=\"_blank\" rel=\"noopener\">Abrir ↗</a></td></tr>").join("");
+ $("#source-catalog").innerHTML="<table><thead><tr><th>FUENTE</th><th>INSTITUCIÓN</th><th>FECHA</th><th>ALCANCE</th><th>ACCESO</th></tr></thead><tbody>"+sourceRows+"</tbody></table>";
+}
+function downloadCSV(kind){
+ let rows=[],filename="sitcha-export.csv";
+ if(kind==="indicators"){rows=[["id","indicador","valor","unidad","periodo","tipo","fuente","formula","lectura","advertencia"],...intelligence.indicators.map(i=>[i.id,i.name,i.value,i.unit,i.period,i.status,i.source_id,i.formula||"",i.plain,i.caution])];filename="sitcha-indicadores.csv";}
+ if(kind==="sources"){rows=[["id","fuente","institucion","fecha","tipo","alcance","url","limitaciones"],...intelligence.sources.map(s=>[s.id,s.name,s.institution,s.date,s.type,s.scope,s.url,s.limitations])];filename="sitcha-fuentes.csv";}
+ const csv=rows.map(row=>row.map(v=>"\""+String(v??"").replace(/"/g,"\"\"")+"\"").join(";")).join("\n");
+ const blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
+}
 function renderProjects(){
  const stageLabel={avance_reportado:"Avance reportado",obra_en_ejecucion_reportada:"En ejecución reportada",licitacion_convocada:"Licitación convocada",habilitada_reportada:"Habilitada reportada",financiamiento_aprobado_reportado:"Financiamiento reportado",adjudicada:"Adjudicada",obra_iniciada_reportada:"Inicio reportado"};
  $("#projects-board").innerHTML=intelligence.projects.map(p=>`<article class="panel project-card"><div class="project-head"><span class="panel-kicker">${p.date}</span><span class="status-pill">${stageLabel[p.stage]||p.stage}</span></div><h3>${p.name}</h3><p>${p.progress_note}</p>${p.progress!==null?`<div class="progress-track"><span style="width:${p.progress}%"></span></div>`: ""}<div class="project-next"><strong>Qué verificar:</strong> ${p.next_check}</div><a href="${intelligence.sources.find(s=>s.id===p.source_id).url}" target="_blank" rel="noopener">Fuente del registro ↗</a></article>`).join("");
@@ -113,11 +126,12 @@ function renderFinance(){
 }
 
 async function loadIntelligence(){
- try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();}
+ try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();renderDataTables();}
  catch(error){console.error(error);const el=$("#analysis-conclusions");if(el)el.innerHTML='<article class="panel conclusion-card"><h3>Base de datos no disponible</h3><p>Revisar la ruta data/inteligencia-territorial.json.</p></article>';}
 }
 renderModules();
 document.addEventListener("click",event=>{
+ const exportButton=event.target.closest("[data-export]");if(exportButton&&intelligence){downloadCSV(exportButton.dataset.export);return;}
  const moduleButton=event.target.closest("[data-module]");if(moduleButton){showModule(moduleButton.dataset.module);return;}
  const viewButton=event.target.closest("[data-view]");if(viewButton){showView(viewButton.dataset.view);return;}
 });
