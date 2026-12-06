@@ -1,0 +1,81 @@
+# Informe ejecutivo inicial — SITCHA
+
+**Corte de información:** 5 de diciembre de 2026  
+**Ámbito:** San Patricio del Chañar, Neuquén  
+**Estado:** diagnóstico exploratorio con fuentes públicas; no es un diagnóstico municipal oficial.
+
+## Resumen ejecutivo
+
+La evidencia disponible muestra un territorio con una base frutícola todavía relevante en la provincia, pero sometida a una reducción sostenida de superficie registrada. En paralelo, se informan inversiones y obras vinculadas con infraestructura habitacional, educación, producción alimentaria, salud y deporte. La oportunidad analítica está en entender si estas transformaciones se conectan entre sí y si las capacidades locales pueden aprovecharlas.
+
+## 1. Producción frutícola: contracción con peso territorial persistente
+
+El Anuario Estadístico 2025 de SENASA registra 2.141 hectáreas de frutas de pepita en San Patricio del Chañar: 1.351 ha de manzana y 790 ha de pera. En 2016 se registraban 2.620 ha. La diferencia es de 479 ha, una reducción del 18,3% en nueve años. Entre 2024 y 2025 la disminución fue de 68 ha (-3,1%).
+
+En el mismo período 2016–2025, la superficie provincial de pepita pasó de 5.959 a 4.583 ha (-23,1%). Por eso, aunque el Chañar perdió superficie en términos absolutos, su participación en el total provincial subió de aproximadamente 44,0% a 46,7%. En 2025 la localidad mantiene la mayor superficie entre las localidades neuquinas incluidas en el cuadro de SENASA.
+
+**Lectura clara:** la fruticultura local se achicó, pero el Chañar conserva un peso relativo muy importante dentro de Neuquén. La caída no demuestra por sí sola abandono, baja rentabilidad ni reemplazo por otra actividad. Para explicar las causas hacen falta datos de edad y estado de montes, rendimiento, costos, agua, empleo, tenencia y destino del suelo.
+
+## 2. Comparación territorial de la superficie de pepita
+
+| Localidad | 2016 (ha) | 2025 (ha) | Variación 2016–2025 |
+|---|---:|---:|---:|
+| San Patricio del Chañar | 2.620 | 2.141 | -18,3% |
+| Centenario | 1.238 | 784 | -36,7% |
+| Añelo | 730 | 717 | -1,8% |
+| Vista Alegre | 498 | 386 | -22,5% |
+| Neuquén (total) | 5.959 | 4.583 | -23,1% |
+
+Las localidades no tienen la misma escala productiva. La comparación sirve para ver tendencias relativas, no para equiparar sus estructuras económicas.
+
+## 3. Población y escala de demanda
+
+Una ficha provincial municipal consigna 10.888 habitantes para el gobierno local, según el Censo 2022. Esta cifra debe mantenerse asociada a su delimitación censal y no confundirse con la población total del departamento Añelo. Para planificación de servicios hacen falta, además, hogares, viviendas, estructura por edades, densidad, crecimiento por radios y distribución espacial.
+
+## 4. Infraestructura y proyectos informados
+
+- **Electricidad:** se informó la habilitación de suministro para 54 lotes de Costa Verde, Picada 3, con 1.070 metros de línea de media tensión y una subestación de 200 kVA. Es una habilitación reportada; falta medir conexiones efectivas y continuidad.
+- **Gas:** se informó financiamiento provincial para una red destinada a 347 lotes. Falta seguir transferencia, contratación, obra y conexiones.
+- **Cloacas:** la Licitación Pública 011/2026 contempla una red para 347 lotes, presupuesto oficial de $1.216.088.116,45 y plazo de 180 días. La apertura estaba prevista para el 16/12/2026. Al corte de este informe, es una licitación convocada, no una obra adjudicada ni terminada.
+- **EPET 26:** se informó más del 70% de avance del nuevo edificio de 4.940 m² en septiembre de 2026. Falta verificar avance posterior, equipamiento y puesta en servicio.
+- **Sala de elaboración:** se informó 42,5% de avance en octubre de 2026 para una primera etapa de 190 m². Falta conocer habilitación, gestión, capacidad y demanda real.
+- **Centro Deportivo Comunitario:** adjudicación reportada por $4.360.200.000, 1.500 m² y plazo de 365 días. Adjudicación no equivale a disponibilidad.
+- **Centro de Día:** inicio de obra reportado en julio de 2026, 75 m² y plazo anunciado de 180 días. Falta comprobar finalización y prestación efectiva.
+
+**Lectura clara:** existe una cartera de iniciativas de distinto tipo y estado. No debe sumarse como si fueran servicios ya disponibles. SITCHA debe seguir cada proyecto por etapas: anuncio, financiamiento, licitación, adjudicación, inicio, avance, recepción, habilitación y operación.
+
+## 5. Oportunidades a investigar, no promesas
+
+1. **Servicios de reconversión y eficiencia frutícola.** La contracción de superficie y el peso provincial que conserva la localidad justifican investigar necesidades de riego, poda, renovación, sanidad, frío, logística, comercialización y asistencia técnica.
+2. **Activación de la sala de elaboración.** Puede convertirse en infraestructura para agregar valor, pero su potencial depende de habilitaciones, gestión, costos, capacidad, productos y demanda.
+3. **Tablero de cobertura de servicios.** El cruce de proyectos de gas, cloacas y electricidad permite investigar si las obras acompañan la ocupación real de los sectores y qué brechas permanecen.
+4. **Vinculación educación técnica–economía local.** La nueva EPET puede abrir oportunidades de formación, prácticas y proveedores; se necesita conocer matrícula, orientaciones y demanda de perfiles.
+5. **Economía cultural y turismo de cercanía.** La oferta publicada debe convertirse en inventario actualizado de prestadores, experiencias, accesibilidad, calendario y capacidad.
+
+## 6. Qué no sabemos todavía
+
+No existe aún un inventario actual verificado de barrios y unidades territoriales; tampoco una cartografía de redes, un padrón actual de servicios, un censo de comercios y productores, series locales de empleo, datos de producción por hectárea, disponibilidad y consumo de agua por actividad, ni un seguimiento independiente de obras. Estas brechas limitan cualquier conclusión sobre cobertura, causalidad y viabilidad.
+
+## 7. Próximas investigaciones prioritarias
+
+1. Recuperar cartografía oficial y delimitar unidades territoriales.
+2. Descargar y procesar los cuadros del Censo 2022 por gobierno local, radios y fracciones con cuidado de escala.
+3. Completar la serie agrícola con superficie por especie, edad del monte, productores, establecimientos, empaque, frío y exportaciones.
+4. Construir el registro de obras con expedientes, presupuestos, hitos, certificados y estado.
+5. Georreferenciar servicios y equipamientos usando fuentes públicas verificables.
+6. Investigar agua, riego, suelo y riesgo hídrico antes de proponer expansión productiva o urbana.
+7. Identificar actores económicos e instituciones con fuentes públicas y validación directa autorizada.
+
+## Fuentes principales
+
+- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
+- [Ficha municipal — Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/10803), población Censo 2022 y datos fiscales históricos.
+- [EPET 26 — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion).
+- [Sala de elaboración — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento).
+- [Licitación red cloacal 347 lotes](https://sistemas.viviendaneuquen.gov.ar/site/web/site/detalle?id=295).
+- [Habilitación eléctrica Costa Verde](https://www.neuqueninforma.gob.ar/noticias/2026/09/07/263324-se-habilito-el-suministro-electrico-para-54-lotes-en-san-patricio-del-chanar).
+- [Financiamiento red de gas 347 lotes](https://www.neuqueninforma.gob.ar/noticias/2026/06/25/259663-la-provincia-financiara-la-red-de-gas-para-347-lotes-en-san-patricio-del-chanar).
+- [Centro Deportivo Comunitario — adjudicación](https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar).
+- [Centro de Día — inicio de obra](https://www.neuqueninforma.gob.ar/noticias/2026/07/20/260695-comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar).
+
+**Criterio editorial:** este informe distingue datos publicados, cálculos propios e hipótesis. No representa a la Municipalidad ni reemplaza estudios técnicos sectoriales.
