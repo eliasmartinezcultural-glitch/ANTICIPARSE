@@ -68,6 +68,7 @@ function renderAnalysis(){
  $("#chart-comparison").innerHTML=barChart(comps);\n renderFinance();
  $("#analysis-conclusions").innerHTML=[
   ["La producción frutícola se redujo","La superficie registrada pasó de 2.620 a 2.141 hectáreas entre 2016 y 2025. Son 479 hectáreas menos (-18,3%).","Dato publicado + cálculo propio."],
+  ["La horticultura tiene escala regional","Una publicación provincial informa 344 hectáreas para el cinturón verde ampliado que incluye Añelo, San Patricio del Chañar y Senillosa. No es una cifra exclusiva del Chañar.","Dato agregado regional; no asignar por localidad."],
   ["El Chañar mantiene un peso provincial alto","En 2025 concentra aproximadamente el 46,7% de la superficie de pepita registrada en Neuquén, aunque también perdió superficie.","Participación calculada sobre cuadros comparables de SENASA."],
   ["La caída local fue menor que la provincial","Entre 2016 y 2025, la reducción local fue de 18,3%; el total neuquino cayó 23,1%. Añelo casi se mantuvo (-1,8%), mientras Centenario cayó 36,7%.","Comparación de superficie; no implica igual estructura productiva."],
   ["Hay obras en etapas muy distintas","Algunas iniciativas están habilitadas o avanzadas; otras sólo tienen financiamiento o licitación convocada. No deben contarse como servicios disponibles.","Seguimiento de proyectos; verificar hitos y resultados."]
@@ -91,11 +92,12 @@ function renderFinance(){
  s.values.forEach((v,i)=>{svg+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="#3d8172"><title>${s.periods[i]}: ${v} empleados</title></circle>`;if(i%2===0||i===14)svg+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="10" fill="#82918b">${s.periods[i]}</text>`;});
  svg+="</svg>";$("#chart-employment").innerHTML=svg;
  const f=intelligence.finance_2025.transfers,total=f.reduce((a,b)=>a+b.value,0),share=f[0].value/total*100;
- $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(#2f796e 0 ${share}%,#d9b77d ${share}% ${share+f[3].value/total*100}%,#b9c9bd ${share+f[3].value/total*100}% 100%)"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"][i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
+ const colors=["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"];let cumulative=0;const gradient=f.map((v,i)=>{const start=cumulative;cumulative+=v.value/total*100;return colors[i]+" "+start+"% "+cumulative+"%";}).join(",");
+ $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${gradient})"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${colors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
  const q=intelligence.finance_2026_q1_4;
  $("#finance-summary").innerHTML=[
-  ["$"+fmt(q.transfers_total/1e9,2)+" mil M","Transferencias provinciales","Enero–abril de 2026"],
-  ["$"+fmt(q.own_revenue_total/1e9,2)+" mil M","Recaudación municipal","Enero–abril de 2026"],
+  ["$"+fmt(q.transfers_total/1e9,2)+" mil millones","Transferencias provinciales","Enero–abril de 2026"],
+  ["$"+fmt(q.own_revenue_total/1e9,2)+" mil millones","Recaudación municipal","Enero–abril de 2026"],
   [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"]
  ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
 }
