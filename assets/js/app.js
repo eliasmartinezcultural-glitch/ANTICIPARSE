@@ -93,6 +93,14 @@ function downloadCSV(kind){
  const csv=rows.map(row=>row.map(v=>"\""+String(v??"").replace(/"/g,"\"\"")+"\"").join(";")).join("\n");
  const blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
 }
+function renderBudgetExecution(){
+ const e=intelligence.budget_execution_2025.derived;
+ const rows=[{name:"Recursos percibidos / vigente",value:e.resource_collection_rate},{name:"Gasto devengado / vigente",value:e.expense_accrual_rate},{name:"Gasto pagado / devengado",value:e.payment_rate_on_accrued},{name:"Adeudado / devengado",value:e.owed_share_of_accrued}];
+ const W=760,rowH=43,H=rows.length*rowH+18,L=230;
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Ratios de ejecución presupuestaria municipal del ejercicio 2025">`;
+ rows.forEach((r,i)=>{const yy=8+i*rowH+6,w=r.value/100*420;svg+=`<text x="${L-12}" y="${yy+10}" text-anchor="end" font-size="11" fill="#536b63">${r.name}</text><rect x="${L}" y="${yy-3}" width="420" height="15" rx="4" fill="#f0f3f0"/><rect x="${L}" y="${yy-3}" width="${w}" height="15" rx="4" fill="#5e9581"/><text x="${L+432}" y="${yy+10}" font-size="11" fill="#536b63">${fmt(r.value,1)}%</text>`;});
+ svg+="</svg>";$("#chart-budget-execution").innerHTML=svg;
+}
 function renderProjects(){
  const stageLabel={avance_reportado:"Avance reportado",obra_en_ejecucion_reportada:"En ejecución reportada",licitacion_convocada:"Licitación convocada",habilitada_reportada:"Habilitada reportada",financiamiento_aprobado_reportado:"Financiamiento reportado",adjudicada:"Adjudicada",obra_iniciada_reportada:"Inicio reportado",proxima_inauguracion_reportada:"Próxima inauguración reportada",predio_destinado_proyecto_reportado:"Proyecto con predio destinado"};
  $("#projects-board").innerHTML=intelligence.projects.map(p=>`<article class="panel project-card"><div class="project-head"><span class="panel-kicker">${p.date}</span><span class="status-pill">${stageLabel[p.stage]||p.stage}</span></div><h3>${p.name}</h3><p>${p.progress_note}</p>${p.progress!==null?`<div class="progress-track"><span style="width:${p.progress}%"></span></div>`: ""}<div class="project-next"><strong>Qué verificar:</strong> ${p.next_check}</div><a href="${intelligence.sources.find(s=>s.id===p.source_id).url}" target="_blank" rel="noopener">Fuente del registro ↗</a></article>`).join("");
@@ -124,11 +132,14 @@ function renderFinance(){
  const colors=["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"];let cumulative=0;const gradient=f.map((v,i)=>{const start=cumulative;cumulative+=v.value/total*100;return colors[i]+" "+start+"% "+cumulative+"%";}).join(",");
  $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${gradient})"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${colors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
  $("#chart-own-revenue").innerHTML=moneyBarChart(intelligence.finance_2025.own_revenue.slice().sort((a,b)=>b.value-a.value));
+ renderBudgetExecution();
  const q=intelligence.finance_2026_q1_4;
  $("#finance-summary").innerHTML=[
   ["$"+fmt(q.transfers_total/1e9,2)+" mil millones","Transferencias provinciales","Enero–abril de 2026"],
   ["$"+fmt(q.own_revenue_total/1e9,2)+" mil millones","Recaudación municipal","Enero–abril de 2026"],
   [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"],
+  [pct(intelligence.budget_execution_2025.derived.expense_accrual_rate),"Gasto devengado","Sobre presupuesto vigente · 2025"],
+  [pct(intelligence.budget_execution_2025.derived.payment_rate_on_accrued),"Gasto pagado","Sobre gasto devengado · 2025"],
   ["$"+fmt(intelligence.provincial_works_2026.total_budget_ars/1e9,2)+" mil M","Obras previstas","Presupuesto provincial 2026"]
  ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
 }
