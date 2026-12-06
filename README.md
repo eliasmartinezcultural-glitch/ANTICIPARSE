@@ -21,6 +21,8 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Base territorial estructurada en JSON con fuentes, indicadores, series, proyectos y oportunidades.
 - Panel de análisis con gráficos históricos, comparaciones territoriales y lectura fiscal/empleo municipal.
 - Centro de anticipación con radar documental, agenda de verificación y filtros de hipótesis.
+- Laboratorio económico-productivo con series, empleo municipal, finanzas, presupuesto y cartera de obras previstas.
+- Validación automatizada de integridad y referencias de datos mediante GitHub Actions.
 - Informe ejecutivo inicial y documentación de arquitectura analítica.
 - Catálogo de 22 indicadores y variables territoriales.
 - Base inicial con 28 fuentes, 12 proyectos y 13 hipótesis de oportunidad, sujetas a revisión.
@@ -39,6 +41,10 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 4. Historial de cambios y verificación de campo.
 5. Diseño modular, interoperable y de bajo costo.
 6. La inteligencia artificial asiste; no sustituye evidencia ni decisión humana.
+
+## Validación automática
+
+Cada cambio en datos, el validador o su workflow ejecuta comprobaciones de sintaxis JavaScript, estructura de series, IDs únicos, referencias a fuentes y consistencia de totales presupuestarios. La validación no reemplaza la revisión de vigencia ni la lectura crítica de las fuentes.
 
 ## Uso y seguridad
 
