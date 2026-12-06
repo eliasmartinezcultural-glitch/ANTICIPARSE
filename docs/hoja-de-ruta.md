@@ -8,6 +8,8 @@
 - [x] Diccionario y plantillas de datos.
 - [ ] Revisión del modelo con necesidades reales del territorio.
 - [x] Incorporar Centro de anticipación con señales, agenda de verificación e hipótesis filtrables.
+- [x] Incorporar Laboratorio económico-productivo con gráficos, lecturas y exportación.
+- [x] Incorporar validación automática de estructura, referencias y consistencia de datos.
 - [ ] Corregir y auditar cifras visibles entre portada, base JSON e informes.
 - [ ] Definir acceso privado antes de incorporar documentación interna.
 - [ ] Validar visualización móvil y navegación completa.
