@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b35">
+  <meta name="description" content="SITCHA: Sistema de Inteligencia Territorial del Chañar. Información trazable para comprender el territorio y anticipar oportunidades.">
+  <title>SITCHA | Inteligencia Territorial del Chañar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#inicio" aria-label="SITCHA, inicio">
+        <span class="brand-mark">S</span>
+        <span><strong>SITCHA</strong><small>INTELIGENCIA TERRITORIAL</small></span>
+      </a>
+      <div class="side-label">PLATAFORMA</div>
+      <nav class="main-nav" aria-label="Navegación principal">
+        <button class="nav-link active" data-view="inicio"><span>⌂</span> Panorama general</button>
+        <button class="nav-link" data-view="territorio"><span>⌖</span> Territorio y mapa</button>
+        <button class="nav-link" data-view="datos"><span>▤</span> Inventario de datos</button>
+        <button class="nav-link" data-view="oportunidades"><span>✳</span> Oportunidades</button>
+        <button class="nav-link" data-view="proyectos"><span>↗</span> Proyectos y seguimiento</button>
+        <button class="nav-link" data-view="fuentes"><span>◷</span> Fuentes y verificación</button>
+      </nav>
+      <div class="side-label side-label-bottom">ÁREAS DE CONOCIMIENTO</div>
+      <div class="domain-list" id="domain-list"></div>
+      <div class="sidebar-foot">
+        <span class="status-dot"></span>
+        <span>Arquitectura fundacional</span>
+        <small>Versión 0.1 · 2026</small>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobile-menu" aria-label="Abrir menú">☰</button>
+        <div class="breadcrumb">UNIVERSO OCARINA <span>/</span> SITCHA</div>
+        <div class="topbar-right"><span class="live-indicator"></span><span>ENTORNO DE DESARROLLO</span></div>
+      </header>
+
+      <section class="page-view active" id="view-inicio">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> SISTEMA DE INTELIGENCIA TERRITORIAL</div>
+            <h1>Conocer el territorio.<br><em>Anticipar el futuro.</em></h1>
+            <p>Una plataforma para reunir evidencia, comprender cómo funciona San Patricio del Chañar y descubrir oportunidades de desarrollo que todavía no están a la vista.</p>
+            <div class="hero-meta"><span class="hero-chip">SAN PATRICIO DEL CHAÑAR</span><span>NEUQUÉN · PATAGONIA ARGENTINA</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div>
+            <div class="orbit-core"><span>S</span></div>
+            <span class="orbit-point point-a"></span><span class="orbit-point point-b"></span><span class="orbit-point point-c"></span>
+            <div class="art-caption">TERRITORIO · DATOS · DECISIONES</div>
+          </div>
+        </div>
+
+        <div class="notice-bar"><span class="notice-icon">i</span><div><strong>Transparencia de datos</strong><span>Esta es la estructura inicial. Todavía no se incorporaron relevamientos locales verificados ni indicadores estadísticos.</span></div><span class="notice-tag">SIN DATOS CARGADOS</span></div>
+
+        <div class="section-heading"><div><div class="eyebrow">ESTADO DEL CONOCIMIENTO</div><h2>El territorio, en perspectiva</h2></div><span class="section-note">Los indicadores aparecerán cuando exista evidencia.</span></div>
+        <div class="metrics-grid">
+          <article class="metric-card"><span class="metric-label">REGISTROS VERIFICADOS</span><strong>—</strong><small>Sin relevamiento incorporado</small><span class="metric-symbol">▤</span></article>
+          <article class="metric-card"><span class="metric-label">UNIDADES TERRITORIALES</span><strong>—</strong><small>Delimitación pendiente</small><span class="metric-symbol">⌖</span></article>
+          <article class="metric-card"><span class="metric-label">FUENTES DOCUMENTALES</span><strong>—</strong><small>Catálogo por construir</small><span class="metric-symbol">◷</span></article>
+          <article class="metric-card"><span class="metric-label">OPORTUNIDADES VALIDADAS</span><strong>—</strong><small>Requieren análisis y evidencia</small><span class="metric-symbol">✳</span></article>
+        </div>
+
+        <div class="section-heading modules-heading"><div><div class="eyebrow">ESTRUCTURA DE ANÁLISIS</div><h2>Once dimensiones conectadas</h2></div><span class="section-note">Seleccioná un área para explorar su alcance.</span></div>
+        <div class="module-grid" id="module-grid"></div>
+
+        <div class="bottom-grid">
+          <article class="panel principle-panel"><div class="panel-kicker">MÉTODO SITCHA</div><h3>De la información a la decisión.</h3><p>Un registro no se convierte automáticamente en una conclusión. Cada hallazgo debe mostrar de dónde viene, cuándo se verificó, qué falta saber y cuánta confianza merece.</p><div class="method-steps"><span>01 · REUNIR</span><b>→</b><span>02 · CONTRASTAR</span><b>→</b><span>03 · INTERPRETAR</span><b>→</b><span>04 · ACTUAR</span></div></article>
+          <article class="panel opportunity-panel"><div class="panel-kicker">MOTOR DE OPORTUNIDADES</div><div class="opportunity-icon">✳</div><h3>Buscar relaciones que otros datos esconden.</h3><p>La oportunidad aparece al cruzar necesidades, recursos, capacidades y tendencias. Primero evidencia; después hipótesis.</p><button class="text-button" data-view="oportunidades">Explorar metodología <span>→</span></button></article>
+        </div>
+        <footer class="site-footer"><span>SITCHA · SISTEMA DE INTELIGENCIA TERRITORIAL DEL CHAÑAR</span><span>Un desarrollo tecnológico de <strong>Universo Ocarina — Elías Martínez</strong></span></footer>
+      </section>
+
+      <section class="page-view" id="view-detalle">
+        <button class="back-link" id="back-home">← Volver al panorama</button>
+        <div class="detail-head"><div class="eyebrow" id="detail-kicker">DIMENSIÓN TERRITORIAL</div><h1 id="detail-title">Territorio</h1><p id="detail-description"></p></div>
+        <div class="detail-layout"><article class="panel detail-main"><div class="panel-kicker">ALCANCE DEL MÓDULO</div><div id="detail-content"></div></article><aside class="panel detail-aside"><div class="panel-kicker">ESTADO DE INFORMACIÓN</div><div class="empty-state"><span>—</span><strong>Sin registros verificados</strong><p>Este módulo está preparado para recibir información documentada.</p></div><div class="divider"></div><p class="small-note">No se muestran datos simulados como si fueran datos reales.</p></aside></div>
+      </section>
+
+      <section class="page-view" id="view-territorio">
+        <div class="detail-head"><div class="eyebrow">LECTURA ESPACIAL</div><h1>Territorio y mapa</h1><p>La dimensión geográfica será el soporte para relacionar barrios, parajes, infraestructura, servicios y actividad productiva.</p></div>
+        <div class="panel map-panel"><div class="map-placeholder"><div class="map-grid"></div><div class="map-crosshair">⌖</div><div class="map-message"><strong>Cartografía en preparación</strong><span>No se incorporó todavía una capa geográfica validada.</span></div></div><div class="map-legend"><span><i class="legend-dot"></i> Capas pendientes de incorporar</span><span>Formato previsto: GeoJSON / GeoPackage</span></div></div>
+        <div class="panel info-panel"><strong>Próximo paso técnico</strong><p>Definir unidades de análisis y límites de referencia con cartografía oficial. No dibujar límites administrativos ni barrios por aproximación visual.</p></div>
+      </section>
+
+      <section class="page-view" id="view-datos">
+        <div class="detail-head"><div class="eyebrow">BASE MAESTRA</div><h1>Inventario de datos</h1><p>El registro central permitirá saber qué conocemos, qué falta relevar y qué información necesita actualización.</p></div>
+        <div class="panel"><div class="table-toolbar"><div><strong>Esquema de registro</strong><span>Plantillas disponibles en el repositorio</span></div><span class="status-pill">ESTRUCTURA DEFINIDA</span></div><div class="table-wrap"><table><thead><tr><th>CAMPO</th><th>PROPÓSITO</th><th>REGLA</th></tr></thead><tbody>
+          <tr><td>record_id</td><td>Identificador único</td><td>No reutilizable</td></tr><tr><td>category</td><td>Dimensión temática</td><td>Catálogo controlado</td></tr><tr><td>name / description</td><td>Identificación del registro</td><td>Texto claro y verificable</td></tr><tr><td>source_id</td><td>Procedencia de la información</td><td>Fuente documentada</td></tr><tr><td>observed_at</td><td>Fecha del dato</td><td>Formato ISO 8601</td></tr><tr><td>verified_at</td><td>Última comprobación</td><td>No confundir con fecha de carga</td></tr><tr><td>validation_status</td><td>Calidad y revisión</td><td>Estado obligatorio</td></tr><tr><td>access_level</td><td>Permiso de consulta</td><td>Privacidad por defecto</td></tr>
+        </tbody></table></div></div>
+      </section>
+
+      <section class="page-view" id="view-oportunidades">
+        <div class="detail-head"><div class="eyebrow">ANÁLISIS ESTRATÉGICO</div><h1>Oportunidades</h1><p>El sistema no adivina el futuro: detecta señales, conecta evidencia y propone preguntas que merecen ser investigadas.</p></div>
+        <div class="opportunity-framework">
+          <article class="panel"><span class="framework-number">01</span><h3>Necesidad</h3><p>¿Qué problema, brecha o demanda está documentada?</p></article><article class="panel"><span class="framework-number">02</span><h3>Recurso</h3><p>¿Qué capacidades, activos o infraestructura existen?</p></article><article class="panel"><span class="framework-number">03</span><h3>Relación</h3><p>¿Qué conexión entre datos revela una posibilidad?</p></article><article class="panel"><span class="framework-number">04</span><h3>Viabilidad</h3><p>¿Qué actores, costos, riesgos y permisos intervienen?</p></article>
+        </div>
+        <div class="panel info-panel"><strong>Regla de publicación</strong><p>Una oportunidad sólo podrá presentarse como hallazgo validado si tiene evidencia suficiente, fuentes identificadas, fecha de análisis, limitaciones explícitas y revisión humana. Las hipótesis se etiquetarán como hipótesis.</p></div>
+      </section>
+
+      <section class="page-view" id="view-proyectos">
+        <div class="detail-head"><div class="eyebrow">DE LA EVIDENCIA A LA ACCIÓN</div><h1>Proyectos y seguimiento</h1><p>Espacio para convertir diagnósticos en iniciativas concretas, con responsables, etapas, recursos y resultados observables.</p></div>
+        <div class="panel empty-large"><span>↗</span><h3>Tablero de proyectos preparado</h3><p>Se habilitará cuando exista una primera cartera de iniciativas documentadas.</p><small>Sin proyectos cargados.</small></div>
+      </section>
+
+      <section class="page-view" id="view-fuentes">
+        <div class="detail-head"><div class="eyebrow">CONFIANZA Y TRAZABILIDAD</div><h1>Fuentes y verificación</h1><p>La calidad del sistema depende de conocer el origen de cada dato y sus límites.</p></div>
+        <div class="source-grid"><article class="panel"><div class="source-type">ESTADÍSTICA OFICIAL</div><h3>INDEC</h3><p>Censos, población y hogares, con escala geográfica y metodología documentadas.</p><a href="https://www.indec.gob.ar/" target="_blank" rel="noopener">Consultar fuente ↗</a></article><article class="panel"><div class="source-type">INFORMACIÓN PROVINCIAL</div><h3>Estadística Neuquén</h3><p>Indicadores y publicaciones provinciales. Verificar período y nivel de desagregación.</p><a href="https://www.estadisticaneuquen.gob.ar/" target="_blank" rel="noopener">Consultar fuente ↗</a></article><article class="panel"><div class="source-type">CARTOGRAFÍA</div><h3>Instituto Geográfico Nacional</h3><p>Información geoespacial oficial y referencias cartográficas.</p><a href="https://www.ign.gob.ar/" target="_blank" rel="noopener">Consultar fuente ↗</a></article><article class="panel"><div class="source-type">DATOS ABIERTOS</div><h3>Datos Argentina</h3><p>Catálogo nacional de conjuntos de datos públicos.</p><a href="https://datos.gob.ar/" target="_blank" rel="noopener">Consultar fuente ↗</a></article><article class="panel"><div class="source-type">CARTOGRAFÍA COLABORATIVA</div><h3>OpenStreetMap</h3><p>Referencia comunitaria útil para exploración; validar antes de usar como fuente oficial.</p><a href="https://www.openstreetmap.org/" target="_blank" rel="noopener">Consultar fuente ↗</a></article><article class="panel"><div class="source-type">PLANIFICACIÓN</div><h3>COPADE Neuquén</h3><p>Estudios, planes y documentos de desarrollo territorial.</p><a href="https://www.copade.gob.ar/" target="_blank" rel="noopener">Consultar fuente ↗</a></article></div>
+        <div class="panel info-panel"><strong>Importante</strong><p>La presencia de una institución en este catálogo no implica que se haya descargado, procesado o validado información de ella. Cada conjunto de datos deberá registrarse individualmente.</p></div>
+      </section>
+    </main>
+  </div>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

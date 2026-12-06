@@ -1,0 +1,13 @@
+[
+  {"id":"territorio","name":"Territorio y suelo","group":"espacial","priority":"fundacional"},
+  {"id":"poblacion","name":"Población y hogares","group":"social","priority":"alta"},
+  {"id":"infraestructura","name":"Infraestructura","group":"servicios-basicos","priority":"alta"},
+  {"id":"servicios","name":"Servicios y comercios","group":"economia-local","priority":"alta"},
+  {"id":"instituciones","name":"Instituciones y comunidad","group":"social","priority":"alta"},
+  {"id":"economia","name":"Economía y producción","group":"productivo","priority":"alta"},
+  {"id":"movilidad","name":"Movilidad y conectividad","group":"espacial","priority":"media"},
+  {"id":"ambiente","name":"Ambiente y riesgos","group":"ambiental","priority":"alta"},
+  {"id":"cultura","name":"Cultura y patrimonio","group":"cultural","priority":"media"},
+  {"id":"proyectos","name":"Proyectos y obras","group":"gestion","priority":"alta"},
+  {"id":"indicadores","name":"Indicadores y análisis","group":"analitica","priority":"fundacional"}
+]
