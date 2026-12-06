@@ -70,7 +70,15 @@ En materia habitacional, una comunicación provincial del 24/11/2026 informó un
 
 Como contexto productivo regional, el Informe de Gestión 2025 registra cerca de 50 asistencias técnicas a bodegas y productores de la Región Vaca Muerta, y unos $107 millones de asistencia financiera a 15 beneficiarios de sectores frutícola, vitivinícola y Oil & Gas. Son cifras regionales, no exclusivas de San Patricio del Chañar. El Ministerio de Economía informa además 344 hectáreas hortícolas para el cinturón verde ampliado y ciudades aledañas que incluyen Añelo, San Patricio del Chañar y Senillosa. La cifra no debe atribuirse exclusivamente al Chañar.
 
-## 7. Viticultura y turismo: polo local, datos que deben reconciliarse
+## 7. Chacra municipal, patrimonio natural e historia
+
+El portal municipal describe la Chacra Municipal Valles del Chañar con 10 hectáreas, 40 familias productoras, 27 invernaderos, canales de riego, bombas y un tinglado de acopio. También señala horticultura durante las cuatro estaciones. Son declaraciones institucionales sin fecha de actualización visible: no deben tratarse como un padrón vigente. Faltan unidades productivas activas, cultivos y volúmenes por temporada, rendimientos, pérdidas, agua utilizada, costos, capacidad de almacenamiento y canales de venta.
+
+El mismo portal informa que el Dique Compensador fue declarado Área Natural Protegida Municipal en octubre de 2006. La investigación debe recuperar la norma, el polígono, la autoridad de aplicación, el plan de manejo, usos permitidos y monitoreo ambiental.
+
+La reseña histórica municipal presenta antecedentes de la Colonia Tratayén, el paraje El Chañar, la familia Gasparri y la creación de la localidad en 1973. La cronología debe contrastarse con documentos primarios, archivos y testimonios.
+
+## 8. Viticultura y turismo: polo local, datos que deben reconciliarse
 
 Las publicaciones provinciales confirman el peso del corredor vitivinícola y del enoturismo en San Patricio del Chañar. Sin embargo, las cifras sectoriales no forman todavía una serie comparable: una nota del 19/02/2025 informa 1.792 hectáreas de vides en producción y 11 bodegas (8 exportadoras); otra del 13/02/2026 informa 1.500 hectáreas de uva para vino, 13 bodegas y 20 elaboradores activos de vino casero y artesanal. La publicación de 2026 señala que el 90% de la superficie provincial se concentra en el departamento Añelo, que comprende Añelo y San Patricio del Chañar, pero no separa ambas localidades.
 
@@ -80,13 +88,13 @@ Publicaciones provinciales mencionan como bodegas del Chañar a Del Fin del Mund
 
 En marzo de 2025 se informó un relevamiento del trazado del Camino del Vino por Picada 1 para conectar bodegas y mejorar accesos y logística. El estado de obra y apertura al público sigue pendiente de verificación.
 
-## 8. Capacidades digitales municipales existentes
+## 9. Capacidades digitales municipales existentes
 
 Una publicación del Ministerio de Economía de Neuquén informa que San Patricio del Chañar cuenta con **SANPI**, un asistente virtual municipal que opera por WhatsApp, utiliza inteligencia artificial y servicios de integrabilidad, y permite consultas y gestión de pagos con disponibilidad reportada las 24 horas. Otra publicación provincial del 02/12/2026 informa más de 47.000 consultas digitales en el conjunto de 23 gobiernos locales conectados; esa cifra no corresponde exclusivamente al Chañar ni a SANPI.
 
 **Implicancia para SITCHA:** no tiene sentido construir otro chatbot público que replique SANPI. La oportunidad está en una capa privada de análisis de necesidades: temas frecuentes, consultas sin respuesta, horarios de demanda, derivaciones, tiempos de resolución y brechas de información. Sólo podría hacerse con autorización institucional, datos agregados y anonimizados, reglas de seguridad y sin acceder a conversaciones personales.
 
-## 9. Oportunidades a investigar, no promesas
+## 10. Oportunidades a investigar, no promesas
 
 1. **Servicios de reconversión y eficiencia frutícola.** La contracción de superficie y el peso provincial que conserva la localidad justifican investigar necesidades de riego, poda, renovación, sanidad, frío, logística, comercialización y asistencia técnica.
 2. **Activación de la sala de elaboración.** Puede convertirse en infraestructura para agregar valor, pero su potencial depende de habilitaciones, gestión, costos, capacidad, productos y demanda.
@@ -103,11 +111,11 @@ Una publicación del Ministerio de Economía de Neuquén informa que San Patrici
 
 Todas estas oportunidades son hipótesis de trabajo. No son proyectos aprobados ni demandas verificadas.
 
-## 10. Qué no sabemos todavía
+## 11. Qué no sabemos todavía
 
 No existe aún un inventario actual verificado de barrios y unidades territoriales; tampoco una cartografía de redes, un padrón actual de servicios, un censo de comercios y productores, series locales de empleo, datos de producción por hectárea, disponibilidad y consumo de agua por actividad, ni un seguimiento independiente de obras. Estas brechas limitan cualquier conclusión sobre cobertura, causalidad y viabilidad.
 
-## 11. Próximas investigaciones prioritarias
+## 12. Próximas investigaciones prioritarias
 
 1. Recuperar cartografía oficial y delimitar unidades territoriales.
 2. Descargar y procesar los cuadros del Censo 2022 por gobierno local, radios y fracciones con cuidado de escala.
@@ -121,7 +129,7 @@ No existe aún un inventario actual verificado de barrios y unidades territorial
 
 - [Informe de Gestión 2025 — Gobierno de Neuquén](https://www.economianqn.gob.ar/contenido/file/12430), obras educativas, asistencia técnica y financiamiento regional.\n- [Informe municipal San Patricio del Chañar — mayo 2026, Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/12774), finanzas, empleo, inventario de activos y obras previstas.
 - [Ejecución de recursos municipales 2025](https://www.economianqn.gob.ar/contenido/file/12560), recursos vigentes y percibidos; incluye recursos figurativos.
-- [Ejecución de gastos municipales 2025](https://www.economianqn.gob.ar/contenido/file/12559), devengado, pagado y adeudado; excluye gastos figurativos.\n- [SANPI, asistente virtual municipal](https://www.economianqn.gob.ar/contenido/noticia/13273).\n- [Balance provincial de municipios conectados, 02/12/2026](https://www.neuqueninforma.gob.ar/noticias/2026/12/02/268230-menos-papeles-mas-tramites-resueltos-municipios-neuquinos-avanzan-hacia-un-estado-conectado).\n- [Agenda vitivinícola 2025 de Neuquén](https://www.neuqueninforma.gob.ar/noticias/2025/02/19/248104-neuquen-participo-de-la-elaboracion-de-la-agenda-2025-del-sector-vitivinicola).\n- [Datos vitivinícolas provinciales 2026](https://www.neuqueninforma.gob.ar/noticias/2026/02/13/255172-bodegas-neuquinas-participaron-de-la-feria-vinexpo-paris).\n- [Camino del Vino: relevamiento de trazado en Picada 1](https://www.neuqueninforma.gob.ar/noticias/2025/03/17/248420-relevaron-el-trazado-del-proyecto-del-camino-del-vino).\n- [Producción hortícola del cinturón verde ampliado](https://www.economianqn.gob.ar/contenido/noticia/11824), 344 ha agregadas para Añelo, San Patricio del Chañar y Senillosa; no asignables a una sola localidad.\n- [Tableros del Censo 2022 por gobierno local y radios censales](https://estadisticaneuquen.gob.ar/apps/censo2022/), actualizados en noviembre de 2026.\n- [Catálogo geoespacial provincial](https://www.estadisticaneuquen.gob.ar/apps/catalogo_geoespacial/).\n- [Plan de 10 viviendas y proyecto de 32 viviendas para adultos mayores](https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno).\n- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
+- [Ejecución de gastos municipales 2025](https://www.economianqn.gob.ar/contenido/file/12559), devengado, pagado y adeudado; excluye gastos figurativos.\n- [SANPI, asistente virtual municipal](https://www.economianqn.gob.ar/contenido/noticia/13273).\n- [Balance provincial de municipios conectados, 02/12/2026](https://www.neuqueninforma.gob.ar/noticias/2026/12/02/268230-menos-papeles-mas-tramites-resueltos-municipios-neuquinos-avanzan-hacia-un-estado-conectado).\n- [Agenda vitivinícola 2025 de Neuquén](https://www.neuqueninforma.gob.ar/noticias/2025/02/19/248104-neuquen-participo-de-la-elaboracion-de-la-agenda-2025-del-sector-vitivinicola).\n- [Datos vitivinícolas provinciales 2026](https://www.neuqueninforma.gob.ar/noticias/2026/02/13/255172-bodegas-neuquinas-participaron-de-la-feria-vinexpo-paris).\n- [Camino del Vino: relevamiento de trazado en Picada 1](https://www.neuqueninforma.gob.ar/noticias/2025/03/17/248420-relevaron-el-trazado-del-proyecto-del-camino-del-vino).\n- [Producción hortícola del cinturón verde ampliado](https://www.economianqn.gob.ar/contenido/noticia/11824), 344 ha agregadas para Añelo, San Patricio del Chañar y Senillosa; no asignables a una sola localidad.\n- [Nuestra localidad — chacra municipal y Dique Compensador](https://sanpatricio.gob.ar/nuestra).\n- [Qué hacer — oferta turística municipal](https://sanpatricio.gob.ar/quehacer).\n- [Identidad e historia local](https://sanpatricio.gob.ar/identidad).\n- [Tableros del Censo 2022 por gobierno local y radios censales](https://estadisticaneuquen.gob.ar/apps/censo2022/), actualizados en noviembre de 2026.\n- [Catálogo geoespacial provincial](https://www.estadisticaneuquen.gob.ar/apps/catalogo_geoespacial/).\n- [Plan de 10 viviendas y proyecto de 32 viviendas para adultos mayores](https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno).\n- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
 - [Ficha municipal — Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/10803), población Censo 2022 y datos fiscales históricos.
 - [EPET 26 — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion).
 - [Sala de elaboración — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento).
