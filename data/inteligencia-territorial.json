@@ -183,6 +183,50 @@
       "scope": "Gobierno municipal; gastos programados, vigentes, comprometidos, devengados, pagados y adeudados, ejercicio 2025",
       "confidence": "alta_para_las_cifras_del_reporte",
       "limitations": "Excluye gastos figurativos y usa disponibilidad sobre preventivo. Las cifras deben interpretarse con las definiciones del reporte."
+    },
+    {
+      "id": "NQN-WINE-2025",
+      "name": "Agenda 2025 del sector vitivinícola neuquino",
+      "institution": "Gobierno de Neuquén / Neuquén Informa",
+      "date": "2025-02-19",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2025/02/19/248104-neuquen-participo-de-la-elaboracion-de-la-agenda-2025-del-sector-vitivinicola",
+      "type": "comunicacion_oficial_sectorial",
+      "scope": "Provincia de Neuquén; viñedos en producción y bodegas",
+      "confidence": "media_como_reporte_sectorial",
+      "limitations": "Publica 1.792 ha de vides en producción y 11 bodegas, 8 exportadoras; no desagrega hectáreas por localidad."
+    },
+    {
+      "id": "NQN-WINE-2026",
+      "name": "Industria vitivinícola neuquina — datos sectoriales 2026",
+      "institution": "Gobierno de Neuquén / Neuquén Informa",
+      "date": "2026-02-13",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/02/13/255172-bodegas-neuquinas-participaron-de-la-feria-vinexpo-paris",
+      "type": "comunicacion_oficial_sectorial",
+      "scope": "Provincia de Neuquén; 1.500 ha de uva para vino y 13 bodegas; concentración departamental en Añelo",
+      "confidence": "media_como_reporte_sectorial",
+      "limitations": "La fuente indica 90% de la superficie en el departamento Añelo (Añelo y San Patricio del Chañar), pero no desagrega por localidad. Diferencias con otras publicaciones requieren reconciliar definiciones."
+    },
+    {
+      "id": "NQN-ENOTOURISM-2026",
+      "name": "Camino del Vino Neuquino y bodegas del Chañar",
+      "institution": "Gobierno de Neuquén / Neuquén Informa",
+      "date": "2026-11-24",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267777-dia-nacional-del-vino-una-identidad-que-crece-entre-los-vinedos-y-paisajes-de-neuquen",
+      "type": "comunicacion_oficial_turistica",
+      "scope": "Camino del Vino provincial; menciona bodegas del Chañar",
+      "confidence": "media_como_identificacion_de_actores",
+      "limitations": "La mención pública no verifica por sí sola horarios, apertura al turismo, servicios ni disponibilidad actual de cada bodega."
+    },
+    {
+      "id": "NQN-CAMINO-VINO-2025",
+      "name": "Relevamiento del trazado del Camino del Vino en San Patricio del Chañar",
+      "institution": "Gobierno de Neuquén / Neuquén Informa",
+      "date": "2025-03-17",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2025/03/17/248420-relevaron-el-trazado-del-proyecto-del-camino-del-vino",
+      "type": "proyecto_turistico_infraestructura",
+      "scope": "Picada 1 y circuito de bodegas local",
+      "confidence": "media_como_reporte_de_relevamiento",
+      "limitations": "El relevamiento del trazado no acredita construcción, finalización ni apertura al tránsito turístico."
     }
   ],
   "indicators": [
@@ -674,6 +718,16 @@
       "area_m2": 2500,
       "source_id": "NQN-NEWS-HOUSING-2026",
       "next_check": "Proyecto ejecutivo, presupuesto, fuente de financiamiento, licitación, inicio y servicios previstos."
+    },
+    {
+      "id": "P-CAMINO-VINO",
+      "name": "Camino del Vino — circuito de bodegas",
+      "stage": "relevamiento_de_trazado_reportado",
+      "progress": null,
+      "progress_note": "En marzo de 2025 se informó el relevamiento del trazado por Picada 1 para conectar bodegas; estado actual sin verificar",
+      "date": "2025-03-17",
+      "source_id": "NQN-CAMINO-VINO-2025",
+      "next_check": "Verificar proyecto ejecutivo, puentes y obras hídricas, financiamiento, contratación, accesibilidad y apertura."
     }
   ],
   "opportunities": [
@@ -808,6 +862,20 @@
       "source_ids": [
         "ECONOMIA-NQN-RESOURCES-2025",
         "ECONOMIA-NQN-EXPENSES-2025"
+      ]
+    },
+    {
+      "id": "O-WINE-01",
+      "title": "Plataforma digital del Camino del Vino y experiencias locales",
+      "type": "hipotesis_a_investigar",
+      "signal": "Publicaciones provinciales identifican a San Patricio del Chañar como principal polo vitivinícola neuquino y mencionan bodegas locales y el proyecto Camino del Vino.",
+      "need": "Conectar oferta turística, bodegas, gastronomía, transporte, cultura y calendario sin depender de información dispersa.",
+      "possible_response": "Mapa móvil accesible, fichas verificadas, recorridos, contenidos audiovisuales, idiomas, accesibilidad y canales de consulta.",
+      "missing": "Prestadores activos, horarios, reservas, cupos, precios autorizados, conectividad, estado de caminos y datos de visitantes.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026",
+        "NQN-CAMINO-VINO-2025"
       ]
     }
   ],
@@ -948,6 +1016,26 @@
       "geography": "Cinturón verde y ciudades aledañas: Añelo, San Patricio del Chañar y Senillosa",
       "source_url": "https://www.economianqn.gob.ar/contenido/noticia/11824",
       "caution": "Dato agregado regional; no atribuir las 344 ha exclusivamente a San Patricio del Chañar."
+    },
+    {
+      "id": "wine-neuquen-2025",
+      "name": "Vides en producción de Neuquén",
+      "value": 1792,
+      "unit": "hectáreas",
+      "period": "2025",
+      "geography": "Provincia de Neuquén",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2025/02/19/248104-neuquen-participo-de-la-elaboracion-de-la-agenda-2025-del-sector-vitivinicola",
+      "caution": "Dato provincial; no desagrega superficie local."
+    },
+    {
+      "id": "wine-neuquen-2026",
+      "name": "Superficie de uva para vino de Neuquén",
+      "value": 1500,
+      "unit": "hectáreas",
+      "period": "2026",
+      "geography": "Provincia de Neuquén; la fuente indica que 90% se concentra en el departamento Añelo, entre Añelo y San Patricio del Chañar",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/02/13/255172-bodegas-neuquinas-participaron-de-la-feria-vinexpo-paris",
+      "caution": "No asignar el 90% ni las 1.500 ha a San Patricio del Chañar exclusivamente; la cifra difiere de otra publicación de 2025 y requiere reconciliar definiciones."
     }
   ],
   "asset_inventory": {
@@ -1051,5 +1139,87 @@
       "owed_share_of_accrued": 13.6136
     },
     "note": "Las métricas se calculan dentro de cada reporte. El de recursos incluye recursos figurativos; el de gastos excluye gastos figurativos. No comparar ingresos y gastos en términos absolutos como si tuvieran perímetros idénticos."
-  }
+  },
+  "viticulture_context": {
+    "reported_values": [
+      {
+        "year": 2025,
+        "hectares": 1792,
+        "wineries": 11,
+        "exporting_wineries": 8,
+        "source_id": "NQN-WINE-2025"
+      },
+      {
+        "year": 2026,
+        "hectares": 1500,
+        "wineries": 13,
+        "active_artisanal_makers": 20,
+        "department_share_percent": 90,
+        "source_id": "NQN-WINE-2026"
+      }
+    ],
+    "local_wineries_named": [
+      "Del Fin del Mundo",
+      "Familia Schroeder",
+      "Malma",
+      "Patritti",
+      "Secreto Patagónico"
+    ],
+    "sources": [
+      "NQN-ENOTOURISM-2026"
+    ],
+    "interpretation": "Las cifras de superficie y cantidad de bodegas publicadas para 2025 y 2026 no son directamente comparables hasta conocer fecha de corte, universo y definiciones. Las bodegas citadas son actores identificados en publicaciones provinciales; verificar operación y oferta turística actual."
+  },
+  "actors": [
+    {
+      "id": "ACT-WINE-001",
+      "name": "Bodega Del Fin del Mundo",
+      "category": "bodega",
+      "territorial_relation": "San Patricio del Chañar",
+      "status": "mencionada_en_fuente_publica_verificar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026"
+      ]
+    },
+    {
+      "id": "ACT-WINE-002",
+      "name": "Familia Schroeder",
+      "category": "bodega",
+      "territorial_relation": "San Patricio del Chañar",
+      "status": "mencionada_en_fuente_publica_verificar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026"
+      ]
+    },
+    {
+      "id": "ACT-WINE-003",
+      "name": "Malma",
+      "category": "bodega",
+      "territorial_relation": "San Patricio del Chañar",
+      "status": "mencionada_en_fuente_publica_verificar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026"
+      ]
+    },
+    {
+      "id": "ACT-WINE-004",
+      "name": "Patritti",
+      "category": "bodega",
+      "territorial_relation": "San Patricio del Chañar",
+      "status": "mencionada_en_fuente_publica_verificar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026"
+      ]
+    },
+    {
+      "id": "ACT-WINE-005",
+      "name": "Secreto Patagónico",
+      "category": "bodega",
+      "territorial_relation": "San Patricio del Chañar",
+      "status": "mencionada_en_fuente_publica_verificar",
+      "source_ids": [
+        "NQN-ENOTOURISM-2026"
+      ]
+    }
+  ]
 }
