@@ -89,6 +89,7 @@ function downloadCSV(kind){
  if(kind==="indicators"){rows=[["id","indicador","valor","unidad","periodo","tipo","fuente","formula","lectura","advertencia"],...intelligence.indicators.map(i=>[i.id,i.name,i.value,i.unit,i.period,i.status,i.source_id,i.formula||"",i.plain,i.caution])];filename="sitcha-indicadores.csv";}
  if(kind==="sources"){rows=[["id","fuente","institucion","fecha","tipo","alcance","url","limitaciones"],...intelligence.sources.map(s=>[s.id,s.name,s.institution,s.date,s.type,s.scope,s.url,s.limitations])];filename="sitcha-fuentes.csv";}
  if(kind==="projects"){rows=[["id","proyecto","etapa","fecha","avance","nota","proxima_verificacion"],...intelligence.projects.map(p=>[p.id,p.name,p.stage,p.date,p.progress??"",p.progress_note,p.next_check])];filename="sitcha-proyectos.csv";}
+ if(kind==="planned-works"){rows=[["obra","organismo","importe_ars","estado"],...intelligence.provincial_works_2026.items.map(w=>[w.name,w.organism,w.budget_ars,"presupuesto_previsto_2026"])];filename="sitcha-obras-previstas-2026.csv";}
  const csv=rows.map(row=>row.map(v=>"\""+String(v??"").replace(/"/g,"\"\"")+"\"").join(";")).join("\n");
  const blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
 }
