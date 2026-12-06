@@ -161,6 +161,28 @@
       "scope": "Datasets, mapas, documentos cartográficos y tableros provinciales",
       "confidence": "alta_como_catalogo_institucional",
       "limitations": "Cada capa requiere revisar fecha, metadatos, escala, licencia y sistema de referencia."
+    },
+    {
+      "id": "ECONOMIA-NQN-RESOURCES-2025",
+      "name": "Estado de ejecución de recursos municipales — ejercicio 2025",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "impreso 2026-05-11",
+      "url": "https://www.economianqn.gob.ar/contenido/file/12560",
+      "type": "ejecucion_presupuestaria",
+      "scope": "Gobierno municipal; recursos programados, vigentes, percibidos y saldo, ejercicio 2025",
+      "confidence": "alta_para_las_cifras_del_reporte",
+      "limitations": "Incluye recursos figurativos; el reporte muestra devengado en cero. No comparar directamente sus totales con gastos sin revisar perímetro y criterio contable."
+    },
+    {
+      "id": "ECONOMIA-NQN-EXPENSES-2025",
+      "name": "Estado de ejecución de gastos por objeto — ejercicio 2025",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "impreso 2026-05-11",
+      "url": "https://www.economianqn.gob.ar/contenido/file/12559",
+      "type": "ejecucion_presupuestaria",
+      "scope": "Gobierno municipal; gastos programados, vigentes, comprometidos, devengados, pagados y adeudados, ejercicio 2025",
+      "confidence": "alta_para_las_cifras_del_reporte",
+      "limitations": "Excluye gastos figurativos y usa disponibilidad sobre preventivo. Las cifras deben interpretarse con las definiciones del reporte."
     }
   ],
   "indicators": [
@@ -335,6 +357,53 @@
       "source_id": "ECONOMIA-NQN-MUNI-2026",
       "plain": "El perfil municipal consigna $11.291,5 millones en obras provinciales previstas para San Patricio del Chañar.",
       "caution": "Presupuesto previsto no equivale a fondos ejecutados, contratos, certificados ni obras terminadas."
+    },
+    {
+      "id": "resource-collection-rate-2025",
+      "name": "Recursos percibidos sobre presupuesto vigente",
+      "value": 77.6992,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-RESOURCES-2025",
+      "formula": "17.522.187.173,74 / 22.551.306.432,47 × 100",
+      "plain": "El reporte registra recursos percibidos equivalentes al 77,7% de los recursos vigentes.",
+      "caution": "El reporte incluye recursos figurativos y muestra devengado en cero; interpretar con su criterio contable."
+    },
+    {
+      "id": "expense-accrual-rate-2025",
+      "name": "Gastos devengados sobre presupuesto vigente",
+      "value": 96.0653,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-EXPENSES-2025",
+      "formula": "21.663.982.788,86 / 22.551.306.432,47 × 100",
+      "plain": "El reporte de gastos registra devengado equivalente al 96,1% del crédito vigente.",
+      "caution": "El informe excluye gastos figurativos y aplica el criterio de disponibilidad sobre preventivo."
+    },
+    {
+      "id": "expense-payment-rate-2025",
+      "name": "Gasto pagado sobre gasto devengado",
+      "value": 86.3864,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-EXPENSES-2025",
+      "formula": "18.714.740.312,91 / 21.663.982.788,86 × 100",
+      "plain": "El reporte indica que se pagó el 86,4% del gasto devengado.",
+      "caution": "El saldo adeudado reportado es $2.949.242.475,95; revisar composición y vencimientos antes de extraer conclusiones financieras."
+    },
+    {
+      "id": "expense-owed-2025",
+      "name": "Gastos adeudados reportados",
+      "value": 2949242475.95,
+      "unit": "ARS nominales",
+      "period": "Cierre ejercicio 2025",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-EXPENSES-2025",
+      "plain": "El reporte registra aproximadamente $2.949 millones en gastos adeudados al cierre del ejercicio.",
+      "caution": "Dato contable del reporte; no equivale automáticamente a deuda financiera total ni a deuda vencida."
     }
   ],
   "series": [
@@ -939,5 +1008,34 @@
       }
     ],
     "note": "Renglones del cuadro provincial de obras previstas para 2026. Dos renglones de 80 departamentos se mantienen separados porque así aparecen en el cuadro; confirmar si son etapas, lotes o líneas de financiamiento distintas."
+  },
+  "budget_execution_2025": {
+    "sources": {
+      "resources": "ECONOMIA-NQN-RESOURCES-2025",
+      "expenses": "ECONOMIA-NQN-EXPENSES-2025"
+    },
+    "resources": {
+      "vigente": 22551306432.47,
+      "percibido": 17522187173.74,
+      "saldo": 5029119258.73,
+      "includes_figurative": true,
+      "devengado_reported": 0
+    },
+    "expenses": {
+      "vigente": 22551306432.47,
+      "preventivo": 21825853568.35,
+      "compromiso": 21677184314.26,
+      "devengado": 21663982788.86,
+      "paid": 18714740312.91,
+      "owed": 2949242475.95,
+      "excludes_figurative": true
+    },
+    "derived": {
+      "resource_collection_rate": 77.6992,
+      "expense_accrual_rate": 96.0653,
+      "payment_rate_on_accrued": 86.3864,
+      "owed_share_of_accrued": 13.6136
+    },
+    "note": "Las métricas se calculan dentro de cada reporte. El de recursos incluye recursos figurativos; el de gastos excluye gastos figurativos. No comparar ingresos y gastos en términos absolutos como si tuvieran perímetros idénticos."
   }
 }
