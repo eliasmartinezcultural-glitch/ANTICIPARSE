@@ -10,14 +10,14 @@ Este documento define qué mide cada variable, cómo se calcula, qué escala uti
 
 ## Estado actual de la base
 
-- 25 fuentes registradas.
+- 28 fuentes registradas.
 - 22 indicadores publicados o derivados.
 - 5 series históricas de superficie frutícola por localidad y provincia.
 - 1 serie mensual de personal municipal (enero 2025–marzo 2026).
 - 1 serie mensual de transferencias y recaudación (enero–abril 2026).
 - 12 proyectos con seguimiento.
 - 11 renglones de obras provinciales previstas en 2026.
-- 12 oportunidades clasificadas como hipótesis.
+- 13 oportunidades clasificadas como hipótesis.
 - 5 actores vitivinícolas identificados en fuentes públicas, pendientes de verificación operativa.
 - 1 capacidad digital municipal identificada: SANPI.
 
