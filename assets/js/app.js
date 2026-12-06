@@ -65,7 +65,7 @@ function renderAnalysis(){
  $("#chart-chanar").innerHTML=lineChart([s]);
  $("#chart-crops").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(#2f796e 0 63.1%,#d9b77d 63.1% 100%)"><div class="donut-hole"><strong>2.141</strong><small>hectáreas</small></div></div><div class="donut-legend"><span><i style="background:#2f796e"></i>Manzana · 1.351 ha · 63,1%</span><span><i style="background:#d9b77d"></i>Pera · 790 ha · 36,9%</span></div></div>`;
  const comps=["chanar-pepita","centenario-pepita","anelo-pepita","vista-alegre-pepita","neuquen-total-pepita"].map(id=>{const q=intelligence.series.find(s=>s.id===id);return{name:q.name,change:(q.values.at(-1)/q.values[0]-1)*100};});
- $("#chart-comparison").innerHTML=barChart(comps);
+ $("#chart-comparison").innerHTML=barChart(comps);\n renderFinance();
  $("#analysis-conclusions").innerHTML=[
   ["La producción frutícola se redujo","La superficie registrada pasó de 2.620 a 2.141 hectáreas entre 2016 y 2025. Son 479 hectáreas menos (-18,3%).","Dato publicado + cálculo propio."],
   ["El Chañar mantiene un peso provincial alto","En 2025 concentra aproximadamente el 46,7% de la superficie de pepita registrada en Neuquén, aunque también perdió superficie.","Participación calculada sobre cuadros comparables de SENASA."],
@@ -80,7 +80,26 @@ function renderProjects(){
 function renderOpportunities(){
  $("#opportunities-board").innerHTML=intelligence.opportunities.map((o,i)=>`<article class="panel opportunity-card"><div class="panel-kicker">HIPÓTESIS ${String(i+1).padStart(2,"0")} · ${o.priority.replaceAll("_"," ").toUpperCase()}</div><h3>${o.title}</h3><p><strong>Señal:</strong> ${o.signal}</p><p><strong>Necesidad:</strong> ${o.need}</p><p><strong>Posible respuesta:</strong> ${o.possible_response}</p><p><strong>Falta investigar:</strong> ${o.missing}</p><span class="status-pill">NO VALIDADA · REQUIERE INVESTIGACIÓN</span></article>`).join("");
 }
-async function loadIntelligence(){
+
+function renderFinance(){
+ const s=intelligence.employment_series;
+ const W=760,H=250,L=54,R=18,T=18,B=38,lo=280,hi=380;
+ const x=i=>L+i*(W-L-R)/(s.values.length-1),y=v=>H-B-(v-lo)*(H-T-B)/(hi-lo);
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución mensual de empleados municipales de enero de 2025 a marzo de 2026">`;
+ [280,300,320,340,360,380].forEach(v=>{const yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#e8eeea"/><text x="${L-9}" y="${yy+4}" text-anchor="end" font-size="11" fill="#82918b">${v}</text>`;});
+ svg+=`<polyline points="${s.values.map((v,i)=>x(i)+","+y(v)).join(" ")}" fill="none" stroke="#3d8172" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+ s.values.forEach((v,i)=>{svg+=`<circle cx="${x(i)}" cy="${y(v)}" r="3.5" fill="#3d8172"><title>${s.periods[i]}: ${v} empleados</title></circle>`;if(i%2===0||i===14)svg+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="10" fill="#82918b">${s.periods[i]}</text>`;});
+ svg+="</svg>";$("#chart-employment").innerHTML=svg;
+ const f=intelligence.finance_2025.transfers,total=f.reduce((a,b)=>a+b.value,0),share=f[0].value/total*100;
+ $("#chart-transfers").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(#2f796e 0 ${share}%,#d9b77d ${share}% ${share+f[3].value/total*100}%,#b9c9bd ${share+f[3].value/total*100}% 100%)"><div class="donut-hole"><strong>$9.568 M</strong><small>total 2025</small></div></div><div class="donut-legend">${f.map((v,i)=>`<span><i style="background:${["#2f796e","#d9b77d","#b9c9bd","#c5a6a0"][i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M</span>`).join("")}</div></div>`;
+ const q=intelligence.finance_2026_q1_4;
+ $("#finance-summary").innerHTML=[
+  ["$"+fmt(q.transfers_total/1e9,2)+" mil M","Transferencias provinciales","Enero–abril de 2026"],
+  ["$"+fmt(q.own_revenue_total/1e9,2)+" mil M","Recaudación municipal","Enero–abril de 2026"],
+  [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"]
+ ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
+}
+\nasync function loadIntelligence(){
  try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();}
  catch(error){console.error(error);const el=$("#analysis-conclusions");if(el)el.innerHTML='<article class="panel conclusion-card"><h3>Base de datos no disponible</h3><p>Revisar la ruta data/inteligencia-territorial.json.</p></article>';}
 }
