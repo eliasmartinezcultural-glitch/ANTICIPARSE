@@ -418,11 +418,11 @@
       "value": 3.4989438286483714,
       "unit": "veces",
       "period": "2025",
-      "status": "calculo_derivado",
+      "status": "calculo_derivado_pendiente_de_reconciliacion",
       "source_id": "ECONOMIA-NQN-MUNI-2026",
       "formula": "9.567.613.995 / 2.734.429.148,78",
-      "plain": "Las transferencias provinciales publicadas equivalen a unas 3,5 veces la recaudación propia publicada en 2025.",
-      "caution": "No es un índice definitivo de dependencia ni de autonomía fiscal: no incluye todo el presupuesto, financiamiento, gastos ni criterios contables."
+      "plain": "Dos gráficos del perfil municipal producen una relación aritmética de unas 3,5 veces entre transferencias provinciales y recaudación propia; el reporte de ejecución de recursos informa otro monto de ingresos de origen municipal, por lo que la relación no debe usarse como indicador fiscal consolidado.",
+      "caution": "No usar como índice de dependencia o autonomía fiscal. La recaudación propia del gráfico del perfil ($2.734,4 millones) no coincide con los ingresos de origen municipal del reporte de ejecución ($3.039,3 millones); reconciliar definiciones y perímetros."
     },
     {
       "id": "municipal-fleet-operational-2025",
@@ -503,6 +503,42 @@
       "source_id": "ECONOMIA-NQN-EXPENSES-2025",
       "plain": "El reporte registra aproximadamente $2.949 millones en gastos adeudados al cierre del ejercicio.",
       "caution": "Dato contable del reporte; no equivale automáticamente a deuda financiera total ni a deuda vencida."
+    },
+    {
+      "id": "tax-provincial-share-2025",
+      "name": "Participación provincial en ingresos tributarios percibidos",
+      "value": 48.4896,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-RESOURCES-2025",
+      "formula": "4.225.639.113,55 / 8.714.527.560,63 × 100",
+      "plain": "El 48,5% de los ingresos tributarios percibidos del reporte tiene origen provincial.",
+      "caution": "Se refiere sólo a ingresos tributarios, no a todos los recursos."
+    },
+    {
+      "id": "tax-municipal-share-2025",
+      "name": "Participación municipal en ingresos tributarios percibidos",
+      "value": 34.8757,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-RESOURCES-2025",
+      "formula": "3.039.253.245,54 / 8.714.527.560,63 × 100",
+      "plain": "El 34,9% de los ingresos tributarios percibidos del reporte tiene origen municipal.",
+      "caution": "Se refiere sólo a ingresos tributarios, no a todos los recursos."
+    },
+    {
+      "id": "tax-national-share-2025",
+      "name": "Participación nacional en ingresos tributarios percibidos",
+      "value": 16.6347,
+      "unit": "porcentaje",
+      "period": "Ejercicio 2025",
+      "status": "calculo_derivado",
+      "source_id": "ECONOMIA-NQN-RESOURCES-2025",
+      "formula": "1.449.635.201,54 / 8.714.527.560,63 × 100",
+      "plain": "El 16,6% de los ingresos tributarios percibidos del reporte tiene origen nacional.",
+      "caution": "Se refiere sólo a ingresos tributarios, no a todos los recursos."
     }
   ],
   "series": [
@@ -1421,5 +1457,24 @@
       ],
       "note": "SITCHA no debe duplicar el canal ciudadano. Puede estudiar necesidades agregadas y oportunidades de análisis interno, sólo con acceso autorizado y sin datos personales."
     }
-  ]
+  ],
+  "tax_resources_origin_2025": {
+    "source_id": "ECONOMIA-NQN-RESOURCES-2025",
+    "total_tax_resources": 8714527560.63,
+    "items": [
+      {
+        "name": "Origen provincial",
+        "value": 4225639113.55
+      },
+      {
+        "name": "Origen municipal",
+        "value": 3039253245.54
+      },
+      {
+        "name": "Origen nacional",
+        "value": 1449635201.54
+      }
+    ],
+    "note": "Composición de ingresos tributarios percibidos, no de todos los recursos municipales. Reporte incluye recursos figurativos."
+  }
 }
