@@ -988,7 +988,10 @@
       "possible_response": "Directorio validado, mapas de experiencias, archivo audiovisual, contenidos interpretativos y herramientas de reserva/contacto.",
       "missing": "Prestadores activos, calendario actualizado, visitantes, estacionalidad, accesibilidad, capacidad y gasto turístico.",
       "priority": "media_para_investigar",
-      "source_ids": []
+      "source_ids": [
+        "MUNICIPAL-TOURISM",
+        "NQN-ENOTOURISM-2026"
+      ]
     },
     {
       "id": "O-OPS-01",
