@@ -65,7 +65,8 @@ function renderAnalysis(){
  $("#chart-chanar").innerHTML=lineChart([s]);
  $("#chart-crops").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(#2f796e 0 63.1%,#d9b77d 63.1% 100%)"><div class="donut-hole"><strong>2.141</strong><small>hectáreas</small></div></div><div class="donut-legend"><span><i style="background:#2f796e"></i>Manzana · 1.351 ha · 63,1%</span><span><i style="background:#d9b77d"></i>Pera · 790 ha · 36,9%</span></div></div>`;
  const comps=["chanar-pepita","centenario-pepita","anelo-pepita","vista-alegre-pepita","neuquen-total-pepita"].map(id=>{const q=intelligence.series.find(s=>s.id===id);return{name:q.name,change:(q.values.at(-1)/q.values[0]-1)*100};});
- $("#chart-comparison").innerHTML=barChart(comps);\n renderFinance();
+ $("#chart-comparison").innerHTML=barChart(comps);
+ renderFinance();
  $("#analysis-conclusions").innerHTML=[
   ["La producción frutícola se redujo","La superficie registrada pasó de 2.620 a 2.141 hectáreas entre 2016 y 2025. Son 479 hectáreas menos (-18,3%).","Dato publicado + cálculo propio."],
   ["La horticultura tiene escala regional","Una publicación provincial informa 344 hectáreas para el cinturón verde ampliado que incluye Añelo, San Patricio del Chañar y Senillosa. No es una cifra exclusiva del Chañar.","Dato agregado regional; no asignar por localidad."],
@@ -89,7 +90,8 @@ function moneyBarChart(rows){
  rows.forEach((r,i)=>{const yy=8+i*rowH+5,w=r.value/max*420;svg+=`<text x="${L-10}" y="${yy+11}" text-anchor="end" font-size="11" fill="#536b63">${r.name}</text><rect x="${L}" y="${yy-3}" width="420" height="15" rx="4" fill="#f0f3f0"/><rect x="${L}" y="${yy-3}" width="${w}" height="15" rx="4" fill="#5e9581"/><text x="${L+420+10}" y="${yy+10}" font-size="10" fill="#536b63">${fmt(r.value/1e6,1)} M</text>`;});
  svg+="</svg>";return svg;
 }
-\nfunction renderFinance(){
+
+function renderFinance(){
  const s=intelligence.employment_series;
  const W=760,H=250,L=54,R=18,T=18,B=38,lo=280,hi=380;
  const x=i=>L+i*(W-L-R)/(s.values.length-1),y=v=>H-B-(v-lo)*(H-T-B)/(hi-lo);
@@ -109,7 +111,8 @@ function moneyBarChart(rows){
   [fmt(s.values.at(-1)),"Empleados municipales","Marzo de 2026"]
  ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
 }
-\nasync function loadIntelligence(){
+
+async function loadIntelligence(){
  try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();}
  catch(error){console.error(error);const el=$("#analysis-conclusions");if(el)el.innerHTML='<article class="panel conclusion-card"><h3>Base de datos no disponible</h3><p>Revisar la ruta data/inteligencia-territorial.json.</p></article>';}
 }
