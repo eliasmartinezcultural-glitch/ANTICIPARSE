@@ -99,6 +99,12 @@ function downloadCSV(kind){
  const csv=rows.map(row=>row.map(v=>"\""+String(v??"").replace(/"/g,"\"\"")+"\"").join(";")).join("\n");
  const blob=new Blob(["\uFEFF"+csv],{type:"text/csv;charset=utf-8"});const url=URL.createObjectURL(blob);const a=document.createElement("a");a.href=url;a.download=filename;a.click();URL.revokeObjectURL(url);
 }
+function monthlyFinanceChart(rows){
+ const W=760,rowH=64,H=rows.length*rowH+18,L=85,max=Math.max(...rows.flatMap(r=>[r.transfers,r.own_revenue]));
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Transferencias provinciales y recaudación municipal por mes de enero a abril de 2026">`;
+ rows.forEach((r,i)=>{const y=8+i*rowH;const w1=r.transfers/max*500,w2=r.own_revenue/max*500;svg+=`<text x="${L-12}" y="${y+23}" text-anchor="end" font-size="12" fill="#536b63">${r.month}</text><rect x="${L}" y="${y+3}" width="${w1}" height="14" rx="4" fill="#2f796e"/><text x="${L+w1+8}" y="${y+14}" font-size="10" fill="#536b63">${fmt(r.transfers/1e6,0)} M</text><rect x="${L}" y="${y+25}" width="${w2}" height="14" rx="4" fill="#d9b77d"/><text x="${L+w2+8}" y="${y+36}" font-size="10" fill="#536b63">${fmt(r.own_revenue/1e6,0)} M</text>`;});
+ svg+="</svg>";return svg;
+}
 function renderBudgetExecution(){
  const e=intelligence.budget_execution_2025.derived;
  const rows=[{name:"Recursos percibidos / vigente",value:e.resource_collection_rate},{name:"Gasto devengado / vigente",value:e.expense_accrual_rate},{name:"Gasto pagado / devengado",value:e.payment_rate_on_accrued},{name:"Adeudado / devengado",value:e.owed_share_of_accrued}];
@@ -140,6 +146,7 @@ function renderFinance(){
  $("#chart-own-revenue").innerHTML=moneyBarChart(intelligence.finance_2025.own_revenue.slice().sort((a,b)=>b.value-a.value));
  const tax=intelligence.tax_resources_origin_2025.items,taxTotal=intelligence.tax_resources_origin_2025.total_tax_resources,taxColors=["#2f796e","#d9b77d","#b9c9bd"];let taxPos=0;const taxGradient=tax.map((v,i)=>{const start=taxPos;taxPos+=v.value/taxTotal*100;return taxColors[i]+" "+start+"% "+taxPos+"%";}).join(",");
  $("#chart-tax-origin").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(${taxGradient})"><div class="donut-hole"><strong>$8.714 M</strong><small>tributos 2025</small></div></div><div class="donut-legend">${tax.map((v,i)=>`<span><i style="background:${taxColors[i]}"></i>${v.name}: ${fmt(v.value/1e6,1)} M · ${pct(v.value/taxTotal*100)}</span>`).join("")}</div></div>`;
+ $("#chart-monthly-finance").innerHTML=monthlyFinanceChart(intelligence.monthly_finance_2026);
  renderBudgetExecution();
  const q=intelligence.finance_2026_q1_4;
  $("#finance-summary").innerHTML=[
