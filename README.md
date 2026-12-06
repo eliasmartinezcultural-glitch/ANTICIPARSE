@@ -10,7 +10,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 ## Estado del proyecto
 
-**Fase:** arquitectura fundacional.  
+**Fase:** prototipo analítico inicial con datos públicos estructurados, series históricas, gráficos e hipótesis de oportunidades.  
 **Cobertura prevista:** urbana, rural, productiva, industrial y parajes vinculados.  
 **Modelo de acceso:** mixto; publicación únicamente de información pública, autorizada y no sensible.  
 **Rama de trabajo:** `main`.
@@ -18,6 +18,9 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 ## Qué contiene esta primera etapa
 
 - Diseño funcional y arquitectura técnica.
+- Base territorial estructurada en JSON con fuentes, indicadores, series, proyectos y oportunidades.
+- Panel de análisis con gráficos históricos, comparaciones territoriales y lectura fiscal/empleo municipal.
+- Informe ejecutivo inicial y documentación de arquitectura analítica.
 - Diccionario de datos y reglas de calidad.
 - Plantillas CSV vacías para relevamiento.
 - Catálogo de módulos territoriales.
