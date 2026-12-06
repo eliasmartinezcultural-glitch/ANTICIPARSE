@@ -117,6 +117,28 @@
       "scope": "Finanzas municipales, transferencias, recaudación y empleo municipal",
       "confidence": "alta_para_tablas_publicadas",
       "limitations": "Valores monetarios nominales; transferencias 2026 enero–abril y recaudación enero–abril no son años completos. Empleados municipales no equivalen al empleo total de la localidad."
+    },
+    {
+      "id": "NQN-NEWS-HOUSING-2026",
+      "name": "Visita a obras y proyectos habitacionales en San Patricio del Chañar",
+      "institution": "Neuquén Informa",
+      "date": "2026-11-24",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno",
+      "type": "comunicacion_oficial",
+      "scope": "Plan de 10 viviendas próximo a inaugurarse y proyecto de 32 viviendas para adultos mayores",
+      "confidence": "media_como_reporte_oficial",
+      "limitations": "La visita y el anuncio no reemplazan actas de recepción, habilitación ni inicio formal del proyecto de 32 viviendas."
+    },
+    {
+      "id": "NQN-AGRO-HORTI-2024",
+      "name": "Producción hortícola del cinturón verde ampliado",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "2024",
+      "url": "https://www.economianqn.gob.ar/contenido/noticia/11824",
+      "type": "estadistica_sectorial",
+      "scope": "Cinturón verde y ciudades aledañas: Añelo, San Patricio del Chañar y Senillosa",
+      "confidence": "media_para_el_agregado_regional",
+      "limitations": "Las 344 hectáreas corresponden al conjunto territorial, no a San Patricio del Chañar por separado."
     }
   ],
   "indicators": [
@@ -258,6 +280,39 @@
       "formula": "9.567.613.995 / 2.734.429.148,78",
       "plain": "Las transferencias provinciales publicadas equivalen a unas 3,5 veces la recaudación propia publicada en 2025.",
       "caution": "No es un índice definitivo de dependencia ni de autonomía fiscal: no incluye todo el presupuesto, financiamiento, gastos ni criterios contables."
+    },
+    {
+      "id": "municipal-fleet-operational-2025",
+      "name": "Activos municipales declarados en funcionamiento",
+      "value": 45,
+      "unit": "equipos y vehículos",
+      "period": "Inventario 2025 relevado en 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "El inventario municipal publicado lista 45 activos en funcionamiento sobre 54 registros.",
+      "caution": "Listado declarado por el Municipio; no es una auditoría mecánica ni mide disponibilidad diaria."
+    },
+    {
+      "id": "municipal-fleet-irreparable-2025",
+      "name": "Activos municipales declarados irreparables",
+      "value": 9,
+      "unit": "equipos y vehículos",
+      "period": "Inventario 2025 relevado en 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "Nueve de los 54 activos del inventario aparecen clasificados como irreparables (16,7%).",
+      "caution": "La clasificación surge del relevamiento publicado; requiere inventario físico y técnico actualizado."
+    },
+    {
+      "id": "provincial-works-budget-2026",
+      "name": "Obras provinciales previstas en el perfil municipal",
+      "value": 11291521139,
+      "unit": "ARS nominales",
+      "period": "Presupuesto 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "El perfil municipal consigna $11.291,5 millones en obras provinciales previstas para San Patricio del Chañar.",
+      "caution": "Presupuesto previsto no equivale a fondos ejecutados, contratos, certificados ni obras terminadas."
     }
   ],
   "series": [
@@ -507,6 +562,27 @@
       "deadline_days": 180,
       "source_id": "NQN-OBRA-CENTRO-DIA-2026",
       "next_check": "Avance actual, finalización, equipo profesional, horarios y prestación efectiva."
+    },
+    {
+      "id": "P-VIVIENDAS-10",
+      "name": "Plan de 10 viviendas",
+      "stage": "proxima_inauguracion_reportada",
+      "progress": null,
+      "progress_note": "El 24/11/2026 se informó que la obra estaba próxima a inaugurarse",
+      "date": "2026-11-24",
+      "source_id": "NQN-NEWS-HOUSING-2026",
+      "next_check": "Acta de recepción, adjudicatarios, entrega de llaves y ocupación efectiva."
+    },
+    {
+      "id": "P-VIVIENDAS-32-MAYORES",
+      "name": "Proyecto de 32 viviendas para adultos mayores",
+      "stage": "predio_destinado_proyecto_reportado",
+      "progress": null,
+      "progress_note": "Se informó un predio de aproximadamente 8.400 m² y un proyecto de 32 unidades: 26 monoambientes y 6 de dos ambientes",
+      "date": "2026-11-24",
+      "area_m2": 2500,
+      "source_id": "NQN-NEWS-HOUSING-2026",
+      "next_check": "Proyecto ejecutivo, presupuesto, fuente de financiamiento, licitación, inicio y servicios previstos."
     }
   ],
   "opportunities": [
@@ -574,6 +650,19 @@
       "missing": "Prestadores activos, calendario actualizado, visitantes, estacionalidad, accesibilidad, capacidad y gasto turístico.",
       "priority": "media_para_investigar",
       "source_ids": []
+    },
+    {
+      "id": "O-OPS-01",
+      "title": "Sistema de inventario, mantenimiento y disponibilidad de equipos",
+      "type": "hipotesis_a_investigar",
+      "signal": "El perfil municipal lista 54 activos y clasifica 9 como irreparables; 45 aparecen en funcionamiento.",
+      "need": "Conocer disponibilidad real, mantenimiento preventivo, costo de reparación y necesidad de renovación.",
+      "possible_response": "Herramienta simple de inventario, ficha técnica, historial de mantenimiento, vencimientos, combustible, repuestos y disponibilidad.",
+      "missing": "Inspección actual, antigüedad, horas de uso, costos, asignación por área, criticidad y plan de reposición.",
+      "priority": "media_para_investigar",
+      "source_ids": [
+        "ECONOMIA-NQN-MUNI-2026"
+      ]
     }
   ],
   "employment_series": {
@@ -714,5 +803,78 @@
       "source_url": "https://www.economianqn.gob.ar/contenido/noticia/11824",
       "caution": "Dato agregado regional; no atribuir las 344 ha exclusivamente a San Patricio del Chañar."
     }
-  ]
+  ],
+  "asset_inventory": {
+    "source_id": "ECONOMIA-NQN-MUNI-2026",
+    "total": 54,
+    "operational": 45,
+    "irreparable": 9,
+    "operational_share": 83.3333,
+    "irreparable_share": 16.6667,
+    "scope": "Vehículos, maquinaria, equipos y herramientas municipales",
+    "note": "Inventario publicado en el perfil municipal provincial; relevamiento realizado en conjunto con el Municipio durante 2026."
+  },
+  "provincial_works_2026": {
+    "source_id": "ECONOMIA-NQN-MUNI-2026",
+    "total_budget_ars": 11291521139,
+    "stage": "presupuesto_provincial_previsto",
+    "items": [
+      {
+        "name": "CPEM N.º 31",
+        "budget_ars": 210000000,
+        "organism": "Ministerio de Educación"
+      },
+      {
+        "name": "CFP N.º 2",
+        "budget_ars": 25000000,
+        "organism": "Ministerio de Educación"
+      },
+      {
+        "name": "Sala de monitoreo",
+        "budget_ars": 500000000,
+        "organism": "Secretaría de Obras Públicas"
+      },
+      {
+        "name": "SAF",
+        "budget_ars": 400000000,
+        "organism": "Secretaría de Obras Públicas"
+      },
+      {
+        "name": "EPEA N.º 3",
+        "budget_ars": 400000000,
+        "organism": "Secretaría de Obras Públicas"
+      },
+      {
+        "name": "Ampliación SET Chañar 33/13,2 kV y campo de entrada de 33 kV a ET Sierras Blancas",
+        "budget_ars": 1552902794,
+        "organism": "EPEN"
+      },
+      {
+        "name": "Escuela Primaria N.º 364",
+        "budget_ars": 156709481,
+        "organism": "UPEFE"
+      },
+      {
+        "name": "EPET N.º 26",
+        "budget_ars": 7157908864,
+        "organism": "UPEFE"
+      },
+      {
+        "name": "76 viviendas",
+        "budget_ars": 117000000,
+        "organism": "ADUS"
+      },
+      {
+        "name": "80 departamentos — renglón 1",
+        "budget_ars": 522000000,
+        "organism": "ADUS"
+      },
+      {
+        "name": "80 departamentos — renglón 2",
+        "budget_ars": 250000000,
+        "organism": "ADUS"
+      }
+    ],
+    "note": "Renglones del cuadro provincial de obras previstas para 2026. Dos renglones de 80 departamentos se mantienen separados porque así aparecen en el cuadro; confirmar si son etapas, lotes o líneas de financiamiento distintas."
+  }
 }
