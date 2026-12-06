@@ -97,6 +97,9 @@ Una publicación del Ministerio de Economía de Neuquén informa que San Patrici
 7. **Monitoreo geoespacial de suelo productivo.** Cruzar series SENASA, catastro, imágenes satelitales y observación de campo permitiría distinguir cambios de uso del suelo; todavía faltan polígonos y validación.
 8. **Servicios digitales accesibles para personas mayores.** El proyecto de 32 viviendas justifica investigar accesibilidad, cuidados, movilidad, conectividad y comunicación comunitaria antes de diseñar soluciones.
 9. **Observatorio de obras y compromisos territoriales.** Un historial trazable de anuncios, presupuesto, licitación, avance, recepción y operación puede ayudar a detectar demoras y brechas de cobertura.
+10. **Tablero de obligaciones y ejecución fiscal.** Los reportes 2025 justifican analizar vencimientos, pagos, saldos y diferencias entre recursos y gastos, sin mezclar perímetros contables.
+11. **Plataforma digital del Camino del Vino.** Integrar bodegas, experiencias, gastronomía, recorridos y accesibilidad, después de verificar prestadores y estado del circuito.
+12. **Analítica agregada de SANPI.** Medir temas de consulta, derivaciones y resolución con autorización y datos anonimizados, sin duplicar el asistente ni acceder a conversaciones personales.
 
 Todas estas oportunidades son hipótesis de trabajo. No son proyectos aprobados ni demandas verificadas.
 
