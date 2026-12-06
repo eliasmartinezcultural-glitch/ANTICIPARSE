@@ -7,7 +7,10 @@
 - [x] Arquitectura documental inicial.
 - [x] Diccionario y plantillas de datos.
 - [ ] Revisión del modelo con necesidades reales del territorio.
-- [ ] Activar GitHub Pages y validar visualización móvil.
+- [x] Incorporar Centro de anticipación con señales, agenda de verificación e hipótesis filtrables.
+- [ ] Corregir y auditar cifras visibles entre portada, base JSON e informes.
+- [ ] Definir acceso privado antes de incorporar documentación interna.
+- [ ] Validar visualización móvil y navegación completa.
 
 ## Fase 1 — Primer inventario verificable
 
@@ -34,6 +37,11 @@ Meta de trabajo sugerida: un primer lote de 30 a 50 fichas bien documentadas. Es
 - Evitar inferencias a escalas geográficas no soportadas por los datos.
 
 ## Fase 4 — Motor de oportunidades
+
+- Conectar cada señal con fuentes, proyectos e indicadores relacionados.
+- Incorporar agenda de verificación con fecha, responsable y resultado del contraste.
+- Definir umbrales sólo cuando existan series suficientes y comparables.
+- Mantener separados alerta documental, cambio estadístico, hipótesis y pronóstico.
 
 - Diseñar reglas explícitas de cruce.
 - Formular hipótesis con evidencia enlazada.
