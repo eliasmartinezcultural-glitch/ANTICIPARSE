@@ -1,0 +1,499 @@
+{
+  "metadata": {
+    "title": "Base territorial estructurada — San Patricio del Chañar",
+    "version": "0.2.0",
+    "cutoff_date": "2026-12-05",
+    "method": "Datos observados publicados, cálculos derivados y oportunidades hipotéticas separados por tipo de evidencia.",
+    "currency_policy": "No comparar importes nominales de distintos años sin deflactar.",
+    "privacy": "No contiene datos personales ni aportes privados."
+  },
+  "sources": [
+    {
+      "id": "SENASA-ANUARIO-2025",
+      "name": "Anuario Estadístico 2025 — Centro Regional Patagonia Norte",
+      "institution": "SENASA",
+      "date": "2026-06",
+      "url": "https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf",
+      "type": "estadistica_oficial",
+      "scope": "Neuquén por localidad; serie 2016–2025",
+      "confidence": "alta_para_la_variable_publicada",
+      "limitations": "Superficie registrada de frutas de pepita; no mide por sí sola productividad, rentabilidad, abandono físico ni uso actual del suelo."
+    },
+    {
+      "id": "ECONOMIA-NQN-MUNI-2024",
+      "name": "Ficha municipal — San Patricio del Chañar",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "2024",
+      "url": "https://www.economianqn.gob.ar/contenido/file/10803",
+      "type": "estadistica_y_finanzas_publicas",
+      "scope": "Gobierno local; población Censo 2022 y transferencias/recaudación 2023–2024",
+      "confidence": "media_alta_para_lo_publicado",
+      "limitations": "El documento mezcla períodos y cifras nominales; no representa un presupuesto 2026 ni permite comparar poder adquisitivo sin actualización."
+    },
+    {
+      "id": "NQN-OBRA-EPET26-2026",
+      "name": "Avance de obra del edificio EPET 26",
+      "institution": "Neuquén Informa",
+      "date": "2026-09-26",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion",
+      "type": "comunicacion_oficial",
+      "scope": "Obra educativa local",
+      "confidence": "media_alta_como_reporte_oficial",
+      "limitations": "Avance informado por el organismo; falta certificación independiente, fecha de terminación y puesta en servicio."
+    },
+    {
+      "id": "NQN-OBRA-SALA-2026",
+      "name": "Avance de sala de elaboración de alimentos",
+      "institution": "Neuquén Informa",
+      "date": "2026-10-02",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento",
+      "type": "comunicacion_oficial",
+      "scope": "Infraestructura productiva local",
+      "confidence": "media_alta_como_reporte_oficial",
+      "limitations": "Avance reportado 42,5%; no acredita habilitación, capacidad instalada ni volumen procesado."
+    },
+    {
+      "id": "NQN-OBRA-CLOACAS-2026",
+      "name": "Licitación pública 011/2026 — red cloacal 347 lotes",
+      "institution": "ADUS / Gobierno de Neuquén",
+      "date": "2026-11-14",
+      "url": "https://sistemas.viviendaneuquen.gov.ar/site/web/site/detalle?id=295",
+      "type": "licitacion_publica",
+      "scope": "Emprendimiento de 347 lotes; calles Villa La Angostura, calle 6 y Ruta Provincial 7",
+      "confidence": "alta_para_el_estado_del_procedimiento",
+      "limitations": "Apertura prevista 2026-12-16; al corte no equivale a adjudicación ni inicio de obra."
+    },
+    {
+      "id": "NQN-OBRA-ENERGIA-54-2026",
+      "name": "Habilitación eléctrica de 54 lotes en Costa Verde, Picada 3",
+      "institution": "EPEN / Neuquén Informa",
+      "date": "2026-09-07",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/09/07/263324-se-habilito-el-suministro-electrico-para-54-lotes-en-san-patricio-del-chanar",
+      "type": "comunicacion_oficial",
+      "scope": "54 lotes; 1.070 m de línea de media tensión y subestación 200 kVA",
+      "confidence": "media_alta_como_reporte_de_habilitacion",
+      "limitations": "No informa cantidad de conexiones efectivamente activas ni cobertura de otros servicios."
+    },
+    {
+      "id": "NQN-OBRA-GAS-347-2026",
+      "name": "Financiamiento de red de gas para 347 lotes",
+      "institution": "Gobierno de Neuquén",
+      "date": "2026-06-25",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/06/25/259663-la-provincia-financiara-la-red-de-gas-para-347-lotes-en-san-patricio-del-chanar",
+      "type": "financiamiento_anunciado",
+      "scope": "347 lotes",
+      "confidence": "media_alta_como_anuncio_de_financiamiento",
+      "limitations": "Requiere verificar transferencia, contratación, ejecución, recepción y conexiones."
+    },
+    {
+      "id": "NQN-OBRA-CDC-2026",
+      "name": "Adjudicación del Centro Deportivo Comunitario",
+      "institution": "Gobierno de Neuquén",
+      "date": "2026-10-09",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
+      "type": "adjudicacion",
+      "scope": "1.500 m²; plazo contractual informado 365 días",
+      "confidence": "media_alta_como_adjudicacion_reportada",
+      "limitations": "Adjudicación no significa obra terminada; verificar acta de inicio, certificados, plazo y recepción."
+    },
+    {
+      "id": "NQN-OBRA-CENTRO-DIA-2026",
+      "name": "Inicio de obra del Centro de Día",
+      "institution": "Neuquén Informa",
+      "date": "2026-07-20",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/07/20/260695-comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar",
+      "type": "obra_iniciada_reportada",
+      "scope": "75 m²; plazo anunciado 180 días",
+      "confidence": "media_como_reporte_oficial",
+      "limitations": "Verificar avance físico, terminación, equipamiento, habilitación y prestación efectiva."
+    }
+  ],
+  "indicators": [
+    {
+      "id": "pop-2022",
+      "name": "Población del gobierno local",
+      "value": 10888,
+      "unit": "personas",
+      "period": "Censo 2022",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2024",
+      "plain": "La ficha provincial consigna 10.888 habitantes para el gobierno local según el Censo 2022.",
+      "caution": "Usar la delimitación de gobierno local y la versión censal correspondiente; no confundir con población del departamento Añelo."
+    },
+    {
+      "id": "fruit-2025",
+      "name": "Superficie de frutas de pepita",
+      "value": 2141,
+      "unit": "hectáreas",
+      "period": "2025",
+      "status": "dato_publicado",
+      "source_id": "SENASA-ANUARIO-2025",
+      "plain": "San Patricio del Chañar registra 2.141 hectáreas de manzana y pera.",
+      "caution": "Es superficie registrada; no equivale a producción en toneladas ni rentabilidad."
+    },
+    {
+      "id": "fruit-change-2016-2025",
+      "name": "Cambio de superficie de pepita 2016–2025",
+      "value": -18.2824,
+      "unit": "porcentaje",
+      "period": "2016–2025",
+      "status": "calculo_derivado",
+      "source_id": "SENASA-ANUARIO-2025",
+      "formula": "(2141 / 2620 - 1) × 100",
+      "plain": "La superficie registrada cayó 479 hectáreas, cerca del 18,3%, entre 2016 y 2025.",
+      "caution": "No identifica la causa de la reducción."
+    },
+    {
+      "id": "fruit-change-2024-2025",
+      "name": "Cambio anual de superficie de pepita",
+      "value": -3.0783,
+      "unit": "porcentaje",
+      "period": "2024–2025",
+      "status": "calculo_derivado",
+      "source_id": "SENASA-ANUARIO-2025",
+      "formula": "(2141 / 2209 - 1) × 100",
+      "plain": "Entre 2024 y 2025 se redujeron 68 hectáreas registradas.",
+      "caution": "Variación de superficie, no producción anual."
+    },
+    {
+      "id": "provincial-share-2025",
+      "name": "Participación en la superficie provincial de pepita",
+      "value": 46.7161,
+      "unit": "porcentaje",
+      "period": "2025",
+      "status": "calculo_derivado",
+      "source_id": "SENASA-ANUARIO-2025",
+      "formula": "2141 / 4583 × 100",
+      "plain": "El Chañar concentra aproximadamente el 46,7% de la superficie de pepita registrada en Neuquén.",
+      "caution": "Participación en hectáreas registradas, no en valor económico ni toneladas."
+    },
+    {
+      "id": "apple-share-local",
+      "name": "Manzana dentro de la superficie local de pepita",
+      "value": 63.1014,
+      "unit": "porcentaje",
+      "period": "2025",
+      "status": "calculo_derivado",
+      "source_id": "SENASA-ANUARIO-2025",
+      "formula": "1351 / 2141 × 100",
+      "plain": "Aproximadamente 63,1% de la superficie local de pepita corresponde a manzana; 36,9% a pera.",
+      "caution": "No describe variedades, rendimiento ni destino comercial."
+    }
+  ],
+  "series": [
+    {
+      "id": "chanar-pepita",
+      "name": "San Patricio del Chañar",
+      "unit": "ha",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "values": [
+        2620,
+        2568,
+        2515,
+        2354,
+        2371,
+        2334,
+        2243,
+        2207,
+        2209,
+        2141
+      ],
+      "source_id": "SENASA-ANUARIO-2025"
+    },
+    {
+      "id": "centenario-pepita",
+      "name": "Centenario",
+      "unit": "ha",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "values": [
+        1238,
+        1062,
+        1019,
+        886,
+        898,
+        888,
+        900,
+        882,
+        836,
+        784
+      ],
+      "source_id": "SENASA-ANUARIO-2025"
+    },
+    {
+      "id": "anelo-pepita",
+      "name": "Añelo",
+      "unit": "ha",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "values": [
+        730,
+        722,
+        719,
+        724,
+        724,
+        720,
+        720,
+        715,
+        715,
+        717
+      ],
+      "source_id": "SENASA-ANUARIO-2025"
+    },
+    {
+      "id": "vista-alegre-pepita",
+      "name": "Vista Alegre",
+      "unit": "ha",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "values": [
+        498,
+        538,
+        493,
+        433,
+        449,
+        445,
+        415,
+        402,
+        390,
+        386
+      ],
+      "source_id": "SENASA-ANUARIO-2025"
+    },
+    {
+      "id": "neuquen-total-pepita",
+      "name": "Neuquén total",
+      "unit": "ha",
+      "years": [
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ],
+      "values": [
+        5959,
+        5606,
+        5460,
+        5003,
+        5066,
+        5003,
+        4871,
+        4770,
+        4714,
+        4583
+      ],
+      "source_id": "SENASA-ANUARIO-2025"
+    }
+  ],
+  "crop_mix_2025": {
+    "source_id": "SENASA-ANUARIO-2025",
+    "unit": "ha",
+    "items": [
+      {
+        "name": "Manzana",
+        "value": 1351
+      },
+      {
+        "name": "Pera",
+        "value": 790
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "P-EPET26",
+      "name": "Nuevo edificio EPET 26",
+      "stage": "avance_reportado",
+      "progress": 70,
+      "progress_note": "Más del 70% informado el 26/09/2026",
+      "date": "2026-09-26",
+      "area_m2": 4940,
+      "source_id": "NQN-OBRA-EPET26-2026",
+      "next_check": "Certificación de avance actual, finalización, equipamiento y habilitación."
+    },
+    {
+      "id": "P-SALA-ALIMENTOS",
+      "name": "Sala comunitaria de elaboración de alimentos",
+      "stage": "obra_en_ejecucion_reportada",
+      "progress": 42.5,
+      "progress_note": "42,5% de avance informado el 02/10/2026",
+      "date": "2026-10-02",
+      "area_m2": 190,
+      "source_id": "NQN-OBRA-SALA-2026",
+      "next_check": "Avance actualizado, habilitación sanitaria, modelo de gestión, capacidad y usuarios."
+    },
+    {
+      "id": "P-CLOACAS-347",
+      "name": "Red cloacal para 347 lotes",
+      "stage": "licitacion_convocada",
+      "progress": null,
+      "progress_note": "Apertura de ofertas prevista para el 16/12/2026",
+      "date": "2026-11-14",
+      "budget_ars": 1216088116.45,
+      "deadline_days": 180,
+      "source_id": "NQN-OBRA-CLOACAS-2026",
+      "next_check": "Resultado de apertura, adjudicación, contrato, inicio, certificados y recepción."
+    },
+    {
+      "id": "P-ELECTRICIDAD-54",
+      "name": "Infraestructura eléctrica Costa Verde / Picada 3",
+      "stage": "habilitada_reportada",
+      "progress": 100,
+      "progress_note": "Servicio habilitado para 54 lotes según EPEN, 07/09/2026",
+      "date": "2026-09-07",
+      "meters": 1070,
+      "transformer_kva": 200,
+      "source_id": "NQN-OBRA-ENERGIA-54-2026",
+      "next_check": "Conexiones efectivas, continuidad y cobertura complementaria."
+    },
+    {
+      "id": "P-GAS-347",
+      "name": "Red de gas para 347 lotes",
+      "stage": "financiamiento_aprobado_reportado",
+      "progress": null,
+      "progress_note": "Aporte reintegrable informado el 25/06/2026",
+      "date": "2026-06-25",
+      "source_id": "NQN-OBRA-GAS-347-2026",
+      "next_check": "Transferencia, contratación, ejecución, recepción y hogares conectados."
+    },
+    {
+      "id": "P-CDC",
+      "name": "Centro Deportivo Comunitario",
+      "stage": "adjudicada",
+      "progress": null,
+      "progress_note": "Adjudicación reportada el 09/10/2026; plazo previsto 365 días",
+      "date": "2026-10-09",
+      "budget_ars": 4360200000,
+      "area_m2": 1500,
+      "deadline_days": 365,
+      "source_id": "NQN-OBRA-CDC-2026",
+      "next_check": "Acta de inicio, cronograma, certificaciones y equipamiento."
+    },
+    {
+      "id": "P-CENTRO-DIA",
+      "name": "Centro de Día",
+      "stage": "obra_iniciada_reportada",
+      "progress": null,
+      "progress_note": "Inicio reportado el 20/07/2026; 75 m² y plazo anunciado de 180 días",
+      "date": "2026-07-20",
+      "area_m2": 75,
+      "deadline_days": 180,
+      "source_id": "NQN-OBRA-CENTRO-DIA-2026",
+      "next_check": "Avance actual, finalización, equipo profesional, horarios y prestación efectiva."
+    }
+  ],
+  "opportunities": [
+    {
+      "id": "O-AGRO-01",
+      "title": "Servicios para reconversión y eficiencia frutícola",
+      "type": "hipotesis_a_investigar",
+      "signal": "La superficie de pepita local se redujo 18,3% entre 2016 y 2025; en 2025 el Chañar aún concentra 46,7% de la superficie provincial.",
+      "need": "Comprender causas, estado de montes, costos, agua, mano de obra y acceso a mercados.",
+      "possible_response": "Servicios de diagnóstico productivo, riego eficiente, poda, renovación, trazabilidad, mantenimiento y comercialización asociativa.",
+      "missing": "Datos de productividad por hectárea, rentabilidad, edad y estado de montes, consumo de agua, empleo y disponibilidad de mano de obra.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "SENASA-ANUARIO-2025"
+      ]
+    },
+    {
+      "id": "O-AGRO-02",
+      "title": "Activación de la sala de elaboración como plataforma productiva",
+      "type": "hipotesis_a_investigar",
+      "signal": "Obra de 190 m² con 42,5% de avance reportado en octubre de 2026.",
+      "need": "Emprendedores y productores pueden necesitar infraestructura habilitada para transformar alimentos.",
+      "possible_response": "Servicios de capacitación, diseño de productos, marca, fotografía, comercialización, logística y articulación con comercios.",
+      "missing": "Modelo de administración, habilitaciones, costos de uso, capacidad horaria, demanda y productos admitidos.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "NQN-OBRA-SALA-2026"
+      ]
+    },
+    {
+      "id": "O-URB-01",
+      "title": "Seguimiento de cobertura de servicios por lote y sector",
+      "type": "hipotesis_a_investigar",
+      "signal": "Hay proyectos para 347 lotes de gas y cloacas, y una intervención eléctrica habilitada para 54 lotes en Costa Verde.",
+      "need": "Evitar que la expansión habitacional quede desacompasada de los servicios y equipamientos.",
+      "possible_response": "Tablero de cobertura por sector, seguimiento de obras y mapa de brechas de infraestructura.",
+      "missing": "Polígonos de lotes, hogares ocupados, redes existentes, conexiones efectivas, agua, drenaje y fechas de recepción.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "NQN-OBRA-CLOACAS-2026",
+        "NQN-OBRA-GAS-347-2026",
+        "NQN-OBRA-ENERGIA-54-2026"
+      ]
+    },
+    {
+      "id": "O-EDU-01",
+      "title": "Proveedores y formación vinculados a educación técnica",
+      "type": "hipotesis_a_investigar",
+      "signal": "La EPET 26 tiene un edificio de 4.940 m² con más del 70% de avance informado en septiembre de 2026.",
+      "need": "Vincular capacidades educativas con necesidades técnicas y productivas locales.",
+      "possible_response": "Mapa de prácticas, proveedores, formación complementaria y servicios técnicos locales.",
+      "missing": "Orientaciones, matrícula, equipamiento, perfiles de egreso, demanda empresarial y convenios vigentes.",
+      "priority": "media_para_investigar",
+      "source_ids": [
+        "NQN-OBRA-EPET26-2026"
+      ]
+    },
+    {
+      "id": "O-CULT-01",
+      "title": "Economía cultural, memoria y turismo de cercanía",
+      "type": "hipotesis_a_investigar",
+      "signal": "El portal municipal presenta fiesta, bodegas, gastronomía y circuitos agroturísticos; el inventario actual de oferta no está consolidado.",
+      "need": "Hacer visible la oferta real, mejorar su acceso y conectar cultura, patrimonio y economía local.",
+      "possible_response": "Directorio validado, mapas de experiencias, archivo audiovisual, contenidos interpretativos y herramientas de reserva/contacto.",
+      "missing": "Prestadores activos, calendario actualizado, visitantes, estacionalidad, accesibilidad, capacidad y gasto turístico.",
+      "priority": "media_para_investigar",
+      "source_ids": []
+    }
+  ]
+}
