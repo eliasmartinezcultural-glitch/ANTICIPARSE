@@ -16,32 +16,79 @@ const $$ = (selector, root=document) => [...root.querySelectorAll(selector)];
 const domainList = $("#domain-list");
 const moduleGrid = $("#module-grid");
 const views = $$(".page-view");
-
+let intelligence = null;
+const fmt = (n,d=0) => new Intl.NumberFormat("es-AR",{maximumFractionDigits:d}).format(n);
+const pct = n => (n>0?"+":"")+fmt(n,1)+"%";
 function renderModules(){
-  domainList.innerHTML = MODULES.map(m=>`<button class="domain-link" data-module="${m.id}">${m.name}</button>`).join("");
-  moduleGrid.innerHTML = MODULES.map((m,i)=>`<button class="module-card" data-module="${m.id}"><div class="module-top"><span class="module-icon">${m.icon}</span><span class="module-index">0${i+1}</span></div><h3>${m.name}</h3><p>${m.description}</p><span class="module-status">○ PENDIENTE DE RELEVAMIENTO</span></button>`).join("");
+ domainList.innerHTML=MODULES.map(m=>`<button class="domain-link" data-module="${m.id}">${m.name}</button>`).join("");
+ moduleGrid.innerHTML=MODULES.map((m,i)=>`<button class="module-card" data-module="${m.id}"><div class="module-top"><span class="module-icon">${m.icon}</span><span class="module-index">0${i+1}</span></div><h3>${m.name}</h3><p>${m.description}</p><span class="module-status">○ PENDIENTE DE RELEVAMIENTO</span></button>`).join("");
 }
 function showView(name){
-  views.forEach(v=>v.classList.toggle("active",v.id===`view-${name}`));
-  $$(".nav-link").forEach(b=>b.classList.toggle("active",b.dataset.view===name));
-  $("#sidebar").classList.remove("open");
-  window.scrollTo({top:0,behavior:"smooth"});
+ views.forEach(v=>v.classList.toggle("active",v.id===`view-${name}`));
+ $$(".nav-link").forEach(b=>b.classList.toggle("active",b.dataset.view===name));
+ $("#sidebar").classList.remove("open");
+ window.scrollTo({top:0,behavior:"smooth"});
 }
 function showModule(id){
-  const m=MODULES.find(item=>item.id===id);
-  if(!m)return;
-  $("#detail-kicker").textContent="DIMENSIÓN DE ANÁLISIS";
-  $("#detail-title").textContent=m.name;
-  $("#detail-description").textContent=m.description;
-  $("#detail-content").innerHTML=`<h3>Qué vamos a conocer</h3><ul>${m.scope.map(item=>`<li>${item}</li>`).join("")}</ul><h3>Condiciones para incorporar información</h3><ul><li>Identificar fuente y fecha de referencia.</li><li>Definir escala geográfica y cobertura.</li><li>Registrar método y responsable de verificación.</li><li>Asignar nivel de acceso y revisar posibles datos personales.</li></ul>`;
-  showView("detalle");
+ const m=MODULES.find(item=>item.id===id);if(!m)return;
+ $("#detail-kicker").textContent="DIMENSIÓN DE ANÁLISIS";
+ $("#detail-title").textContent=m.name;$("#detail-description").textContent=m.description;
+ $("#detail-content").innerHTML=`<h3>Qué vamos a conocer</h3><ul>${m.scope.map(item=>`<li>${item}</li>`).join("")}</ul><h3>Condiciones para incorporar información</h3><ul><li>Identificar fuente y fecha de referencia.</li><li>Definir escala geográfica y cobertura.</li><li>Registrar método y responsable de verificación.</li><li>Asignar nivel de acceso y revisar posibles datos personales.</li></ul>`;
+ showView("detalle");
+}
+function lineChart(series){
+ const W=760,H=270,L=58,R=18,T=18,B=36,all=series.flatMap(s=>s.values),max=Math.ceil(Math.max(...all)/500)*500,min=0;
+ const x=i=>L+i*(W-L-R)/(series[0].years.length-1),y=v=>H-B-(v-min)*(H-T-B)/(max-min);
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Evolución de hectáreas de frutas de pepita entre 2016 y 2025">`;
+ for(let t=0;t<=4;t++){const v=max*t/4,yy=y(v);svg+=`<line x1="${L}" y1="${yy}" x2="${W-R}" y2="${yy}" stroke="#e8eeea"/><text x="${L-10}" y="${yy+4}" text-anchor="end" font-size="11" fill="#82918b">${fmt(v)}</text>`;}
+ series.forEach((s,idx)=>{const points=s.values.map((v,i)=>`${x(i)},${y(v)}`).join(" ");svg+=`<polyline points="${points}" fill="none" stroke="${idx===0?"#2f796e":"#b5c5bc"}" stroke-width="${idx===0?4:2}" stroke-linecap="round" stroke-linejoin="round"/>`;if(idx===0)s.values.forEach((v,i)=>svg+=`<circle cx="${x(i)}" cy="${y(v)}" r="4" fill="#2f796e"><title>${s.years[i]}: ${fmt(v)} ha</title></circle>`);});
+ series[0].years.forEach((yr,i)=>{if(i%2===0||i===9)svg+=`<text x="${x(i)}" y="${H-10}" text-anchor="middle" font-size="11" fill="#82918b">${yr}</text>`;});
+ svg+="</svg>";return svg;
+}
+function barChart(rows){
+ const W=760,rowH=46,H=rows.length*rowH+16,L=165,R=60,top=8,max=0;
+ const vals=rows.map(r=>r.change),limit=Math.max(...vals.map(Math.abs));
+ let svg=`<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Comparación de variación porcentual 2016 a 2025">`;
+ rows.forEach((r,i)=>{const yy=top+i*rowH+8,w=Math.abs(r.change)/limit*350,positive=r.change>=0;svg+=`<text x="${L-12}" y="${yy+10}" text-anchor="end" font-size="12" fill="#536b63">${r.name}</text><rect x="${L}" y="${yy-3}" width="350" height="17" rx="4" fill="#f0f3f0"/><rect x="${L}" y="${yy-3}" width="${w}" height="17" rx="4" fill="${positive?"#83ad94":"#c98272"}"/><text x="${L+350+12}" y="${yy+10}" font-size="12" fill="#536b63">${pct(r.change)}</text>`;});
+ svg+="</svg>";return svg;
+}
+function renderAnalysis(){
+ const s= intelligence.series.find(x=>x.id==="chanar-pepita"),v0=s.values[0],v1=s.values.at(-1),drop=v1-v0,change=(v1/v0-1)*100;
+ const province=intelligence.series.find(x=>x.id==="neuquen-total-pepita"),provShare=v1/province.values.at(-1)*100;
+ const pop=intelligence.indicators.find(x=>x.id==="pop-2022");
+ $("#analysis-kpis").innerHTML=[
+  ["10.888","Habitantes","Censo 2022 · gobierno local"],
+  [fmt(v1)+" ha","Superficie de pepita","SENASA · 2025"],
+  [pct(change),"Cambio 2016–2025",fmt(Math.abs(drop))+" hectáreas menos"],
+  [fmt(provShare,1)+"%","Peso provincial","Participación en superficie neuquina"]
+ ].map(k=>`<article class="metric-card"><span class="metric-label">${k[1]}</span><strong>${k[0]}</strong><small>${k[2]}</small></article>`).join("");
+ $("#chart-chanar").innerHTML=lineChart([s]);
+ $("#chart-crops").innerHTML=`<div class="donut-wrap"><div class="donut-chart" style="background:conic-gradient(#2f796e 0 63.1%,#d9b77d 63.1% 100%)"><div class="donut-hole"><strong>2.141</strong><small>hectáreas</small></div></div><div class="donut-legend"><span><i style="background:#2f796e"></i>Manzana · 1.351 ha · 63,1%</span><span><i style="background:#d9b77d"></i>Pera · 790 ha · 36,9%</span></div></div>`;
+ const comps=["chanar-pepita","centenario-pepita","anelo-pepita","vista-alegre-pepita","neuquen-total-pepita"].map(id=>{const q=intelligence.series.find(s=>s.id===id);return{name:q.name,change:(q.values.at(-1)/q.values[0]-1)*100};});
+ $("#chart-comparison").innerHTML=barChart(comps);
+ $("#analysis-conclusions").innerHTML=[
+  ["La producción frutícola se redujo","La superficie registrada pasó de 2.620 a 2.141 hectáreas entre 2016 y 2025. Son 479 hectáreas menos (-18,3%).","Dato publicado + cálculo propio."],
+  ["El Chañar mantiene un peso provincial alto","En 2025 concentra aproximadamente el 46,7% de la superficie de pepita registrada en Neuquén, aunque también perdió superficie.","Participación calculada sobre cuadros comparables de SENASA."],
+  ["La caída local fue menor que la provincial","Entre 2016 y 2025, la reducción local fue de 18,3%; el total neuquino cayó 23,1%. Añelo casi se mantuvo (-1,8%), mientras Centenario cayó 36,7%.","Comparación de superficie; no implica igual estructura productiva."],
+  ["Hay obras en etapas muy distintas","Algunas iniciativas están habilitadas o avanzadas; otras sólo tienen financiamiento o licitación convocada. No deben contarse como servicios disponibles.","Seguimiento de proyectos; verificar hitos y resultados."]
+ ].map(c=>`<article class="panel conclusion-card"><h3>${c[0]}</h3><p>${c[1]}</p><small>${c[2]}</small></article>`).join("");
+}
+function renderProjects(){
+ const stageLabel={avance_reportado:"Avance reportado",obra_en_ejecucion_reportada:"En ejecución reportada",licitacion_convocada:"Licitación convocada",habilitada_reportada:"Habilitada reportada",financiamiento_aprobado_reportado:"Financiamiento reportado",adjudicada:"Adjudicada",obra_iniciada_reportada:"Inicio reportado"};
+ $("#projects-board").innerHTML=intelligence.projects.map(p=>`<article class="panel project-card"><div class="project-head"><span class="panel-kicker">${p.date}</span><span class="status-pill">${stageLabel[p.stage]||p.stage}</span></div><h3>${p.name}</h3><p>${p.progress_note}</p>${p.progress!==null?`<div class="progress-track"><span style="width:${p.progress}%"></span></div>`: ""}<div class="project-next"><strong>Qué verificar:</strong> ${p.next_check}</div><a href="${intelligence.sources.find(s=>s.id===p.source_id).url}" target="_blank" rel="noopener">Fuente del registro ↗</a></article>`).join("");
+}
+function renderOpportunities(){
+ $("#opportunities-board").innerHTML=intelligence.opportunities.map((o,i)=>`<article class="panel opportunity-card"><div class="panel-kicker">HIPÓTESIS ${String(i+1).padStart(2,"0")} · ${o.priority.replaceAll("_"," ").toUpperCase()}</div><h3>${o.title}</h3><p><strong>Señal:</strong> ${o.signal}</p><p><strong>Necesidad:</strong> ${o.need}</p><p><strong>Posible respuesta:</strong> ${o.possible_response}</p><p><strong>Falta investigar:</strong> ${o.missing}</p><span class="status-pill">NO VALIDADA · REQUIERE INVESTIGACIÓN</span></article>`).join("");
+}
+async function loadIntelligence(){
+ try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();}
+ catch(error){console.error(error);const el=$("#analysis-conclusions");if(el)el.innerHTML='<article class="panel conclusion-card"><h3>Base de datos no disponible</h3><p>Revisar la ruta data/inteligencia-territorial.json.</p></article>';}
 }
 renderModules();
 document.addEventListener("click",event=>{
-  const moduleButton=event.target.closest("[data-module]");
-  if(moduleButton){showModule(moduleButton.dataset.module);return;}
-  const viewButton=event.target.closest("[data-view]");
-  if(viewButton){showView(viewButton.dataset.view);return;}
+ const moduleButton=event.target.closest("[data-module]");if(moduleButton){showModule(moduleButton.dataset.module);return;}
+ const viewButton=event.target.closest("[data-view]");if(viewButton){showView(viewButton.dataset.view);return;}
 });
 $("#back-home").addEventListener("click",()=>showView("inicio"));
 $("#mobile-menu").addEventListener("click",()=>$("#sidebar").classList.toggle("open"));
+loadIntelligence();
