@@ -139,6 +139,28 @@
       "scope": "Cinturón verde y ciudades aledañas: Añelo, San Patricio del Chañar y Senillosa",
       "confidence": "media_para_el_agregado_regional",
       "limitations": "Las 344 hectáreas corresponden al conjunto territorial, no a San Patricio del Chañar por separado."
+    },
+    {
+      "id": "ESTADISTICA-NQN-CENSO-2022",
+      "name": "Tableros del Censo 2022 por gobierno local y radios censales",
+      "institution": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "date": "actualizado 2026-11-18",
+      "url": "https://estadisticaneuquen.gob.ar/apps/censo2022/",
+      "type": "estadistica_oficial",
+      "scope": "Provincia, departamentos, regiones y gobiernos locales; indicadores seleccionados por escala",
+      "confidence": "alta_como_portal_oficial",
+      "limitations": "Descargar cada cuadro y respetar universo, geografía y revisiones censales; no todos los indicadores están disponibles a escala local."
+    },
+    {
+      "id": "GEODATOS-NQN",
+      "name": "Catálogo geoespacial provincial",
+      "institution": "Dirección Provincial de Estadística y Censos de Neuquén",
+      "date": "consulta 2026-12-05",
+      "url": "https://www.estadisticaneuquen.gob.ar/apps/catalogo_geoespacial/",
+      "type": "catalogo_geoespacial",
+      "scope": "Datasets, mapas, documentos cartográficos y tableros provinciales",
+      "confidence": "alta_como_catalogo_institucional",
+      "limitations": "Cada capa requiere revisar fecha, metadatos, escala, licencia y sistema de referencia."
     }
   ],
   "indicators": [
@@ -662,6 +684,47 @@
       "priority": "media_para_investigar",
       "source_ids": [
         "ECONOMIA-NQN-MUNI-2026"
+      ]
+    },
+    {
+      "id": "O-GEO-01",
+      "title": "Monitoreo de cambios en el suelo productivo",
+      "type": "hipotesis_a_investigar",
+      "signal": "La superficie de pepita local cayó 18,3% entre 2016 y 2025 y la localidad conserva el 46,7% de la superficie provincial registrada.",
+      "need": "Distinguir cambios de cultivo, abandono, urbanización, infraestructura y variaciones registrales.",
+      "possible_response": "Sistema geoespacial de observación periódica con imágenes satelitales, catastro, cartografía oficial y registros productivos.",
+      "missing": "Polígonos parcelarios autorizados, imágenes históricas comparables, validación de campo y datos de uso actual del suelo.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "SENASA-ANUARIO-2025",
+        "GEODATOS-NQN"
+      ]
+    },
+    {
+      "id": "O-AGING-01",
+      "title": "Servicios digitales accesibles para viviendas de personas mayores",
+      "type": "hipotesis_a_investigar",
+      "signal": "Se informó un proyecto de 32 viviendas para adultos mayores, con 26 monoambientes y 6 unidades de dos ambientes.",
+      "need": "Conocer qué servicios, cuidados, movilidad, comunicación y accesibilidad acompañarán el conjunto habitacional.",
+      "possible_response": "Directorio accesible de servicios, agenda de actividades, comunicación comunitaria y herramientas simples de orientación y acompañamiento.",
+      "missing": "Proyecto ejecutivo, perfil de residentes, servicios de salud y cuidados, conectividad, accesibilidad y modelo de gestión.",
+      "priority": "media_para_investigar",
+      "source_ids": [
+        "NQN-NEWS-HOUSING-2026"
+      ]
+    },
+    {
+      "id": "O-DATA-01",
+      "title": "Observatorio de obras, servicios y compromisos territoriales",
+      "type": "hipotesis_a_investigar",
+      "signal": "Hay 9 proyectos locales registrados y 11 renglones de obras provinciales previstas en el perfil municipal 2026.",
+      "need": "Conectar anuncios, presupuesto, licitación, avance, recepción y disponibilidad efectiva en un solo historial trazable.",
+      "possible_response": "Tablero de seguimiento con expedientes, hitos, fechas, montos nominales, mapas y alertas de actualización.",
+      "missing": "Expedientes, contratos, certificados, polígonos, actas de recepción y responsables operativos.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "ECONOMIA-NQN-MUNI-2026",
+        "NQN-OBRA-CLOACAS-2026"
       ]
     }
   ],
