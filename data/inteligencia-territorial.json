@@ -227,6 +227,28 @@
       "scope": "Picada 1 y circuito de bodegas local",
       "confidence": "media_como_reporte_de_relevamiento",
       "limitations": "El relevamiento del trazado no acredita construcción, finalización ni apertura al tránsito turístico."
+    },
+    {
+      "id": "NQN-SANPI-2026",
+      "name": "SANPI: asistente virtual municipal y herramientas de integrabilidad",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "2026 (fecha exacta no indicada)",
+      "url": "https://www.economianqn.gob.ar/contenido/noticia/13273",
+      "type": "comunicacion_oficial_transformacion_digital",
+      "scope": "San Patricio del Chañar; asistente virtual municipal por WhatsApp",
+      "confidence": "alta_como_descripcion_oficial_del_servicio",
+      "limitations": "No publica métricas de uso, resolución, tiempos de respuesta ni API disponible. No asumir acceso a datos ni permisos de integración."
+    },
+    {
+      "id": "NQN-MUNICIPAL-DIGITAL-2026",
+      "name": "Municipios neuquinos avanzan hacia un Estado conectado",
+      "institution": "Neuquén Informa",
+      "date": "2026-12-02",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/02/268230-menos-papeles-mas-tramites-resueltos-municipios-neuquinos-avanzan-hacia-un-estado-conectado",
+      "type": "comunicacion_oficial_transformacion_digital",
+      "scope": "23 gobiernos locales; más de 47.000 consultas digitales agregadas en municipios conectados",
+      "confidence": "media_alta_como_balance_oficial_provincial",
+      "limitations": "Las 47.000 consultas corresponden al conjunto provincial conectado; no atribuirlas a San Patricio del Chañar."
     }
   ],
   "indicators": [
@@ -877,6 +899,20 @@
         "NQN-ENOTOURISM-2026",
         "NQN-CAMINO-VINO-2025"
       ]
+    },
+    {
+      "id": "O-SANPI-01",
+      "title": "Analítica agregada de demanda y resolución de SANPI",
+      "type": "hipotesis_a_investigar",
+      "signal": "San Patricio del Chañar ya cuenta con SANPI, asistente municipal por WhatsApp con IA, consultas, pagos e integrabilidad reportada.",
+      "need": "Saber qué necesitan los vecinos, qué consultas se repiten, cuáles se resuelven y dónde se atascan los trámites.",
+      "possible_response": "Tablero interno de métricas agregadas: temas, horarios, derivaciones, resolución, tiempos y brechas de información.",
+      "missing": "Acceso institucional autorizado, métricas anonimizadas, definiciones de resolución, políticas de retención y permisos técnicos. No acceder a conversaciones personales.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "NQN-SANPI-2026",
+        "NQN-MUNICIPAL-DIGITAL-2026"
+      ]
     }
   ],
   "employment_series": {
@@ -1036,6 +1072,16 @@
       "geography": "Provincia de Neuquén; la fuente indica que 90% se concentra en el departamento Añelo, entre Añelo y San Patricio del Chañar",
       "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/02/13/255172-bodegas-neuquinas-participaron-de-la-feria-vinexpo-paris",
       "caution": "No asignar el 90% ni las 1.500 ha a San Patricio del Chañar exclusivamente; la cifra difiere de otra publicación de 2025 y requiere reconciliar definiciones."
+    },
+    {
+      "id": "municipal-digital-queries-2026",
+      "name": "Consultas digitales realizadas por municipios conectados",
+      "value": 47000,
+      "unit": "consultas",
+      "period": "Balance 2026",
+      "geography": "23 gobiernos locales neuquinos en conjunto",
+      "source_url": "https://www.neuqueninforma.gob.ar/noticias/2026/12/02/268230-menos-papeles-mas-tramites-resueltos-municipios-neuquinos-avanzan-hacia-un-estado-conectado",
+      "caution": "Dato provincial agregado; no corresponde al uso de SANPI ni al Chañar exclusivamente."
     }
   ],
   "asset_inventory": {
@@ -1220,6 +1266,37 @@
       "source_ids": [
         "NQN-ENOTOURISM-2026"
       ]
+    }
+  ],
+  "digital_capabilities": [
+    {
+      "id": "SANPI",
+      "name": "SANPI — asistente virtual municipal",
+      "owner": "Municipalidad de San Patricio del Chañar",
+      "status": "operativo_reportado",
+      "channel": "WhatsApp",
+      "capabilities": [
+        "Consultas frecuentes",
+        "Gestión de pagos",
+        "Atención reportada 24 horas",
+        "Inteligencia artificial",
+        "Servicios de integrabilidad"
+      ],
+      "source_ids": [
+        "NQN-SANPI-2026",
+        "NQN-MUNICIPAL-DIGITAL-2026"
+      ],
+      "known_metrics": [],
+      "unknowns": [
+        "Cantidad de consultas locales",
+        "Temas más consultados",
+        "Porcentaje de resolución",
+        "Tiempo de respuesta",
+        "Derivaciones a agentes",
+        "Satisfacción de usuarios",
+        "APIs o datos disponibles para integraciones autorizadas"
+      ],
+      "note": "SITCHA no debe duplicar el canal ciudadano. Puede estudiar necesidades agregadas y oportunidades de análisis interno, sólo con acceso autorizado y sin datos personales."
     }
   ]
 }
