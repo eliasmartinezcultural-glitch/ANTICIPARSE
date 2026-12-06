@@ -106,6 +106,17 @@
       "scope": "75 m²; plazo anunciado 180 días",
       "confidence": "media_como_reporte_oficial",
       "limitations": "Verificar avance físico, terminación, equipamiento, habilitación y prestación efectiva."
+    },
+    {
+      "id": "ECONOMIA-NQN-MUNI-2026",
+      "name": "Informe municipal San Patricio del Chañar — mayo 2026",
+      "institution": "Ministerio de Economía, Producción e Industria de Neuquén",
+      "date": "2026-05",
+      "url": "https://www.economianqn.gob.ar/contenido/file/12774",
+      "type": "estadistica_y_finanzas_publicas",
+      "scope": "Finanzas municipales, transferencias, recaudación y empleo municipal",
+      "confidence": "alta_para_tablas_publicadas",
+      "limitations": "Valores monetarios nominales; transferencias 2026 enero–abril y recaudación enero–abril no son años completos. Empleados municipales no equivalen al empleo total de la localidad."
     }
   ],
   "indicators": [
@@ -178,6 +189,39 @@
       "formula": "1351 / 2141 × 100",
       "plain": "Aproximadamente 63,1% de la superficie local de pepita corresponde a manzana; 36,9% a pera.",
       "caution": "No describe variedades, rendimiento ni destino comercial."
+    },
+    {
+      "id": "municipal-staff-mar-2026",
+      "name": "Empleados municipales",
+      "value": 312,
+      "unit": "personas",
+      "period": "marzo 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "La ficha provincial registra 312 empleados municipales en marzo de 2026.",
+      "caution": "Es empleo del gobierno municipal, no el total de personas ocupadas en San Patricio del Chañar."
+    },
+    {
+      "id": "prov-transfers-jan-apr-2026",
+      "name": "Transferencias provinciales acumuladas",
+      "value": 3027041466,
+      "unit": "ARS nominales",
+      "period": "enero–abril 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "La ficha provincial registra $3.027 millones de transferencias provinciales acumuladas entre enero y abril de 2026.",
+      "caution": "Cuatro meses; pesos nominales; no es el presupuesto municipal total ni permite comparar poder adquisitivo sin deflactar."
+    },
+    {
+      "id": "municipal-revenue-jan-apr-2026",
+      "name": "Recaudación municipal acumulada",
+      "value": 1600772548,
+      "unit": "ARS nominales",
+      "period": "enero–abril 2026",
+      "status": "dato_publicado",
+      "source_id": "ECONOMIA-NQN-MUNI-2026",
+      "plain": "La ficha provincial registra $1.600 millones de recaudación municipal acumulada entre enero y abril de 2026.",
+      "caution": "Cuatro meses; pesos nominales; revisar conceptos y criterios contables antes de calcular autonomía fiscal."
     }
   ],
   "series": [
@@ -494,6 +538,145 @@
       "missing": "Prestadores activos, calendario actualizado, visitantes, estacionalidad, accesibilidad, capacidad y gasto turístico.",
       "priority": "media_para_investigar",
       "source_ids": []
+    }
+  ],
+  "employment_series": {
+    "source_id": "ECONOMIA-NQN-MUNI-2026",
+    "unit": "empleados municipales",
+    "periods": [
+      "ene-25",
+      "feb-25",
+      "mar-25",
+      "abr-25",
+      "may-25",
+      "jun-25",
+      "jul-25",
+      "ago-25",
+      "sep-25",
+      "oct-25",
+      "nov-25",
+      "dic-25",
+      "ene-26",
+      "feb-26",
+      "mar-26"
+    ],
+    "values": [
+      357,
+      362,
+      345,
+      346,
+      342,
+      342,
+      338,
+      336,
+      335,
+      343,
+      343,
+      341,
+      313,
+      308,
+      312
+    ],
+    "note": "Conteo de personal municipal informado por el Ministerio de Economía provincial. No representa empleo total de la localidad."
+  },
+  "finance_2025": {
+    "source_id": "ECONOMIA-NQN-MUNI-2026",
+    "currency": "ARS nominales",
+    "transfers": [
+      {
+        "name": "Coparticipación neta",
+        "value": 9079192024
+      },
+      {
+        "name": "Impuesto inmobiliario adicional",
+        "value": 87201461
+      },
+      {
+        "name": "Anticipo de coparticipación",
+        "value": 150000000
+      },
+      {
+        "name": "Aportes para otros gastos",
+        "value": 251220510
+      }
+    ],
+    "own_revenue": [
+      {
+        "name": "Impuesto automotor",
+        "value": 1529426230
+      },
+      {
+        "name": "Servicios retributivos",
+        "value": 581848767.3
+      },
+      {
+        "name": "Multas y recargos",
+        "value": 229693607.86
+      },
+      {
+        "name": "Contribución por mejoras",
+        "value": 172984976.18
+      },
+      {
+        "name": "Tasa ambiental y vialidad rural",
+        "value": 88340189.06
+      },
+      {
+        "name": "Derechos de oficina",
+        "value": 60520333.5
+      },
+      {
+        "name": "Otros",
+        "value": 42730877.67
+      },
+      {
+        "name": "Inspección, seguridad e higiene",
+        "value": 18399311.07
+      },
+      {
+        "name": "Venta de bienes de uso",
+        "value": 10484856.14
+      }
+    ],
+    "note": "Composición publicada para 2025. Montos nominales; no sumar categorías distintas de flujo fiscal sin considerar su naturaleza contable."
+  },
+  "finance_2026_q1_4": {
+    "source_id": "ECONOMIA-NQN-MUNI-2026",
+    "period": "enero–abril 2026",
+    "transfers_total": 3027041466,
+    "own_revenue_total": 1600772548,
+    "employee_payroll": [
+      {
+        "month": "ene-26",
+        "employees": 313,
+        "gross_payroll": 721216470,
+        "average_gross": 2304206
+      },
+      {
+        "month": "feb-26",
+        "employees": 308,
+        "gross_payroll": 759171077,
+        "average_gross": 2464841
+      },
+      {
+        "month": "mar-26",
+        "employees": 312,
+        "gross_payroll": 690962553,
+        "average_gross": 2214624
+      }
+    ],
+    "note": "Los totales corresponden a cuatro meses; la tabla de remuneraciones informada llega hasta marzo de 2026."
+  },
+  "regional_context": [
+    {
+      "id": "horticulture-green-belt-2024",
+      "name": "Superficie hortícola del cinturón verde ampliado",
+      "value": 344,
+      "unit": "hectáreas",
+      "period": "RENSPA 2024",
+      "geography": "Cinturón verde y ciudades aledañas: Añelo, San Patricio del Chañar y Senillosa",
+      "source_url": "https://www.economianqn.gob.ar/contenido/noticia/11824",
+      "caution": "Dato agregado regional; no atribuir las 344 ha exclusivamente a San Patricio del Chañar."
     }
   ]
 }
