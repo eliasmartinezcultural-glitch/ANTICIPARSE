@@ -6,3 +6,5 @@
 
 .finance-summary{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:14px 0}.finance-summary .metric-card{min-height:112px}
 @media(max-width:760px){.finance-summary{grid-template-columns:1fr}}
+
+.project-toolbar{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px;padding:0 4px}.project-toolbar .text-button{margin:0}
