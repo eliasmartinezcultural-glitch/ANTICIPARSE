@@ -12,6 +12,9 @@ Convertir fuentes heterogéneas en un sistema de análisis territorial reproduci
 - **indicators:** definición, fórmula, unidad, universo, escala, frecuencia, sentido y advertencias.
 - **opportunities:** señal, necesidad, recurso, hipótesis de solución, viabilidad, riesgos, evidencia faltante y estado.
 - **analysis_runs:** fecha, versión de reglas, entradas, resultados y responsable de revisión.
+- **actors:** actores económicos, culturales e institucionales identificados en fuentes públicas, con estado de verificación.
+- **digital_capabilities:** sistemas municipales existentes, funciones conocidas, métricas faltantes y reglas de acceso.
+- **local_context:** referencias territoriales, patrimoniales y productivas declaradas por fuentes locales, con fecha y brechas pendientes.
 
 ## Tipos de evidencia
 dato_publicado, dato_observado, calculo_derivado, estimacion, testimonio, senal_publica e hipotesis. No mezclar categorías en un mismo campo.
