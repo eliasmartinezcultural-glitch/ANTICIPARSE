@@ -10,3 +10,5 @@
 .project-toolbar{display:flex;gap:18px;flex-wrap:wrap;margin:0 0 14px;padding:0 4px}.project-toolbar .text-button{margin:0}
 
 .project-finance{font-size:9px;line-height:1.6;color:#6e8178;padding:10px 0;border-top:1px solid #edf0ed;margin-top:10px}.project-finance strong{display:block;color:#405f54;margin-bottom:4px}
+
+.report-links{display:flex;gap:15px;flex-wrap:wrap;align-items:center}.report-links .text-button{margin:0}
