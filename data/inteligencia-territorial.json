@@ -795,6 +795,20 @@
         "ECONOMIA-NQN-MUNI-2026",
         "NQN-OBRA-CLOACAS-2026"
       ]
+    },
+    {
+      "id": "O-FIN-01",
+      "title": "Tablero de seguimiento presupuestario y obligaciones",
+      "type": "hipotesis_a_investigar",
+      "signal": "Los reportes 2025 muestran 96,1% de gastos devengados sobre vigente, 86,4% pagado sobre devengado y $2.949 millones adeudados en el reporte de gastos.",
+      "need": "Entender compromisos, vencimientos, pagos, disponibilidad y obligaciones por rubro sin mezclar criterios contables.",
+      "possible_response": "Tablero de control con partidas, etapas presupuestarias, vencimientos, pagos, saldos y trazabilidad de cada documento.",
+      "missing": "Detalle de obligaciones por proveedor y vencimiento, flujo mensual de caja, composición de deuda, conciliación contable y ejecución por programa.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "ECONOMIA-NQN-RESOURCES-2025",
+        "ECONOMIA-NQN-EXPENSES-2025"
+      ]
     }
   ],
   "employment_series": {
