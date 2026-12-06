@@ -1476,5 +1476,28 @@
       }
     ],
     "note": "Composición de ingresos tributarios percibidos, no de todos los recursos municipales. Reporte incluye recursos figurativos."
-  }
+  },
+  "monthly_finance_2026": [
+    {
+      "month": "Ene",
+      "transfers": 616944144,
+      "own_revenue": 401030191
+    },
+    {
+      "month": "Feb",
+      "transfers": 714142489,
+      "own_revenue": 307652148
+    },
+    {
+      "month": "Mar",
+      "transfers": 595485399,
+      "own_revenue": 657796023
+    },
+    {
+      "month": "Abr",
+      "transfers": 1100469434,
+      "own_revenue": 234294186
+    }
+  ],
+  "monthly_finance_2026_source": "ECONOMIA-NQN-MUNI-2026"
 }
