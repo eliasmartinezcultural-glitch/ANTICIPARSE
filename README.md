@@ -12,7 +12,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 **Fase:** prototipo analítico inicial con datos públicos estructurados, series históricas, gráficos e hipótesis de oportunidades.  
 **Cobertura prevista:** urbana, rural, productiva, industrial y parajes vinculados.  
-**Modelo de acceso:** mixto; publicación únicamente de información pública, autorizada y no sensible.  
+**Modelo funcional previsto:** uso privado de investigación y análisis; no es un portal ciudadano ni recibe aportes públicos. El repositorio continúa visible públicamente durante esta etapa de desarrollo, por lo que sólo debe contener información pública, autorizada y no sensible. La configuración de privacidad del repositorio deberá cambiarse antes de incorporar material interno.  
 **Rama de trabajo:** `main`.
 
 ## Qué contiene esta primera etapa
@@ -20,8 +20,10 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Diseño funcional y arquitectura técnica.
 - Base territorial estructurada en JSON con fuentes, indicadores, series, proyectos y oportunidades.
 - Panel de análisis con gráficos históricos, comparaciones territoriales y lectura fiscal/empleo municipal.
+- Centro de anticipación con radar documental, agenda de verificación y filtros de hipótesis.
 - Informe ejecutivo inicial y documentación de arquitectura analítica.
 - Catálogo de 22 indicadores y variables territoriales.
+- Base inicial con 28 fuentes, 12 proyectos y 13 hipótesis de oportunidad, sujetas a revisión.
 - Análisis fiscal municipal 2025–2026 con advertencias de comparabilidad.
 - Inventario inicial de actores vitivinícolas, capacidades digitales, chacra municipal y patrimonio.
 - Diccionario de datos y reglas de calidad.
@@ -38,9 +40,9 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 5. Diseño modular, interoperable y de bajo costo.
 6. La inteligencia artificial asiste; no sustituye evidencia ni decisión humana.
 
-## Uso inicial
+## Uso y seguridad
 
-El prototipo puede publicarse con GitHub Pages. Los archivos de datos incluidos son plantillas vacías o catálogos de estructura: **no contienen estadísticas oficiales ni relevamientos reales**.
+La interfaz actual es un prototipo estático y no incorpora autenticación ni control de acceso. GitHub Pages y un repositorio público no constituyen un entorno privado. No incorporar documentos internos, datos personales, credenciales ni información reservada hasta migrar a un repositorio privado y definir el mecanismo de acceso. Los datos estadísticos del JSON sí incluyen referencias públicas, observaciones, cálculos y advertencias; no todos los archivos son plantillas vacías.
 
 ## Créditos
 
