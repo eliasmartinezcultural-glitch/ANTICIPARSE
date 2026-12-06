@@ -52,19 +52,37 @@ Para enero–abril de 2026, la misma ficha informa $3.027,0 millones en transfer
 
 **Lectura clara:** los datos permiten iniciar un análisis de estructura de ingresos y empleo municipal, pero todavía no permiten evaluar eficiencia, solvencia, calidad del gasto ni dependencia fiscal de manera integral.
 
-## 6. Oportunidades a investigar, no promesas
+## 6. Capacidad operativa, obras previstas y vivienda
+
+El perfil municipal provincial publica un inventario de 54 vehículos, maquinarias y equipos municipales: 45 figuran en funcionamiento y 9 como irreparables. La proporción declarada como operativa es 83,3%. Es una fotografía administrativa, no una inspección técnica independiente ni una medida de disponibilidad cotidiana. Para evaluar capacidad operativa hacen falta antigüedad, horas de uso, costos de mantenimiento, repuestos, asignación por área y criticidad de cada activo.
+
+El mismo perfil incluye 11 renglones de obras provinciales previstas para 2026, por un total publicado de $11.291,5 millones nominales. Entre los renglones figuran la EPET 26 ($7.157,9 millones), una ampliación eléctrica vinculada a SET Chañar y Sierras Blancas ($1.552,9 millones), la sala de monitoreo ($500 millones), SAF ($400 millones), EPEA 3 ($400 millones), CPEM 31 ($210 millones), Escuela Primaria 364 ($156,7 millones), CFP 2 ($25 millones), 76 viviendas ($117 millones) y dos renglones separados de 80 departamentos ($522 millones y $250 millones). Se mantienen separados porque así aparecen en el cuadro fuente; hay que confirmar si son etapas o líneas de financiamiento diferentes.
+
+**Lectura clara:** el cuadro muestra planificación presupuestaria provincial prevista, no gasto ejecutado. Para evaluar cumplimiento se necesitan expedientes, contratos, desembolsos, certificados, plazos y recepción de cada obra.
+
+En materia habitacional, una comunicación provincial del 24/11/2026 informó un plan de 10 viviendas próximo a inaugurarse y un proyecto destinado a 32 viviendas para adultos mayores, con 26 monoambientes y 6 unidades de dos ambientes en un predio de aproximadamente 8.400 m². El proyecto requiere seguimiento de presupuesto, expediente, licitación, servicios, accesibilidad y puesta en funcionamiento.
+
+Como contexto productivo regional, el Ministerio de Economía informa 344 hectáreas hortícolas para el cinturón verde ampliado y ciudades aledañas que incluyen Añelo, San Patricio del Chañar y Senillosa. La cifra no debe atribuirse exclusivamente al Chañar.
+
+## 7. Oportunidades a investigar, no promesas
 
 1. **Servicios de reconversión y eficiencia frutícola.** La contracción de superficie y el peso provincial que conserva la localidad justifican investigar necesidades de riego, poda, renovación, sanidad, frío, logística, comercialización y asistencia técnica.
 2. **Activación de la sala de elaboración.** Puede convertirse en infraestructura para agregar valor, pero su potencial depende de habilitaciones, gestión, costos, capacidad, productos y demanda.
 3. **Tablero de cobertura de servicios.** El cruce de proyectos de gas, cloacas y electricidad permite investigar si las obras acompañan la ocupación real de los sectores y qué brechas permanecen.
 4. **Vinculación educación técnica–economía local.** La nueva EPET puede abrir oportunidades de formación, prácticas y proveedores; se necesita conocer matrícula, orientaciones y demanda de perfiles.
 5. **Economía cultural y turismo de cercanía.** La oferta publicada debe convertirse en inventario actualizado de prestadores, experiencias, accesibilidad, calendario y capacidad.
+6. **Inventario y mantenimiento digital de activos.** Los 54 registros municipales, con 9 declarados irreparables, justifican investigar una herramienta de mantenimiento preventivo, historial técnico, repuestos y disponibilidad.
+7. **Monitoreo geoespacial de suelo productivo.** Cruzar series SENASA, catastro, imágenes satelitales y observación de campo permitiría distinguir cambios de uso del suelo; todavía faltan polígonos y validación.
+8. **Servicios digitales accesibles para personas mayores.** El proyecto de 32 viviendas justifica investigar accesibilidad, cuidados, movilidad, conectividad y comunicación comunitaria antes de diseñar soluciones.
+9. **Observatorio de obras y compromisos territoriales.** Un historial trazable de anuncios, presupuesto, licitación, avance, recepción y operación puede ayudar a detectar demoras y brechas de cobertura.
 
-## 7. Qué no sabemos todavía
+Todas estas oportunidades son hipótesis de trabajo. No son proyectos aprobados ni demandas verificadas.
+
+## 8. Qué no sabemos todavía
 
 No existe aún un inventario actual verificado de barrios y unidades territoriales; tampoco una cartografía de redes, un padrón actual de servicios, un censo de comercios y productores, series locales de empleo, datos de producción por hectárea, disponibilidad y consumo de agua por actividad, ni un seguimiento independiente de obras. Estas brechas limitan cualquier conclusión sobre cobertura, causalidad y viabilidad.
 
-## 8. Próximas investigaciones prioritarias
+## 9. Próximas investigaciones prioritarias
 
 1. Recuperar cartografía oficial y delimitar unidades territoriales.
 2. Descargar y procesar los cuadros del Censo 2022 por gobierno local, radios y fracciones con cuidado de escala.
@@ -76,7 +94,7 @@ No existe aún un inventario actual verificado de barrios y unidades territorial
 
 ## Fuentes principales
 
-- [Informe municipal San Patricio del Chañar — mayo 2026, Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/12774), finanzas, empleo, inventario de activos y obras previstas.\n- [Producción hortícola del cinturón verde ampliado](https://www.economianqn.gob.ar/contenido/noticia/11824), 344 ha agregadas para Añelo, San Patricio del Chañar y Senillosa; no asignables a una sola localidad.\n- [Plan de 10 viviendas y proyecto de 32 viviendas para adultos mayores](https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno).\n- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
+- [Informe municipal San Patricio del Chañar — mayo 2026, Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/12774), finanzas, empleo, inventario de activos y obras previstas.\n- [Producción hortícola del cinturón verde ampliado](https://www.economianqn.gob.ar/contenido/noticia/11824), 344 ha agregadas para Añelo, San Patricio del Chañar y Senillosa; no asignables a una sola localidad.\n- [Tableros del Censo 2022 por gobierno local y radios censales](https://estadisticaneuquen.gob.ar/apps/censo2022/), actualizados en noviembre de 2026.\n- [Catálogo geoespacial provincial](https://www.estadisticaneuquen.gob.ar/apps/catalogo_geoespacial/).\n- [Plan de 10 viviendas y proyecto de 32 viviendas para adultos mayores](https://www.neuqueninforma.gob.ar/noticias/2026/11/24/267738-figueroa-erradicar-las-aulas-trailers-es-una-de-las-grandes-obsesiones-del-gobierno).\n- [SENASA — Anuario Estadístico 2025, Centro Regional Patagonia Norte](https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf), cuadros 17 y 18.
 - [Ficha municipal — Ministerio de Economía de Neuquén](https://www.economianqn.gob.ar/contenido/file/10803), población Censo 2022 y datos fiscales históricos.
 - [EPET 26 — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/09/26/264493-la-obra-del-edificio-de-la-epet-26-ya-supera-el-70-por-ciento-de-ejecucion).
 - [Sala de elaboración — avance de obra](https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento).
