@@ -282,6 +282,39 @@
       "scope": "Capas de población, densidad, grupos etarios, viviendas y radios censales, según disponibilidad",
       "confidence": "alta_como_portal_institucional",
       "limitations": "Las capas deben descargarse y validarse con metadatos, escala, fecha, geometría y geografía aplicable."
+    },
+    {
+      "id": "MUNICIPAL-OUR-PLACE",
+      "name": "Nuestra localidad — chacra municipal y patrimonio natural",
+      "institution": "Municipalidad de San Patricio del Chañar",
+      "date": "consulta 2026-12-05; fecha de actualización no indicada",
+      "url": "https://sanpatricio.gob.ar/nuestra",
+      "type": "fuente_institucional_local",
+      "scope": "Chacra municipal, producción hortícola y Dique Compensador",
+      "confidence": "media_como_declaracion_institucional",
+      "limitations": "Las cifras de superficie, familias e infraestructura requieren actualización y verificación operativa. La declaración de área protegida requiere localizar la norma y el polígono."
+    },
+    {
+      "id": "MUNICIPAL-TOURISM",
+      "name": "Qué hacer en San Patricio del Chañar",
+      "institution": "Municipalidad de San Patricio del Chañar",
+      "date": "consulta 2026-12-05; fecha de actualización no indicada",
+      "url": "https://sanpatricio.gob.ar/quehacer",
+      "type": "fuente_institucional_local",
+      "scope": "Fiesta Provincial del Pelón, bodegas, gastronomía y circuitos agroturísticos",
+      "confidence": "media_como_inventario_institucional_inicial",
+      "limitations": "La oferta publicada no confirma disponibilidad, horarios, precios ni operación actual."
+    },
+    {
+      "id": "MUNICIPAL-HISTORY",
+      "name": "Identidad e historia local",
+      "institution": "Municipalidad de San Patricio del Chañar",
+      "date": "consulta 2026-12-05; fecha de actualización no indicada",
+      "url": "https://sanpatricio.gob.ar/identidad",
+      "type": "fuente_institucional_local",
+      "scope": "Colonia Tratayén, paraje El Chañar, familia Gasparri y creación de la localidad",
+      "confidence": "media_como_reseña_institucional",
+      "limitations": "Contrastar cronología y relatos con documentos primarios, archivos y testimonios."
     }
   ],
   "indicators": [
@@ -1052,6 +1085,20 @@
         "NQN-SANPI-2026",
         "NQN-MUNICIPAL-DIGITAL-2026"
       ]
+    },
+    {
+      "id": "O-HORTI-01",
+      "title": "Gestión productiva y comercial de la chacra municipal",
+      "type": "hipotesis_a_investigar",
+      "signal": "El portal municipal informa una chacra de 10 ha, 40 familias productoras, 27 invernaderos, canales, bombas y tinglado de acopio.",
+      "need": "Conocer la producción real por temporada, pérdidas, costos, uso de agua, almacenamiento y acceso a mercados.",
+      "possible_response": "Sistema de planificación de cultivos, trazabilidad por lote productivo, inventario de cosecha, acopio, logística y canales de comercialización.",
+      "missing": "Actualización de familias activas, cultivos, volúmenes, rendimiento, costos, disponibilidad de agua, capacidad de frío y compradores.",
+      "priority": "alta_para_investigar",
+      "source_ids": [
+        "MUNICIPAL-OUR-PLACE",
+        "NQN-OBRA-SALA-2026"
+      ]
     }
   ],
   "employment_series": {
@@ -1499,5 +1546,71 @@
       "own_revenue": 234294186
     }
   ],
-  "monthly_finance_2026_source": "ECONOMIA-NQN-MUNI-2026"
+  "monthly_finance_2026_source": "ECONOMIA-NQN-MUNI-2026",
+  "municipal_farm": {
+    "source_id": "MUNICIPAL-OUR-PLACE",
+    "name": "Chacra Municipal Valles del Chañar",
+    "reported_area_ha": 10,
+    "reported_families": 40,
+    "reported_greenhouses": 27,
+    "infrastructure": [
+      "Canales de riego",
+      "Bombas",
+      "Tinglado de acopio"
+    ],
+    "reported_activity": "Horticultura durante las cuatro estaciones",
+    "status": "declaracion_institucional_pendiente_de_actualizacion",
+    "unknowns": [
+      "Familias y unidades productivas activas hoy",
+      "Superficie efectivamente cultivada",
+      "Cultivos y volúmenes por temporada",
+      "Rendimientos y pérdidas",
+      "Uso y disponibilidad de agua",
+      "Costos y comercialización",
+      "Capacidad de acopio y frío",
+      "Estado operativo de la sala de elaboración"
+    ]
+  },
+  "protected_area_context": {
+    "name": "Dique Compensador",
+    "source_id": "MUNICIPAL-OUR-PLACE",
+    "reported_declaration_date": "octubre de 2006",
+    "reported_status": "Área Natural Protegida Municipal según portal municipal",
+    "unknowns": [
+      "Ordenanza o decreto de declaración",
+      "Polígono oficial",
+      "Autoridad de aplicación",
+      "Plan de manejo",
+      "Usos permitidos",
+      "Monitoreo ambiental y estado actual"
+    ]
+  },
+  "local_tourism_context": {
+    "source_id": "MUNICIPAL-TOURISM",
+    "published_offer": [
+      "Fiesta Provincial del Pelón",
+      "Bodegas",
+      "Gastronomía",
+      "Circuitos agroturísticos"
+    ],
+    "status": "inventario_institucional_inicial",
+    "unknowns": [
+      "Prestadores activos",
+      "Horarios y disponibilidad",
+      "Calendario actualizado",
+      "Capacidad y reservas",
+      "Accesibilidad",
+      "Visitantes y estacionalidad"
+    ]
+  },
+  "local_history_context": {
+    "source_id": "MUNICIPAL-HISTORY",
+    "reported_milestone": "Creación de la localidad en 1973 según reseña municipal",
+    "related_topics": [
+      "Colonia Tratayén",
+      "Paraje El Chañar",
+      "Familia Gasparri"
+    ],
+    "status": "relato_institucional_a_contrastar"
+  }
 }
