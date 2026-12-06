@@ -117,6 +117,11 @@ function renderBudgetExecution(){
  rows.forEach((r,i)=>{const yy=8+i*rowH+6,w=r.value/100*420;svg+=`<text x="${L-12}" y="${yy+10}" text-anchor="end" font-size="11" fill="#536b63">${r.name}</text><rect x="${L}" y="${yy-3}" width="420" height="15" rx="4" fill="#f0f3f0"/><rect x="${L}" y="${yy-3}" width="${w}" height="15" rx="4" fill="#5e9581"/><text x="${L+432}" y="${yy+10}" font-size="11" fill="#536b63">${fmt(r.value,1)}%</text>`;});
  svg+="</svg>";$("#chart-budget-execution").innerHTML=svg;
 }
+function renderQuality(){
+ const sourceIds=new Set(intelligence.sources.map(s=>s.id));
+ const items=[["Fuentes con URL",intelligence.sources.filter(s=>/^https?:/.test(s.url||"")).length,intelligence.sources.length,"Las fuentes registradas tienen un enlace de consulta."],["Indicadores con fuente",intelligence.indicators.filter(i=>sourceIds.has(i.source_id)).length,intelligence.indicators.length,"Cada indicador conserva una fuente identificada."],["Proyectos con fuente",intelligence.projects.filter(p=>sourceIds.has(p.source_id)).length,intelligence.projects.length,"Cada proyecto tiene un origen documental."],["Oportunidades con evidencia",intelligence.opportunities.filter(o=>o.source_ids&&o.source_ids.some(id=>sourceIds.has(id))).length,intelligence.opportunities.length,"Todas las hipótesis deben conservar al menos una señal documentada."]];
+ $("#quality-metrics").innerHTML=items.map(x=>{const p=x[2]?x[1]/x[2]*100:0;return `<article class="metric-card"><span class="metric-label">${x[0]}</span><strong>${x[1]} / ${x[2]}</strong><small>${fmt(p,0)}% · ${x[3]}</small></article>`;}).join("");
+}
 function renderProjects(){
  const stageLabel={avance_reportado:"Avance reportado",obra_en_ejecucion_reportada:"En ejecución reportada",licitacion_convocada:"Licitación convocada",habilitada_reportada:"Habilitada reportada",financiamiento_aprobado_reportado:"Financiamiento reportado",adjudicada:"Adjudicada",obra_iniciada_reportada:"Inicio reportado",proxima_inauguracion_reportada:"Próxima inauguración reportada",predio_destinado_proyecto_reportado:"Proyecto con predio destinado",relevamiento_de_trazado_reportado:"Trazado relevado · estado actual pendiente",finalizada_reportada:"Finalizada según reporte",ejecucion_reportada_2025_estado_actual_pendiente:"En ejecución reportada en 2025 · estado actual pendiente"};
  $("#projects-board").innerHTML=intelligence.projects.map(p=>`<article class="panel project-card"><div class="project-head"><span class="panel-kicker">${p.date}</span><span class="status-pill">${stageLabel[p.stage]||p.stage}</span></div><h3>${p.name}</h3><p>${p.progress_note}</p>${p.progress!==null?`<div class="progress-track"><span style="width:${p.progress}%"></span></div>`: ""}${p.investment_context?`<div class="project-finance"><strong>Contexto de inversión:</strong>${p.investment_context.map(v=>`<div>${v.year}: ${fmt(v.amount_ars)} · ${v.note}</div>`).join("")}</div>`:""}<div class="project-next"><strong>Qué verificar:</strong> ${p.next_check}</div><a href="${intelligence.sources.find(s=>s.id===p.source_id).url}" target="_blank" rel="noopener">Fuente del registro ↗</a></article>`).join("");
@@ -164,7 +169,7 @@ function renderFinance(){
 }
 
 async function loadIntelligence(){
- try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();renderDataTables();}
+ try{const response=await fetch("data/inteligencia-territorial.json");if(!response.ok)throw new Error("No se pudo cargar la base");intelligence=await response.json();renderAnalysis();renderProjects();renderOpportunities();renderDataTables();renderQuality();}
  catch(error){console.error(error);const el=$("#analysis-conclusions");if(el)el.innerHTML='<article class="panel conclusion-card"><h3>Base de datos no disponible</h3><p>Revisar la ruta data/inteligencia-territorial.json.</p></article>';}
 }
 renderModules();
