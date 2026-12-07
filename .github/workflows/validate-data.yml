@@ -35,5 +35,6 @@ jobs:
           node --check assets/js/anticipacion.js
           node --check assets/js/laboratorio.js
           node --check assets/js/escenarios.js
+          node --check assets/js/decision-engine.js
       - name: Validar JSON, referencias y consistencia
         run: node scripts/validate-data.js
