@@ -6,6 +6,7 @@ on:
     paths:
       - "data/**"
       - "scripts/validate-data.js"
+      - "assets/js/**"
       - ".github/workflows/validate-data.yml"
   pull_request:
     paths:
@@ -33,5 +34,6 @@ jobs:
           node --check assets/js/app.js
           node --check assets/js/anticipacion.js
           node --check assets/js/laboratorio.js
+          node --check assets/js/escenarios.js
       - name: Validar JSON, referencias y consistencia
         run: node scripts/validate-data.js
