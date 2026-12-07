@@ -26,6 +26,7 @@
         <button class="nav-link" data-view="analisis"><span>∿</span> Análisis e informes</button>
         <button class="nav-link" data-view="laboratorio"><span>▥</span> Laboratorio económico</button>
         <button class="nav-link" data-view="anticipacion"><span>◉</span> Centro de anticipación</button>
+        <button class="nav-link" data-view="escenarios"><span>⌁</span> Laboratorio de escenarios</button>
         <button class="nav-link" data-view="oportunidades"><span>✳</span> Oportunidades</button>
         <button class="nav-link" data-view="proyectos"><span>↗</span> Proyectos y seguimiento</button>
         <button class="nav-link" data-view="fuentes"><span>◷</span> Fuentes y verificación</button>
@@ -191,6 +192,41 @@
         <div class="panel anticipation-method"><div class="panel-kicker">LÍMITES DEL SISTEMA</div><h3>Anticipar no significa pronosticar sin evidencia</h3><p>Esta primera versión ordena señales publicadas y preguntas pendientes. Todavía no calcula probabilidades, no predice eventos y no reemplaza el trabajo de campo. Una fase posterior podrá incorporar series temporales, umbrales, escenarios y alertas automáticas, siempre que existan datos suficientes, reglas explicables y revisión humana.</p></div>
       </section>
 
+      <section class="page-view" id="view-escenarios">
+        <div class="detail-head"><div class="eyebrow">INTELIGENCIA ANTICIPATORIA · MÓDULO 02</div><h1>Laboratorio de escenarios</h1><p>Convertí señales documentadas en preguntas, escenarios posibles y decisiones preparadas. El sistema ordena el razonamiento; no inventa probabilidades ni predice hechos.</p></div>
+        <div class="scenario-alert"><strong>Regla de lectura</strong><span>Un puntaje alto indica prioridad de análisis, no certeza de que un evento vaya a ocurrir. Toda señal debe conservar fuente, fecha, alcance y estado de verificación.</span></div>
+        <div class="scenario-overview" id="scenario-overview"></div>
+        <div class="scenario-layout">
+          <article class="panel scenario-form-panel">
+            <div class="panel-kicker">REGISTRO ESTRUCTURADO</div><h3>Incorporar una señal</h3>
+            <p class="scenario-help">Registrá un cambio, anuncio, dato nuevo, necesidad observada o indicio que merezca seguimiento. No ingreses información personal ni reservada.</p>
+            <form id="signal-form" class="signal-form">
+              <label>Nombre de la señal<input name="title" required maxlength="110" placeholder="Ej. Nueva licitación de infraestructura"></label>
+              <label>Dimensión<select name="domain" required><option value="Economía y producción">Economía y producción</option><option value="Infraestructura y servicios">Infraestructura y servicios</option><option value="Población y sociedad">Población y sociedad</option><option value="Ambiente y recursos">Ambiente y recursos</option><option value="Tecnología y capacidades">Tecnología y capacidades</option><option value="Cultura y turismo">Cultura y turismo</option><option value="Gestión y proyectos">Gestión y proyectos</option><option value="Otra dimensión">Otra dimensión</option></select></label>
+              <label>Descripción y por qué importa<textarea name="detail" required maxlength="700" rows="3" placeholder="Qué cambió, a quién podría afectar y qué falta saber..."></textarea></label>
+              <div class="scenario-fields">
+                <label>Horizonte<select name="horizon"><option value="0–3 meses">0–3 meses</option><option value="3–6 meses">3–6 meses</option><option value="6–12 meses">6–12 meses</option><option value="12–24 meses">12–24 meses</option><option value="Más de 24 meses">Más de 24 meses</option></select></label>
+                <label>Estado de evidencia<select name="evidence"><option value="Observación inicial">Observación inicial</option><option value="Fuente documental">Fuente documental</option><option value="Fuente oficial">Fuente oficial</option><option value="Contraste independiente">Contraste independiente</option><option value="Verificación de campo">Verificación de campo</option></select></label>
+              </div>
+              <label>Fuente o enlace de consulta<input name="source" type="url" placeholder="https://..."></label>
+              <div class="scenario-fields">
+                <label>Probabilidad estimada <output id="likelihood-value">3 / 5</output><input name="likelihood" type="range" min="1" max="5" value="3"></label>
+                <label>Impacto potencial <output id="impact-value">3 / 5</output><input name="impact" type="range" min="1" max="5" value="3"></label>
+              </div>
+              <label>Próxima comprobación<input name="nextCheck" maxlength="180" placeholder="Ej. Revisar publicación oficial en 15 días"></label>
+              <button class="scenario-submit" type="submit">Guardar señal en este dispositivo</button>
+              <small class="scenario-local-note">Los registros se guardan únicamente en el almacenamiento local de este navegador. No se envían a un servidor ni se sincronizan entre dispositivos.</small>
+            </form>
+          </article>
+          <div class="scenario-main-column">
+            <article class="panel scenario-ranking-panel"><div class="scenario-panel-head"><div><div class="panel-kicker">PRIORIZACIÓN DINÁMICA</div><h3>Señales para observar</h3></div><button class="text-button" id="export-signals">Exportar CSV ↧</button></div><div id="signal-board"></div></article>
+            <article class="panel scenario-builder"><div class="panel-kicker">CONSTRUCCIÓN DE ESCENARIOS</div><h3>Prepararse para más de un futuro</h3><p>Para cada señal prioritaria, considerar tres trayectorias sin asignarles probabilidades falsas.</p><div class="scenario-paths"><div><span class="path-tag">01 · CONTINUIDAD</span><h4>Si nada cambia</h4><p>¿Qué ocurre si la tendencia actual continúa?</p><textarea id="path-continuity" rows="3" placeholder="Consecuencias, actores afectados y señales que confirmarían este escenario..."></textarea></div><div><span class="path-tag">02 · ACELERACIÓN</span><h4>Si se acelera</h4><p>¿Qué pasa si el cambio ocurre antes o con mayor intensidad?</p><textarea id="path-acceleration" rows="3" placeholder="Presiones, oportunidades, riesgos y capacidades necesarias..."></textarea></div><div><span class="path-tag">03 · RUPTURA</span><h4>Si cambia la dirección</h4><p>¿Qué pasa si aparece una interrupción o condición inesperada?</p><textarea id="path-disruption" rows="3" placeholder="Qué podría alterar el escenario y cómo detectar esa ruptura..."></textarea></div></div><button class="scenario-submit" id="save-scenarios" type="button">Guardar análisis de escenarios</button><div id="scenario-save-status" class="scenario-save-status" aria-live="polite"></div></article>
+            <article class="panel scenario-decisions"><div class="panel-kicker">DE LA ANTICIPACIÓN A LA ACCIÓN</div><h3>Preparación de decisiones</h3><div class="decision-checklist"><div><b>01</b><span><strong>Señal de activación</strong><small>¿Qué dato observable nos haría revisar la situación?</small></span></div><div><b>02</b><span><strong>Umbral de respuesta</strong><small>¿Qué condición justifica pasar de observar a actuar?</small></span></div><div><b>03</b><span><strong>Acción reversible</strong><small>¿Qué podemos preparar con bajo costo y sin comprometernos prematuramente?</small></span></div><div><b>04</b><span><strong>Responsable y revisión</strong><small>¿Quién verifica y cuándo se vuelve a evaluar?</small></span></div></div></article>
+          </div>
+        </div>
+        <div class="panel scenario-method"><strong>Cómo se calcula la prioridad</strong><p>Prioridad = probabilidad estimada × impacto potencial. El resultado va de 1 a 25 y sirve sólo para ordenar la agenda de investigación. No es un pronóstico estadístico. La confianza de la evidencia se muestra por separado y nunca se multiplica para aparentar precisión.</p><button class="text-button" id="clear-signals" type="button">Borrar registros locales</button></div>
+      </section>
+
       <section class="page-view" id="view-oportunidades">
         <div class="detail-head"><div class="eyebrow">ANÁLISIS ESTRATÉGICO</div><h1>Oportunidades</h1><p>El sistema no adivina el futuro: detecta señales, conecta evidencia y propone preguntas que merecen ser investigadas.</p></div>
         <div class="opportunity-framework">
@@ -229,5 +265,6 @@
   <script src="assets/js/app.js"></script>
   <script src="assets/js/anticipacion.js"></script>
   <script src="assets/js/laboratorio.js"></script>
+  <script src="assets/js/escenarios.js"></script>
 </body>
 </html>
