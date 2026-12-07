@@ -22,6 +22,9 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Panel de análisis con gráficos históricos, comparaciones territoriales y lectura fiscal/empleo municipal.
 - Centro de anticipación con radar documental, agenda de verificación y filtros de hipótesis.
 - Laboratorio económico-productivo con series, empleo municipal, finanzas, presupuesto y cartera de obras previstas.
+- Laboratorio de escenarios: registro local de señales tempranas, priorización por probabilidad e impacto, tres trayectorias de escenario, preparación de decisiones y exportación CSV.
+- Persistencia local de señales y escenarios en el navegador; no hay sincronización ni envío a servidor.
+- Metodología documentada para separar prioridad analítica, confianza de evidencia y pronóstico estadístico.
 - Validación automatizada de integridad y referencias de datos mediante GitHub Actions.
 - Informe ejecutivo inicial y documentación de arquitectura analítica.
 - Catálogo de 22 indicadores y variables territoriales.
@@ -33,7 +36,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Catálogo de módulos territoriales.
 - Prototipo web estático, sin backend ni recolección de datos personales.
 
-## Principios
+## Nuevo módulo: Laboratorio de escenarios\n\nEl módulo permite registrar señales, asignar una prioridad analítica ordinal (probabilidad estimada × impacto potencial, escala 1–25), distinguir el estado de evidencia y redactar escenarios de continuidad, aceleración y ruptura. El puntaje no es una predicción ni una probabilidad estadística. Los registros se guardan sólo en el navegador local y pueden exportarse a CSV. Ver [metodología del laboratorio](docs/laboratorio-de-escenarios.md).\n\n## Principios
 
 1. Trazabilidad de fuentes y fechas.
 2. Separación entre dato observado, estimación, hipótesis y opinión.
@@ -44,7 +47,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 ## Validación automática
 
-Cada cambio en datos, el validador o su workflow ejecuta comprobaciones de sintaxis JavaScript, estructura de series, IDs únicos, referencias a fuentes y consistencia de totales presupuestarios. La validación no reemplaza la revisión de vigencia ni la lectura crítica de las fuentes.
+Cada cambio en datos, archivos JavaScript, el validador o su workflow ejecuta comprobaciones de sintaxis JavaScript, estructura de series, IDs únicos, referencias a fuentes y consistencia de totales presupuestarios. La validación no reemplaza la revisión de vigencia ni la lectura crítica de las fuentes.
 
 ## Uso y seguridad
 
