@@ -10,6 +10,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 ## Estado del proyecto
 
+**Versión de interfaz:** 0.2 · motor de decisiones anticipadas.  
 **Fase:** prototipo analítico inicial con datos públicos estructurados, series históricas, gráficos e hipótesis de oportunidades.  
 **Cobertura prevista:** urbana, rural, productiva, industrial y parajes vinculados.  
 **Modelo funcional previsto:** uso privado de investigación y análisis; no es un portal ciudadano ni recibe aportes públicos. El repositorio continúa visible públicamente durante esta etapa de desarrollo, por lo que sólo debe contener información pública, autorizada y no sensible. La configuración de privacidad del repositorio deberá cambiarse antes de incorporar material interno.  
@@ -23,6 +24,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Centro de anticipación con radar documental, agenda de verificación y filtros de hipótesis.
 - Laboratorio económico-productivo con series, empleo municipal, finanzas, presupuesto y cartera de obras previstas.
 - Laboratorio de escenarios: registro local de señales tempranas, priorización por probabilidad e impacto, tres trayectorias de escenario, preparación de decisiones y exportación CSV.
+- Motor de decisiones v0.2: fichas operativas por señal, disparadores, umbrales, acciones reversibles, recursos/dependencias, responsables, fechas de revisión, detección de revisiones vencidas y exportación CSV.
 - Persistencia local de señales y escenarios en el navegador; no hay sincronización ni envío a servidor.
 - Metodología documentada para separar prioridad analítica, confianza de evidencia y pronóstico estadístico.
 - Validación automatizada de integridad y referencias de datos mediante GitHub Actions.
