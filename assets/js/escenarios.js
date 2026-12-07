@@ -36,8 +36,8 @@
   function renderAll(){renderOverview();renderSignals();}
   function csv(value){return '"'+String(value??"").replace(/"/g,'""')+'"';}
   function download(){
-    const headers=["id","fecha","senal","dimension","descripcion","horizonte","evidencia","probabilidad_1a5","impacto_1a5","prioridad_1a25","fuente","proxima_comprobacion"];
-    const rows=signals.map(s=>[s.id,s.createdAt,s.title,s.domain,s.detail,s.horizon,s.evidence,s.likelihood,s.impact,score(s),s.source,s.nextCheck]);
+    const headers=["id","fecha","senal","dimension","descripcion","horizonte","evidencia","probabilidad_1a5","impacto_1a5","prioridad_1a25","fuente","proxima_comprobacion","fecha_revision"];
+    const rows=signals.map(s=>[s.id,s.createdAt,s.title,s.domain,s.detail,s.horizon,s.evidence,s.likelihood,s.impact,score(s),s.source,s.nextCheck,s.reviewDate||""]);
     const blob=new Blob(["\ufeff"+[headers,...rows].map(row=>row.map(csv).join(";")).join("\n")],{type:"text/csv;charset=utf-8"});
     const url=URL.createObjectURL(blob),a=document.createElement("a");a.href=url;a.download="sitcha-senales-anticipacion.csv";a.click();URL.revokeObjectURL(url);
   }
@@ -46,7 +46,7 @@
     ["likelihood","impact"].forEach(name=>{const input=form.elements[name],output=$("#"+name+"-value");input.addEventListener("input",()=>output.textContent=input.value+" / 5");});
     form.addEventListener("submit",event=>{
       event.preventDefault();const data=new FormData(form);
-      const item={id:"sig-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),createdAt:new Date().toISOString(),title:String(data.get("title")).trim(),domain:String(data.get("domain")),detail:String(data.get("detail")).trim(),horizon:String(data.get("horizon")),evidence:String(data.get("evidence")),source:String(data.get("source")).trim(),likelihood:Number(data.get("likelihood")),impact:Number(data.get("impact")),nextCheck:String(data.get("nextCheck")).trim()};
+      const item={id:"sig-"+Date.now()+"-"+Math.random().toString(36).slice(2,7),createdAt:new Date().toISOString(),title:String(data.get("title")).trim(),domain:String(data.get("domain")),detail:String(data.get("detail")).trim(),horizon:String(data.get("horizon")),evidence:String(data.get("evidence")),source:String(data.get("source")).trim(),likelihood:Number(data.get("likelihood")),impact:Number(data.get("impact")),nextCheck:String(data.get("nextCheck")).trim(),reviewDate:String(data.get("reviewDate")||"")};
       if(!item.title||!item.detail)return;
       signals.push(item);persist();renderAll();form.reset();$("#likelihood-value").textContent="3 / 5";$("#impact-value").textContent="3 / 5";
     });
