@@ -36,7 +36,7 @@
       <div class="sidebar-foot">
         <span class="status-dot"></span>
         <span>Arquitectura fundacional</span>
-        <small>Versión 0.1 · 2026</small>
+        <small>Versión 0.2 · 2026</small>
       </div>
     </aside>
 
@@ -214,6 +214,7 @@
                 <label>Impacto potencial <output id="impact-value">3 / 5</output><input name="impact" type="range" min="1" max="5" value="3"></label>
               </div>
               <label>Próxima comprobación<input name="nextCheck" maxlength="180" placeholder="Ej. Revisar publicación oficial en 15 días"></label>
+              <label>Fecha objetivo de revisión<input name="reviewDate" type="date"></label>
               <button class="scenario-submit" type="submit">Guardar señal en este dispositivo</button>
               <small class="scenario-local-note">Los registros se guardan únicamente en el almacenamiento local de este navegador. No se envían a un servidor ni se sincronizan entre dispositivos.</small>
             </form>
@@ -225,6 +226,18 @@
           </div>
         </div>
         <div class="panel scenario-method"><strong>Cómo se calcula la prioridad</strong><p>Prioridad = probabilidad estimada × impacto potencial. El resultado va de 1 a 25 y sirve sólo para ordenar la agenda de investigación. No es un pronóstico estadístico. La confianza de la evidencia se muestra por separado y nunca se multiplica para aparentar precisión.</p><button class="text-button" id="clear-signals" type="button">Borrar registros locales</button> <a class="text-button" href="docs/laboratorio-de-escenarios.md" target="_blank" rel="noopener">Metodología completa ↗</a></div>
+        <section class="decision-engine-section" aria-labelledby="decision-engine-title">
+          <div class="section-heading report-heading"><div><div class="eyebrow">MOTOR DE DECISIONES · VERSIÓN 0.2</div><h2 id="decision-engine-title">De la señal a una decisión preparada</h2></div><span class="section-note">Seguimiento local · revisión humana</span></div>
+          <div class="decision-engine-intro"><strong>La anticipación tiene que terminar en preparación.</strong><span>Este motor transforma cada señal registrada en una ficha de decisión: qué observar, qué umbral justificaría actuar, qué acción reversible preparar, qué recursos exige y quién debe revisarla. No ejecuta decisiones ni genera pronósticos.</span></div>
+          <div class="decision-kpis" id="decision-kpis"><div class="panel empty-forecast">Cargando fichas…</div></div>
+          <div class="decision-engine-grid">
+            <article class="panel decision-convergence-panel"><div class="panel-kicker">LECTURA TRANSVERSAL</div><h3>Señales por dimensión</h3><p>Permite ver dónde se acumulan observaciones. La coexistencia de señales no demuestra una relación causal.</p><div id="decision-convergence"></div></article>
+            <article class="panel decision-rules-panel"><div class="panel-kicker">PROTOCOLO DE RESPUESTA</div><h3>Una decisión sólida debe responder</h3><ol><li>¿Qué hecho observable activa una revisión?</li><li>¿Qué umbral concreto justifica pasar a la acción?</li><li>¿Qué medida temprana es reversible y proporcional?</li><li>¿Qué costo, recurso o dependencia puede bloquearla?</li><li>¿Quién verifica el resultado y en qué fecha?</li></ol></article>
+          </div>
+          <div class="decision-board-head"><div><div class="eyebrow">FICHAS OPERATIVAS</div><h3>Preparación y seguimiento</h3></div><button class="text-button" id="export-decisions">Exportar registro de decisiones ↧</button></div>
+          <div class="decision-board" id="decision-board"><div class="panel empty-forecast">Las fichas aparecerán al registrar señales.</div></div>
+          <div class="decision-engine-foot"><strong>Persistencia y límites</strong><span>Las fichas y señales se guardan en el navegador de este dispositivo. No se sincronizan ni se envían a un servidor. Exportá periódicamente el CSV para conservar un respaldo. La prioridad (probabilidad estimada × impacto) y la madurez de evidencia se muestran por separado.</span></div>
+        </section>
       </section>
 
       <section class="page-view" id="view-oportunidades">
@@ -266,5 +279,6 @@
   <script src="assets/js/anticipacion.js"></script>
   <script src="assets/js/laboratorio.js"></script>
   <script src="assets/js/escenarios.js"></script>
+  <script src="assets/js/decision-engine.js"></script>
 </body>
 </html>
