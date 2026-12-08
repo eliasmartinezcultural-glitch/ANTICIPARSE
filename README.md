@@ -10,7 +10,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 ## Estado del proyecto
 
-**Versión de interfaz:** 0.2 · motor de decisiones anticipadas.  
+**Versión de interfaz:** 0.3 · observatorio integral, cartografía y motor de decisiones anticipadas.  
 **Fase:** prototipo analítico inicial con datos públicos estructurados, series históricas, gráficos e hipótesis de oportunidades.  
 **Cobertura prevista:** urbana, rural, productiva, industrial y parajes vinculados.  
 **Modelo funcional previsto:** uso privado de investigación y análisis; no es un portal ciudadano ni recibe aportes públicos. El repositorio continúa visible públicamente durante esta etapa de desarrollo, por lo que sólo debe contener información pública, autorizada y no sensible. La configuración de privacidad del repositorio deberá cambiarse antes de incorporar material interno.  
@@ -36,6 +36,9 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Diccionario de datos y reglas de calidad.
 - Plantillas CSV vacías para relevamiento.
 - Catálogo de módulos territoriales.
+- Observatorio integral con 21 dimensiones en cinco familias: personas, seguridad, economía, territorio y oportunidades.
+- Catálogo de variables, señales documentadas, oportunidades de mejora y fuentes iniciales por dimensión.
+- Estado de evidencia visible: evidencia inicial, datos parciales y relevamiento pendiente.
 - Prototipo web estático, sin backend ni recolección de datos personales.
 
 ## Nuevo módulo: Laboratorio de escenarios\n\nEl módulo permite registrar señales, asignar una prioridad analítica ordinal (probabilidad estimada × impacto potencial, escala 1–25), distinguir el estado de evidencia y redactar escenarios de continuidad, aceleración y ruptura. El puntaje no es una predicción ni una probabilidad estadística. Los registros se guardan sólo en el navegador local y pueden exportarse a CSV. Ver [metodología del laboratorio](docs/laboratorio-de-escenarios.md).\n\n## Principios
