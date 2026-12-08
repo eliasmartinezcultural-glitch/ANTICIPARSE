@@ -16,7 +16,7 @@
       "summary": "El medio local informó la inauguración de un espacio cedido por el Municipio a la Policía para tareas de prevención en el acceso al balneario.",
       "status": "Publicación periodística local. Verificar alcance operativo, horarios, recursos y resultados antes de evaluar cobertura.",
       "stage": "señal_periodistica",
-      "url": "https://www.chanardigital.com.ar/",
+      "url": "https://www.chanardigital.com.ar/articulo/2026/12/san-patricio-del-chanar-inauguro-una-nueva-posta-policial-en-el-acceso-al-balneario-municipal.php",
       "tags": [
         "Servicios",
         "Espacio público"
@@ -94,6 +94,24 @@
         "347 lotes"
       ],
       "verification": "Verificar desembolsos, contratación, ejecución física, recepción y cantidad de conexiones activas."
+    },
+    {
+      "id": "MEDIA-CHANAR-20261203-PUNTASIERRA",
+      "date": "2026-12-03",
+      "source": "Chañar Digital",
+      "source_type": "medio_local",
+      "topic": "Agua e infraestructura comunitaria",
+      "title": "Punta Sierra logró llevar agua a sus terrenos por iniciativa de los vecinos",
+      "summary": "El medio informa que propietarios organizaron aportes y gestiones para extender la red de agua hasta el frente de los terrenos. La nota describe al sector como un área de influencia de Vaca Muerta sin ejido municipal.",
+      "status": "Señal periodística relevante para analizar provisión de servicios, organización comunitaria y límites jurisdiccionales. Verificar delimitación, proveedor, calidad, continuidad, costos y cantidad de conexiones.",
+      "stage": "obra_comunitaria_reportada",
+      "url": "https://chanardigital.com.ar/articulo/2026/12/punta-sierra-logro-llevar-agua-a-sus-terrenos-por-iniciativa-de-los-vecinos.php",
+      "tags": [
+        "Agua",
+        "Organización vecinal",
+        "Área de influencia"
+      ],
+      "verification": "Contrastar con cartografía jurisdiccional, prestador del servicio y testimonios/documentación de la obra."
     }
   ]
 }
