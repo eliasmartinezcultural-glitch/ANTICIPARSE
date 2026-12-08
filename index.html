@@ -20,23 +20,26 @@
       </a>
       <div class="side-label">PLATAFORMA</div>
       <nav class="main-nav" aria-label="Navegación principal">
-        <button class="nav-link active" data-view="inicio"><span>⌂</span> Panorama general</button>
-        <button class="nav-link" data-view="territorio"><span>⌖</span> Territorio y mapa</button>
-        <button class="nav-link" data-view="datos"><span>▤</span> Inventario de datos</button>
-        <button class="nav-link" data-view="analisis"><span>∿</span> Análisis e informes</button>
-        <button class="nav-link" data-view="laboratorio"><span>▥</span> Laboratorio económico</button>
-        <button class="nav-link" data-view="anticipacion"><span>◉</span> Centro de anticipación</button>
-        <button class="nav-link" data-view="escenarios"><span>⌁</span> Laboratorio de escenarios</button>
-        <button class="nav-link" data-view="oportunidades"><span>✳</span> Oportunidades</button>
-        <button class="nav-link" data-view="proyectos"><span>↗</span> Proyectos y seguimiento</button>
-        <button class="nav-link" data-view="fuentes"><span>◷</span> Fuentes y verificación</button>
-      </nav>
+        <button class="nav-link active" data-view="observatorio"><span>◉</span> Panorama integral</button>
+        <button class="nav-link" data-view="territorio"><span>⌖</span> Mapa territorial</button>
+        <button class="nav-link" data-view="analisis"><span>∿</span> Análisis y datos</button>
+        <button class="nav-link" data-view="anticipacion"><span>⌁</span> Anticipación</button>
+        <details class="nav-more"><summary>Investigación avanzada</summary>
+          <button class="nav-link" data-view="inicio">Arquitectura SITCHA</button>
+          <button class="nav-link" data-view="datos">Inventario de datos</button>
+          <button class="nav-link" data-view="laboratorio">Laboratorio económico</button>
+          <button class="nav-link" data-view="escenarios">Laboratorio de escenarios</button>
+          <button class="nav-link" data-view="oportunidades">Oportunidades</button>
+          <button class="nav-link" data-view="proyectos">Proyectos y seguimiento</button>
+          <button class="nav-link" data-view="fuentes">Fuentes y verificación</button>
+        </details>
+      </nav></nav>
       <div class="side-label side-label-bottom">ÁREAS DE CONOCIMIENTO</div>
       <div class="domain-list" id="domain-list"></div>
       <div class="sidebar-foot">
         <span class="status-dot"></span>
         <span>Arquitectura fundacional</span>
-        <small>Versión 0.2 · 2026</small>
+        <small>Versión 0.3 · 2026</small>
       </div>
     </aside>
 
@@ -44,10 +47,31 @@
       <header class="topbar">
         <button class="mobile-menu" id="mobile-menu" aria-label="Abrir menú">☰</button>
         <div class="breadcrumb">UNIVERSO OCARINA <span>/</span> SITCHA</div>
-        <div class="topbar-right"><span class="live-indicator"></span><span>ENTORNO DE DESARROLLO</span></div>
+        <div class="topbar-right"><span class="live-indicator"></span><span>OBSERVATORIO · CORTE 07/12/2026</span></div>
       </header>
 
-      <section class="page-view active" id="view-inicio">
+      <section class="page-view active" id="view-observatorio">
+        <div class="observatory-hero"><div><div class="eyebrow"><span class="eyebrow-line"></span> SITCHA · OBSERVATORIO INTEGRAL</div>
+          <h1>San Patricio del Chañar,<br><em>mirado en conjunto.</em></h1>
+          <p>Personas, seguridad, producción, servicios, ambiente y oportunidades. Un solo lugar para entender qué sabemos, qué falta medir y qué podemos mejorar.</p>
+          <div class="observatory-meta"><span>20 DIMENSIONES</span><span>5 GRANDES ÁREAS</span><span>CORTE 07 · 12 · 2026</span></div></div>
+          <div class="observatory-orbit" aria-hidden="true"><span class="orbit-ring"></span><span class="orbit-ring ring-two"></span><b>SP<br>CH</b><i class="orbit-dot dot-one"></i><i class="orbit-dot dot-two"></i><i class="orbit-dot dot-three"></i></div></div>
+        <div class="observatory-principle"><b>Una lectura clara:</b><span>hechos comprobables por un lado; problemas a investigar y oportunidades por otro. Ningún vacío se completa inventando datos.</span></div>
+        <div class="section-heading observatory-heading"><div><div class="eyebrow">SEÑALES DOCUMENTADAS</div><h2>Lo que ya sabemos</h2></div><span class="section-note">Hechos publicados, no alertas en tiempo real.</span></div>
+        <div id="documented-signals" class="signals-grid"><article class="panel empty-forecast">Cargando evidencia…</article></div>
+        <div class="section-heading observatory-heading"><div><div class="eyebrow">EXPLORAR EL TERRITORIO</div><h2>¿Qué querés investigar?</h2></div><span class="section-note" id="dimension-count">20 dimensiones</span></div>
+        <div class="dimension-tools"><label class="dimension-search"><span>⌕</span><input id="dimension-search" type="search" placeholder="Buscar salud, manzanas, transporte, escuelas…" aria-label="Buscar dimensiones e indicadores"></label>
+          <div class="dimension-filters" role="group" aria-label="Filtrar dimensiones"><button class="active" data-dimension-filter="all">Todas</button><button data-dimension-filter="personas">Personas</button><button data-dimension-filter="seguridad">Seguridad</button><button data-dimension-filter="economia">Economía</button><button data-dimension-filter="territorio">Territorio</button><button data-dimension-filter="oportunidades">Oportunidades</button></div></div>
+        <div id="dimension-groups" class="dimension-groups"><article class="panel empty-forecast">Preparando dimensiones…</article></div>
+        <div class="section-heading observatory-heading"><div><div class="eyebrow">CARTOGRAFÍA</div><h2>Capas que vamos a construir</h2></div><span class="section-note">Disponibilidad y pendientes reales.</span></div>
+        <div class="panel map-layer-panel"><p>El mapa debe mostrar sólo capas con origen, fecha, escala y precisión conocidos. No se inventan límites, ubicaciones de obras ni zonas de riesgo.</p><div id="map-layer-status" class="map-layer-list"></div><div class="map-layer-actions"><button class="text-button" data-view="territorio">Abrir mapa territorial →</button></div></div>
+        <div class="section-heading observatory-heading"><div><div class="eyebrow">FUENTES DE CONFIANZA</div><h2>Dónde buscar evidencia</h2></div><span class="section-note">La fuente define qué se puede afirmar.</span></div>
+        <div id="source-hubs" class="source-hubs"></div>
+        <div class="observatory-next"><div><span class="panel-kicker">CRITERIO DE SITCHA</span><h3>Del dato a una mejora concreta.</h3><p>Cada área debe terminar con una conclusión sencilla, una evidencia, una comparación, un vacío de información y una propuesta evaluable.</p></div><div class="observatory-actions"><button class="primary-action" data-view="analisis">Ver análisis y gráficos</button><button class="secondary-action" data-view="anticipacion">Ir a anticipación</button></div></div>
+        <footer class="site-footer"><span>SITCHA · SISTEMA DE INTELIGENCIA TERRITORIAL DEL CHAÑAR</span><span>Un desarrollo tecnológico de <strong>Universo Ocarina — Elías Martínez</strong></span></footer>
+      </section>
+
+            <section class="page-view" id="view-inicio">
         <div class="hero">
           <div class="hero-copy">
             <div class="eyebrow"><span class="eyebrow-line"></span> SISTEMA DE INTELIGENCIA TERRITORIAL</div>
@@ -285,7 +309,7 @@
       </section>
     </main>
   </div>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="assets/js/app.js"></script><script src="assets/js/cartografia-medios.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="assets/js/app.js"></script><script src="assets/js/cartografia-medios.js"></script><script src="assets/js/observatorio-integral.js"></script>
   <script src="assets/js/anticipacion.js"></script>
   <script src="assets/js/laboratorio.js"></script>
   <script src="assets/js/escenarios.js"></script>
