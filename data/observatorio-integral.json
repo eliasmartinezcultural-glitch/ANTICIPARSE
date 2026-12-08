@@ -1,0 +1,804 @@
+{
+  "metadata": {
+    "title": "Observatorio Integral de San Patricio del Chañar",
+    "version": "0.3.0",
+    "cutoff_date": "2026-12-07",
+    "purpose": "Marco de investigación integral. Separa hechos documentados, variables a medir e hipótesis de mejora.",
+    "rules": [
+      "No completar vacíos con estimaciones inventadas.",
+      "Distinguir localidad, ejido, departamento Añelo y región Vaca Muerta.",
+      "Cada indicador requiere fuente, fecha, escala, definición y estado de verificación.",
+      "Los riesgos y protocolos operativos deben validarse con organismos competentes.",
+      "No publicar datos personales, domicilios de personas vulnerables ni información táctica sensible."
+    ],
+    "status_legend": {
+      "documented": "Evidencia pública inicial identificada; requiere actualización periódica.",
+      "partial": "Hay antecedentes o fuentes, pero falta una serie local completa.",
+      "pending": "Variable importante sin medición local verificada incorporada."
+    }
+  },
+  "groups": [
+    {
+      "id": "personas",
+      "name": "Personas y bienestar",
+      "subtitle": "Cómo vive la comunidad y qué servicios necesita.",
+      "color": "coral"
+    },
+    {
+      "id": "seguridad",
+      "name": "Seguridad y resiliencia",
+      "subtitle": "Cómo prevenir, responder y reducir riesgos.",
+      "color": "amber"
+    },
+    {
+      "id": "economia",
+      "name": "Economía y producción",
+      "subtitle": "Qué produce el territorio, qué empleo genera y dónde puede crecer.",
+      "color": "green"
+    },
+    {
+      "id": "territorio",
+      "name": "Territorio e infraestructura",
+      "subtitle": "Cómo se organiza el espacio y cómo funcionan sus servicios.",
+      "color": "blue"
+    },
+    {
+      "id": "oportunidades",
+      "name": "Calidad de vida y oportunidades",
+      "subtitle": "Qué actividades, capacidades y proyectos pueden ampliar el bienestar.",
+      "color": "violet"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "salud",
+      "group": "personas",
+      "name": "Salud y cuidados",
+      "icon": "heart-pulse",
+      "status": "partial",
+      "summary": "Capacidad de atención, prevención y respuesta sanitaria.",
+      "variables": [
+        "Hospital y centros de atención: servicios, horarios y cobertura",
+        "Guardia, ambulancias, derivaciones y tiempos de respuesta",
+        "Profesionales, especialidades, turnos y demanda",
+        "Salud mental, odontología, atención primaria y medicamentos",
+        "Salud materno-infantil, personas mayores y enfermedades crónicas"
+      ],
+      "improvements": [
+        "Mapa de cobertura y accesibilidad sanitaria por sectores",
+        "Seguimiento de necesidades de especialidades y turnos",
+        "Coordinación documentada entre hospital, emergencias y comunidad"
+      ],
+      "evidence": "El Ministerio de Salud identifica al Hospital Dra. Alicia Cruz. En enero de 2026 informó la incorporación de un ecógrafo y tres camillas de urgencias; en julio informó el inicio de obra de un Centro de Día de salud mental.",
+      "sources": [
+        {
+          "label": "Hospitales y centros — Salud Neuquén",
+          "url": "https://salud.neuquen.gob.ar/hospitales-y-centros/"
+        },
+        {
+          "label": "Equipamiento hospitalario — enero 2026",
+          "url": "https://salud.neuquen.gob.ar/donaron-equipos-de-ultima-generacion-al-hospital-de-san-patricio-del-chanar/"
+        },
+        {
+          "label": "Centro de Día — julio 2026",
+          "url": "https://salud.neuquen.gob.ar/comenzo-la-obra-del-centro-de-dia-en-san-patricio-del-chanar/"
+        }
+      ]
+    },
+    {
+      "id": "educacion",
+      "group": "personas",
+      "name": "Educación pública y formación",
+      "icon": "graduation-cap",
+      "status": "partial",
+      "summary": "Acceso, calidad, continuidad educativa y relación con el trabajo.",
+      "variables": [
+        "Escuelas por nivel, matrícula, vacantes y turnos",
+        "Estado edilicio, servicios, conectividad y equipamiento",
+        "Asistencia, terminalidad y continuidad entre niveles",
+        "Transporte escolar, distancias y accesibilidad",
+        "Formación técnica, agropecuaria, oficios y capacitación laboral"
+      ],
+      "improvements": [
+        "Cruzar especialidades educativas con demanda de empleo local",
+        "Detectar zonas con dificultades de acceso y transporte",
+        "Ampliar prácticas profesionalizantes con productores y empresas"
+      ],
+      "evidence": "Hay información oficial sobre la EPET 26 y el Centro de Formación Profesional Agropecuaria 2; falta una base única actualizada de matrícula, vacantes y trayectorias de todas las instituciones.",
+      "sources": [
+        {
+          "label": "Censo 2022 — cuadros de educación",
+          "url": "https://estadisticaneuquen.gob.ar/apps/censo2022/"
+        },
+        {
+          "label": "Municipalidad — equipamiento local",
+          "url": "https://sanpatricio.gob.ar/nuestra"
+        }
+      ]
+    },
+    {
+      "id": "discapacidad",
+      "group": "personas",
+      "name": "Discapacidad y accesibilidad",
+      "icon": "accessibility",
+      "status": "pending",
+      "summary": "Autonomía, accesibilidad física, digital, educativa y laboral.",
+      "variables": [
+        "Rampas, veredas continuas, cruces y obstáculos",
+        "Accesibilidad en edificios, baños, plazas y espacios deportivos",
+        "Transporte accesible y acompañamiento para turnos",
+        "Intérpretes, lectura fácil y comunicación accesible",
+        "Inclusión educativa, laboral, cultural y deportiva"
+      ],
+      "improvements": [
+        "Auditoría participativa de itinerarios accesibles",
+        "Mapa de barreras y prioridades de reparación",
+        "Diseño universal en nuevas obras y equipamientos"
+      ],
+      "evidence": "Se identificaron antecedentes normativos y proyectos que contemplan accesibilidad, pero no un relevamiento público actual de barreras ni cobertura por sector. Los datos personales sobre discapacidad nunca deben exponerse en el mapa público.",
+      "sources": [
+        {
+          "label": "Censo 2022 — estadísticas provinciales",
+          "url": "https://estadisticaneuquen.gob.ar/apps/censo2022/"
+        },
+        {
+          "label": "Carta Orgánica municipal — Boletín Oficial",
+          "url": "https://infoleg.neuquen.gov.ar/Boletines/bo06092903001a.pdf"
+        }
+      ]
+    },
+    {
+      "id": "seguridad-ciudadana",
+      "group": "personas",
+      "name": "Seguridad ciudadana",
+      "icon": "shield-check",
+      "status": "pending",
+      "summary": "Prevención, convivencia y respuesta institucional sin estigmatizar barrios.",
+      "variables": [
+        "Incidentes por tipo, período y zona agregada",
+        "Iluminación, espacios públicos y puntos de prevención",
+        "Recursos institucionales y cobertura horaria",
+        "Violencias, protección de personas y canales de asistencia",
+        "Percepción de seguridad con metodología de encuesta"
+      ],
+      "improvements": [
+        "Diagnóstico de iluminación y entornos seguros",
+        "Prevención situacional con evaluación antes/después",
+        "Publicar estadísticas agregadas y no datos identificatorios"
+      ],
+      "evidence": "No se incorporó una serie estadística delictiva municipal verificada. Los datos departamentales o regionales no deben atribuirse directamente a San Patricio del Chañar.",
+      "sources": [
+        {
+          "label": "Estadística y Censos Neuquén",
+          "url": "https://estadisticaneuquen.gob.ar/"
+        },
+        {
+          "label": "Portal municipal",
+          "url": "https://sanpatricio.gob.ar/"
+        }
+      ]
+    },
+    {
+      "id": "cuidados",
+      "group": "personas",
+      "name": "Infancias, juventudes y personas mayores",
+      "icon": "users",
+      "status": "partial",
+      "summary": "Cuidados, oportunidades y participación en todas las etapas de la vida.",
+      "variables": [
+        "Jardines, CDI, espacios de cuidado y cobertura por edad",
+        "Actividades para adolescentes y jóvenes",
+        "Centros de día, clubes de personas mayores y redes de apoyo",
+        "Acceso a alimentación, salud, cultura y transporte",
+        "Demanda de cuidados y brechas por grupo etario"
+      ],
+      "improvements": [
+        "Ampliar propuestas de cuidado en primera infancia",
+        "Agenda intergeneracional de actividades y acompañamiento",
+        "Detectar barreras de acceso a servicios por edad"
+      ],
+      "evidence": "Un estudio provincial de infraestructura de cuidados identificó instituciones para primera infancia y estimó brechas por edades; requiere actualizar su vigencia y metodología antes de usarlo como situación actual.",
+      "sources": [
+        {
+          "label": "Costeo de infraestructuras de cuidado — ONU Mujeres",
+          "url": "https://lac.unwomen.org/sites/default/files/2024-04/ciudades_sostenibles_-_costeos_cuidados_elisabet_golerons.pdf"
+        }
+      ]
+    },
+    {
+      "id": "emergencias",
+      "group": "seguridad",
+      "name": "Emergencias y protocolos",
+      "icon": "siren",
+      "status": "partial",
+      "summary": "Preparación y coordinación ante incidentes, con foco en personas y servicios críticos.",
+      "variables": [
+        "Plan local de contingencias, responsables y cadena de coordinación",
+        "Protocolos de comunicación, activación y escalamiento",
+        "Bomberos, hospital, ambulancias, Defensa Civil y recursos disponibles",
+        "Evacuación, puntos de encuentro y accesibilidad",
+        "Simulacros, tiempos de respuesta, lecciones aprendidas y actualización"
+      ],
+      "improvements": [
+        "Matriz de roles y responsabilidades entre organismos",
+        "Calendario de simulacros y revisión posterior",
+        "Protocolos inclusivos para evacuación y asistencia",
+        "Mapa de recursos críticos validado por autoridades"
+      ],
+      "evidence": "En marzo de 2024 Provincia y Municipio informaron una primera evaluación de vulnerabilidades, siniestros viales, posibles inundaciones y evacuación de personas. En noviembre de 2026 se informó la inauguración del nuevo cuartel de Bomberos Voluntarios Central 31. Esto no acredita por sí solo que exista un plan integral vigente y ensayado.",
+      "sources": [
+        {
+          "label": "Abordaje de emergencias — marzo 2024",
+          "url": "https://www.neuqueninforma.gob.ar/noticias/2024/03/02/228977-trabajan-para-optimizar-el-abordaje-de-emergencias-en-san-patricio-del-chanar"
+        },
+        {
+          "label": "Nuevo cuartel de Bomberos — noviembre 2026",
+          "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/12/267158-san-patricio-del-chanar-inauguro-el-nuevo-cuartel-de-bomberos-voluntarios"
+        }
+      ]
+    },
+    {
+      "id": "siniestros",
+      "group": "seguridad",
+      "name": "Siniestros viales y movilidad segura",
+      "icon": "car-front",
+      "status": "partial",
+      "summary": "Dónde, cuándo y por qué ocurren incidentes; cómo reducir exposición y consecuencias.",
+      "variables": [
+        "Siniestros por tipo, severidad, horario y corredor",
+        "Tránsito pesado, flujos, velocidades y cruces conflictivos",
+        "Accesos a escuelas, hospital, chacras y espacios públicos",
+        "Veredas, iluminación, señalización y cruces peatonales",
+        "Tiempo de llegada de asistencia y derivación"
+      ],
+      "improvements": [
+        "Mapa de puntos críticos respaldado por registros oficiales",
+        "Auditorías de seguridad vial en rutas y accesos escolares",
+        "Separación segura de peatones, bicicletas y tránsito pesado"
+      ],
+      "evidence": "Salud provincial identificó los incidentes viales como una línea de cuidado priorizada en la Región Vaca Muerta y reforzó el equipamiento del hospital local. Falta una base georreferenciada de siniestros de la localidad.",
+      "sources": [
+        {
+          "label": "Ministerio de Salud — equipamiento y emergencias",
+          "url": "https://salud.neuquen.gob.ar/donaron-equipos-de-ultima-generacion-al-hospital-de-san-patricio-del-chanar/"
+        },
+        {
+          "label": "Vialidad Provincial",
+          "url": "https://www.dpvneuquen.gov.ar/"
+        }
+      ]
+    },
+    {
+      "id": "clima",
+      "group": "seguridad",
+      "name": "Emergencias climáticas y riesgos naturales",
+      "icon": "cloud-lightning",
+      "status": "partial",
+      "summary": "Exposición a eventos climáticos y capacidad de prevención.",
+      "variables": [
+        "Viento fuerte, ráfagas, polvo y caída de elementos",
+        "Granizo, heladas, olas de calor y sequía",
+        "Crecidas, inundaciones, drenajes y cercanía al río",
+        "Incendios de vegetación, chacras e interfaz urbano-rural",
+        "Alertas oficiales, población expuesta y continuidad de servicios"
+      ],
+      "improvements": [
+        "Calendario estacional de riesgos y preparación",
+        "Mantenimiento preventivo de drenajes, arbolado y espacios críticos",
+        "Protocolos de protección para cosecha, escuelas y personas vulnerables"
+      ],
+      "evidence": "La gestión provincial de riesgos mencionó inundaciones y evacuación entre las amenazas a considerar en 2024. No se incorporó todavía un mapa local oficial de amenaza y exposición.",
+      "sources": [
+        {
+          "label": "Gestión de riesgos — Neuquén",
+          "url": "https://www.neuquen.gov.ar/"
+        },
+        {
+          "label": "AIC — información hidrometeorológica",
+          "url": "https://www.aic.gov.ar/"
+        }
+      ]
+    },
+    {
+      "id": "economia",
+      "group": "economia",
+      "name": "Economía, empleo e ingresos",
+      "icon": "chart-no-axes-combined",
+      "status": "partial",
+      "summary": "Estructura económica, empleo, salarios, productividad y dependencia sectorial.",
+      "variables": [
+        "Empleo privado, público, registrado y estacional",
+        "Salarios y ocupaciones por actividad y escala geográfica",
+        "Empresas activas, altas, bajas y supervivencia",
+        "Relación entre economía agrícola, energía, construcción y servicios",
+        "Compras locales, proveedores y fuga de gasto"
+      ],
+      "improvements": [
+        "Mapa de proveedores locales y capacidades",
+        "Observatorio de empleo y perfiles difíciles de cubrir",
+        "Comparar diversificación económica y dependencia sectorial"
+      ],
+      "evidence": "Existen datos provinciales y departamentales y reportes de empleo municipal, pero no deben confundirse con empleo privado total de la localidad. El tablero debe etiquetar siempre la escala.",
+      "sources": [
+        {
+          "label": "Dirección Provincial de Estadística y Censos",
+          "url": "https://estadisticaneuquen.gob.ar/"
+        },
+        {
+          "label": "Ministerio de Economía de Neuquén",
+          "url": "https://www.economianqn.gob.ar/"
+        }
+      ]
+    },
+    {
+      "id": "fruticultura",
+      "group": "economia",
+      "name": "Chacras, manzanas, peras y cosecha",
+      "icon": "apple",
+      "status": "documented",
+      "summary": "La base frutícola, sus cambios y las oportunidades de agregar valor.",
+      "variables": [
+        "Hectáreas por cultivo y especie: manzana, pera y otras frutas",
+        "Variedades por chacra, superficie, edad y estado productivo",
+        "Calendario de floración, raleo, cosecha y empaque",
+        "Toneladas, rendimiento por hectárea, calidad y descarte",
+        "Mano de obra estacional, costos, riego, frío y logística",
+        "Empaques, cámaras, transporte, mercados y venta directa"
+      ],
+      "improvements": [
+        "Mapa productivo y calendario de cosecha por variedad",
+        "Red de venta directa y circuitos de fruta local",
+        "Procesamiento de fruta de segunda calidad y reducción de desperdicio",
+        "Experiencias de turismo de cosecha y vida de chacra"
+      ],
+      "evidence": "SENASA registra 2.141 hectáreas de frutas de pepita en 2025 frente a 2.620 en 2016: una reducción aproximada del 18,3%. La superficie no informa por sí sola producción, productividad ni causa de la variación. Falta una base actual por variedad y establecimiento.",
+      "sources": [
+        {
+          "label": "Anuario Estadístico 2025 — SENASA, cuadro 18",
+          "url": "https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf"
+        }
+      ]
+    },
+    {
+      "id": "agroindustria",
+      "group": "economia",
+      "name": "Vitivinicultura, horticultura y alimentos",
+      "icon": "grape",
+      "status": "partial",
+      "summary": "Diversificación agrícola, producción bajo cubierta y agregado de valor.",
+      "variables": [
+        "Superficie, cultivos, variedades y volumen por actividad",
+        "Bodegas, viñedos, invernaderos y unidades productivas",
+        "Sala de elaboración, habilitaciones y capacidad utilizada",
+        "Consumo de agua y energía por unidad productiva",
+        "Canales de venta, compras públicas y mercados regionales"
+      ],
+      "improvements": [
+        "Vincular productores con gastronomía y turismo",
+        "Completar habilitaciones y uso compartido de infraestructura",
+        "Desarrollar marca territorial de productos locales"
+      ],
+      "evidence": "El portal municipal informa una chacra de 10 hectáreas, 40 familias y 27 invernaderos; esos datos necesitan actualización. También hay una sala de elaboración en seguimiento y propuestas productivas que deben distinguirse de inversiones ejecutadas.",
+      "sources": [
+        {
+          "label": "Municipalidad — chacra municipal",
+          "url": "https://sanpatricio.gob.ar/nuestra"
+        },
+        {
+          "label": "Sala de elaboración — octubre 2026",
+          "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/02/264963-la-sala-de-elaboracion-de-alimentos-de-san-patricio-del-chanar-cuenta-con-un-avance-del-42-por-ciento"
+        }
+      ]
+    },
+    {
+      "id": "energia-logistica",
+      "group": "economia",
+      "name": "Industria, energía y logística",
+      "icon": "factory",
+      "status": "partial",
+      "summary": "Relación entre Vaca Muerta, rutas, proveedores y desarrollo local.",
+      "variables": [
+        "Empresas operadoras, contratistas y proveedores locales",
+        "Tránsito de cargas, corredores, accesos y tiempos logísticos",
+        "Suelo industrial, factibilidad de servicios y permisos",
+        "Empleo local y perfiles técnicos demandados",
+        "Consumo de agua, energía, suelo y efectos ambientales"
+      ],
+      "improvements": [
+        "Programa de desarrollo de proveedores del Chañar",
+        "Formación vinculada a vacantes reales",
+        "Evaluación transparente de costos y beneficios territoriales"
+      ],
+      "evidence": "Se publicaron anuncios de proyectos industriales y mejoras logísticas; no deben tratarse como capacidad instalada hasta verificar permisos, contratos, obras y operación.",
+      "sources": [
+        {
+          "label": "Diario Río Negro — proyecto industrial anunciado",
+          "url": "https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/"
+        }
+      ]
+    },
+    {
+      "id": "comercio",
+      "group": "economia",
+      "name": "Comercio, servicios y pymes",
+      "icon": "store",
+      "status": "pending",
+      "summary": "Qué servicios existen, cuáles faltan y dónde hay demanda insatisfecha.",
+      "variables": [
+        "Comercios y servicios por rubro y localización",
+        "Horarios, capacidad, estacionalidad y accesibilidad",
+        "Demanda local y compras que se realizan fuera de la localidad",
+        "Costos logísticos y disponibilidad de proveedores",
+        "Vacíos de oferta: reparación, cuidados, alimentación, turismo y servicios técnicos"
+      ],
+      "improvements": [
+        "Mapa comercial actualizado y por rubros",
+        "Estudio de demanda con encuestas transparentes",
+        "Identificación de microservicios y proveedores faltantes"
+      ],
+      "evidence": "No existe en el módulo un padrón comercial completo, actualizado y verificado. Los directorios públicos deben revisarse antes de considerarlos vigentes.",
+      "sources": [
+        {
+          "label": "Municipalidad de San Patricio del Chañar",
+          "url": "https://sanpatricio.gob.ar/"
+        }
+      ]
+    },
+    {
+      "id": "turismo",
+      "group": "oportunidades",
+      "name": "Turismo rural, naturaleza y gastronomía",
+      "icon": "mountain",
+      "status": "partial",
+      "summary": "Convertir los activos productivos y naturales en experiencias sostenibles.",
+      "variables": [
+        "Bodegas, visitas, gastronomía y calendario de eventos",
+        "Chacras, cosechas, productores y experiencias rurales",
+        "Dique Compensador, río, aves, kayak y pesca",
+        "Alojamiento, plazas disponibles, ocupación y gasto turístico",
+        "Señalización, accesibilidad, transporte y calidad de servicios"
+      ],
+      "improvements": [
+        "Circuito de vida de chacra y cosecha",
+        "Calendario anual de experiencias y eventos",
+        "Circuitos de bodegas, gastronomía, río y naturaleza",
+        "Registro de visitantes y derrame económico local"
+      ],
+      "evidence": "El portal municipal promociona bodegas, circuito agroturístico, kayak, pesca y avistaje de aves. Es un inventario inicial de atractivos, no una medición de visitantes ni de impacto económico.",
+      "sources": [
+        {
+          "label": "Qué hacer — turismo municipal",
+          "url": "https://sanpatricio.gob.ar/quehacer"
+        }
+      ]
+    },
+    {
+      "id": "deportes",
+      "group": "oportunidades",
+      "name": "Deportes, recreación y vida activa",
+      "icon": "trophy",
+      "status": "partial",
+      "summary": "Acceso real a actividad física para todas las edades y capacidades.",
+      "variables": [
+        "Clubes, disciplinas, escuelas deportivas y entrenadores",
+        "Horarios, cupos, costos y participación por edad y género",
+        "Instalaciones, mantenimiento, iluminación y seguridad",
+        "Accesibilidad e inclusión de personas con discapacidad",
+        "Demanda de deportes no cubiertos: atletismo, natación, ciclismo, básquet, vóley y otros"
+      ],
+      "improvements": [
+        "Mapa de oferta deportiva y cupos disponibles",
+        "Escuelas deportivas por edades y disciplinas",
+        "Deporte adaptado y actividades intergeneracionales",
+        "Uso comunitario de nuevas instalaciones"
+      ],
+      "evidence": "La localidad cuenta con estadio, skatepark, espacios recreativos y un Centro Deportivo Comunitario adjudicado en octubre de 2026. La adjudicación no equivale a apertura ni funcionamiento.",
+      "sources": [
+        {
+          "label": "Equipamiento deportivo municipal",
+          "url": "https://sanpatricio.gob.ar/nuestra"
+        },
+        {
+          "label": "Centro Deportivo Comunitario adjudicado",
+          "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar"
+        }
+      ]
+    },
+    {
+      "id": "cultura",
+      "group": "oportunidades",
+      "name": "Cultura, identidad y patrimonio",
+      "icon": "palette",
+      "status": "partial",
+      "summary": "Memoria local, expresiones culturales, espacios y economía creativa.",
+      "variables": [
+        "Agenda cultural, talleres, espacios y participación",
+        "Fiestas, artesanos, artistas y productores culturales",
+        "Patrimonio rural, historia de chacras y memoria oral",
+        "Acceso por edad, barrio, discapacidad y costo",
+        "Producción audiovisual, contenidos y difusión turística"
+      ],
+      "improvements": [
+        "Archivo oral y fotográfico con consentimiento",
+        "Circuito de memoria rural y productiva",
+        "Agenda cultural anual y red de espacios",
+        "Mercado y promoción de artesanías y producción creativa"
+      ],
+      "evidence": "El portal municipal registra la Fiesta Provincial del Pelón y el Centro Cultural Erika Barión de Werro. Falta inventario completo de organizaciones, programación y participación.",
+      "sources": [
+        {
+          "label": "Agenda y atractivos municipales",
+          "url": "https://sanpatricio.gob.ar/quehacer"
+        },
+        {
+          "label": "Nuestra ciudad — espacios culturales",
+          "url": "https://sanpatricio.gob.ar/nuestra"
+        }
+      ]
+    },
+    {
+      "id": "vivienda",
+      "group": "territorio",
+      "name": "Vivienda y crecimiento urbano",
+      "icon": "house",
+      "status": "partial",
+      "summary": "Cómo crece la localidad y si el suelo y los servicios acompañan.",
+      "variables": [
+        "Viviendas, hogares, hacinamiento y necesidades habitacionales",
+        "Lotes, titularidad, vacancia y disponibilidad de suelo",
+        "Expansión urbana y compatibilidad con chacras y áreas productivas",
+        "Acceso a gas, electricidad, agua, cloacas y conectividad",
+        "Equipamientos cercanos: escuelas, salud, plazas y transporte"
+      ],
+      "improvements": [
+        "Mapa de expansión y servicios por sector",
+        "Priorizar infraestructura antes de nuevas ocupaciones",
+        "Proteger suelo productivo y corredores ambientales"
+      ],
+      "evidence": "El Censo 2022 provincial permite consultar condiciones habitacionales por gobierno local y radios censales. La base todavía no tiene polígonos barriales y redes de servicios completos.",
+      "sources": [
+        {
+          "label": "Tableros Censo 2022 — Neuquén",
+          "url": "https://estadisticaneuquen.gob.ar/apps/censo2022/"
+        },
+        {
+          "label": "Catálogo geoespacial provincial",
+          "url": "https://www.estadisticaneuquen.gob.ar/apps/catalogo_geoespacial/"
+        }
+      ]
+    },
+    {
+      "id": "movilidad",
+      "group": "territorio",
+      "name": "Movilidad, transporte y conectividad",
+      "icon": "route",
+      "status": "partial",
+      "summary": "Conectar personas, barrios, chacras, escuelas, salud y actividad económica.",
+      "variables": [
+        "Rutas, calles, caminos rurales y estado de mantenimiento",
+        "Transporte público, escolar, sanitario y frecuencias",
+        "Tránsito pesado, tiempos de viaje y flujos estacionales",
+        "Veredas, ciclovías, cruces y continuidad peatonal",
+        "Internet fijo, móvil y zonas de baja conectividad"
+      ],
+      "improvements": [
+        "Mapa de recorridos y tiempos hacia servicios esenciales",
+        "Conexiones seguras entre centro urbano, chacras y equipamientos",
+        "Estudio de movilidad de trabajadores y estudiantes"
+      ],
+      "evidence": "Las rutas provinciales 7 y 8 estructuran la conectividad local y regional. No se incorporó todavía un inventario de transporte público ni una matriz origen-destino local.",
+      "sources": [
+        {
+          "label": "Cómo llegar — Municipalidad",
+          "url": "https://sanpatricio.gob.ar/llegar"
+        },
+        {
+          "label": "Vialidad Provincial",
+          "url": "https://www.dpvneuquen.gov.ar/"
+        }
+      ]
+    },
+    {
+      "id": "agua",
+      "group": "territorio",
+      "name": "Agua, riego y saneamiento",
+      "icon": "droplets",
+      "status": "partial",
+      "summary": "Disponibilidad, calidad, distribución y sostenibilidad del agua.",
+      "variables": [
+        "Cobertura y continuidad de agua potable por sector",
+        "Calidad del agua, controles y fuentes de abastecimiento",
+        "Canales, turnos, infraestructura y eficiencia de riego",
+        "Cloacas, tratamiento, drenaje y conexiones efectivas",
+        "Balance entre consumo humano, agrícola, industrial y ambiental"
+      ],
+      "improvements": [
+        "Balance hídrico territorial con fuentes oficiales",
+        "Auditoría de pérdidas y continuidad de servicios",
+        "Eficiencia de riego y reúso donde sea técnica y ambientalmente viable"
+      ],
+      "evidence": "La actividad agrícola y las propuestas de expansión productiva hacen del agua una variable estratégica. Los anuncios de redes y obras deben contrastarse con conexiones activas, calidad y continuidad.",
+      "sources": [
+        {
+          "label": "EPAS — servicios y saneamiento",
+          "url": "https://www.epas.gov.ar/"
+        },
+        {
+          "label": "AIC — información hídrica",
+          "url": "https://www.aic.gov.ar/"
+        },
+        {
+          "label": "IDENEU — datos geoespaciales",
+          "url": "https://catalogo.neuquen.gov.ar/portal/"
+        }
+      ]
+    },
+    {
+      "id": "ambiente",
+      "group": "territorio",
+      "name": "Ambiente, residuos y biodiversidad",
+      "icon": "leaf",
+      "status": "partial",
+      "summary": "Cuidar los sistemas naturales y reducir impactos de actividades humanas.",
+      "variables": [
+        "Dique Compensador, río, áreas protegidas y hábitats",
+        "Residuos urbanos, rurales, poda y residuos especiales",
+        "Arbolado, sombra, espacios verdes y temperaturas urbanas",
+        "Calidad de agua, suelo, aire y pasivos ambientales",
+        "Fauna, aves, corredores ecológicos y presión recreativa"
+      ],
+      "improvements": [
+        "Plan de residuos orgánicos y compostaje de poda",
+        "Protección y monitoreo de ambientes ribereños",
+        "Sombra urbana, arbolado y corredores verdes",
+        "Educación ambiental ligada a chacras y escuelas"
+      ],
+      "evidence": "El municipio identifica al Dique Compensador como Área Natural Protegida Municipal desde 2006 y registra fauna local. Falta un sistema actualizado de monitoreo ambiental.",
+      "sources": [
+        {
+          "label": "Nuestra ciudad — Dique Compensador",
+          "url": "https://sanpatricio.gob.ar/nuestra"
+        }
+      ]
+    },
+    {
+      "id": "gestion",
+      "group": "territorio",
+      "name": "Gestión pública, presupuesto y servicios",
+      "icon": "landmark",
+      "status": "partial",
+      "summary": "Qué recursos existen, qué se ejecuta y qué resultados llegan a la población.",
+      "variables": [
+        "Presupuesto aprobado, modificado, devengado y pagado",
+        "Ingresos propios, transferencias y dependencia fiscal",
+        "Obras: licitación, adjudicación, inicio, avance y recepción",
+        "Servicios municipales: cobertura, frecuencia y tiempos de respuesta",
+        "Compras, contrataciones, mantenimiento y evaluación de resultados"
+      ],
+      "improvements": [
+        "Tablero de obras con hitos verificables",
+        "Comparación entre gasto, producto y población beneficiada",
+        "Medición de tiempos de respuesta y calidad de servicios"
+      ],
+      "evidence": "Hay informes provinciales de finanzas y empleo municipal; los períodos y universos contables deben mantenerse separados y actualizados.",
+      "sources": [
+        {
+          "label": "Ministerio de Economía de Neuquén",
+          "url": "https://www.economianqn.gob.ar/"
+        },
+        {
+          "label": "Portal municipal",
+          "url": "https://sanpatricio.gob.ar/"
+        }
+      ]
+    }
+  ],
+  "signals": [
+    {
+      "title": "La superficie frutícola registrada disminuyó",
+      "value": "2.141 ha",
+      "context": "Frutas de pepita en 2025, frente a 2.620 ha en 2016 (−18,3%).",
+      "date": "SENASA · 2025",
+      "state": "Dato estadístico publicado",
+      "url": "https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf",
+      "implication": "Investigar cambios de cultivo, abandono, productividad, costos y recambio de chacras; no asumir una causa."
+    },
+    {
+      "title": "Se reforzó el equipamiento de emergencias del hospital",
+      "value": "1 ecógrafo + 3 camillas",
+      "context": "Incorporación informada por Salud provincial en enero de 2026.",
+      "date": "Salud Neuquén · 26/01/2026",
+      "state": "Incorporación informada oficialmente",
+      "url": "https://salud.neuquen.gob.ar/donaron-equipos-de-ultima-generacion-al-hospital-de-san-patricio-del-chanar/",
+      "implication": "Medir utilización, disponibilidad de personal, derivaciones y tiempos de atención."
+    },
+    {
+      "title": "Nuevo cuartel de Bomberos Voluntarios",
+      "value": "Central 31",
+      "context": "Inauguración informada el 12 de noviembre de 2026.",
+      "date": "Neuquén Informa · 12/11/2026",
+      "state": "Inauguración oficial informada",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/12/267158-san-patricio-del-chanar-inauguro-el-nuevo-cuartel-de-bomberos-voluntarios",
+      "implication": "Actualizar inventario de recursos, cobertura, coordinación, turnos y protocolos; la sede no demuestra por sí sola capacidad de respuesta medida."
+    }
+  ],
+  "map_layers": [
+    {
+      "name": "Límites oficiales y radios censales",
+      "status": "Pendiente de descargar y validar",
+      "source": "INDEC / Estadística Neuquén"
+    },
+    {
+      "name": "Barrios y sectores urbanos",
+      "status": "Pendiente de nomenclador municipal",
+      "source": "Municipalidad / Catastro"
+    },
+    {
+      "name": "Rutas, calles y caminos rurales",
+      "status": "Base cartográfica; validar jerarquía y estado",
+      "source": "IGN / Vialidad"
+    },
+    {
+      "name": "Hospital, escuelas, bomberos y equipamientos",
+      "status": "Georreferenciación y validación pendientes",
+      "source": "Organismos responsables"
+    },
+    {
+      "name": "Chacras, cultivos y establecimientos",
+      "status": "Pendiente; requiere geometrías autorizadas",
+      "source": "SENASA / organismos agropecuarios"
+    },
+    {
+      "name": "Canales, riego, agua y saneamiento",
+      "status": "Pendiente de geoservicios y metadatos",
+      "source": "Organismos hídricos / prestadores"
+    },
+    {
+      "name": "Riesgos, evacuación y puntos seguros",
+      "status": "No publicar hasta validación oficial",
+      "source": "Gestión de Riesgos / Municipio"
+    },
+    {
+      "name": "Accesibilidad y barreras urbanas",
+      "status": "Pendiente de auditoría de campo",
+      "source": "Relevamiento accesible"
+    }
+  ],
+  "source_hubs": [
+    {
+      "name": "Censo 2022 — Neuquén",
+      "url": "https://estadisticaneuquen.gob.ar/apps/censo2022/",
+      "role": "Población, hogares, vivienda, educación y condiciones sociales."
+    },
+    {
+      "name": "SENASA — Anuario frutícola",
+      "url": "https://cpiarn.org.ar/wp-content/uploads/2026/06/Anuario-Estadistico-2025-CRPN-SENASA.pdf",
+      "role": "Superficie registrada de frutas de pepita por localidad."
+    },
+    {
+      "name": "Ministerio de Salud Neuquén",
+      "url": "https://salud.neuquen.gob.ar/",
+      "role": "Hospital, servicios, equipamiento, obras y salud pública."
+    },
+    {
+      "name": "Gestión de Riesgos Neuquén",
+      "url": "https://www.neuquen.gov.ar/",
+      "role": "Protocolos, amenazas, alertas y coordinación provincial; identificar documentos específicos."
+    },
+    {
+      "name": "IDENEU",
+      "url": "https://catalogo.neuquen.gov.ar/portal/",
+      "role": "Geoservicios y capas oficiales de organismos provinciales."
+    },
+    {
+      "name": "Municipalidad",
+      "url": "https://sanpatricio.gob.ar/",
+      "role": "Servicios, deportes, cultura, turismo, desarrollo humano y equipamiento."
+    },
+    {
+      "name": "Neuquén Informa",
+      "url": "https://www.neuqueninforma.gob.ar/",
+      "role": "Noticias y anuncios oficiales; contrastar con documentos administrativos."
+    }
+  ]
+}
