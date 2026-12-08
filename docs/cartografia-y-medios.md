@@ -18,10 +18,12 @@ Distinguir publicación periodística, anuncio oficial, convenio/financiamiento,
 3. El 9/10/2026, Neuquén Informa comunicó la adjudicación del Centro Deportivo Comunitario por $4.360.200.000, plazo de 365 días y superficie prevista de 1.500 m². Adjudicación no equivale a obra terminada.
 4. El 28/4/2026, Neuquén Informa comunicó convenios para energía en Costa Verde/Picada III y gas para 347 lotes por más de $590 millones combinados. Financiamiento anunciado no prueba conexiones activas.
 5. Chañar Digital publicó el 5/12/2026 una nota sobre una posta policial en el acceso al balneario. La nota sirve como señal de equipamiento local; cobertura y resultados requieren verificación.
+6. Chañar Digital publicó el 3/12/2026 una nota sobre la extensión de agua a terrenos en Punta Sierra mediante organización y aportes vecinales. El medio describe el sector como un área de influencia de Vaca Muerta sin ejido municipal. Es una señal para investigar cobertura, jurisdicción, prestador, calidad, continuidad y costos; no reemplaza la verificación cartográfica.
 
 ## Fuentes consultadas
 - OpenStreetMap: https://www.openstreetmap.org/
-- Chañar Digital: https://www.chanardigital.com.ar/
+- Chañar Digital, posta del balneario: https://www.chanardigital.com.ar/articulo/2026/12/san-patricio-del-chanar-inauguro-una-nueva-posta-policial-en-el-acceso-al-balneario-municipal.php
+- Chañar Digital, agua en Punta Sierra: https://chanardigital.com.ar/articulo/2026/12/punta-sierra-logro-llevar-agua-a-sus-terrenos-por-iniciativa-de-los-vecinos.php
 - Diario Río Negro: https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/?amp=1
 - Neuquén Informa, licitación de cloacas: https://www.neuqueninforma.gob.ar/noticias/2026/11/14/267315-licitaran-la-red-de-cloacas-para-347-lotes-en-san-patricio-del-chanar
 - Neuquén Informa, adjudicación CDC: https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar
