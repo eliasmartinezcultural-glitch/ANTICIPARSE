@@ -59,9 +59,17 @@
         <div class="observatory-principle"><b>Una lectura clara:</b><span>hechos comprobables por un lado; problemas a investigar y oportunidades por otro. Ningún vacío se completa inventando datos.</span></div>
         <div class="section-heading observatory-heading"><div><div class="eyebrow">SEÑALES DOCUMENTADAS</div><h2>Lo que ya sabemos</h2></div><span class="section-note">Hechos publicados, no alertas en tiempo real.</span></div>
         <div id="documented-signals" class="signals-grid"><article class="panel empty-forecast">Cargando evidencia…</article></div>
+        <section class="coverage-diagnostic" aria-labelledby="coverage-title">
+          <div class="section-heading observatory-heading"><div><div class="eyebrow">CALIDAD DEL CONOCIMIENTO</div><h2 id="coverage-title">Qué sabemos y qué falta investigar</h2></div><span class="section-note">Estado del catálogo · no mide desempeño municipal.</span></div>
+          <div id="coverage-summary" class="coverage-summary"><article class="panel empty-forecast">Calculando cobertura documental…</article></div>
+          <div class="coverage-agenda-heading"><div><strong>Áreas sin medición local verificada</strong><span>Brechas explícitas para orientar el próximo relevamiento.</span></div><span id="coverage-gap-count" class="coverage-count">—</span></div>
+          <div id="coverage-gaps" class="coverage-gaps"><article class="panel empty-forecast">Preparando agenda de investigación…</article></div>
+          <p class="coverage-method-note">Los estados describen la evidencia incorporada al catálogo. “Evidencia inicial” no significa información completa ni actualizada; “pendiente” no equivale a que el problema no exista.</p>
+        </section>
         <div class="section-heading observatory-heading"><div><div class="eyebrow">EXPLORAR EL TERRITORIO</div><h2>¿Qué querés investigar?</h2></div><span class="section-note" id="dimension-count">21 dimensiones</span></div>
         <div class="dimension-tools"><label class="dimension-search"><span>⌕</span><input id="dimension-search" type="search" placeholder="Buscar salud, manzanas, transporte, escuelas…" aria-label="Buscar dimensiones e indicadores"></label>
           <div class="dimension-filters" role="group" aria-label="Filtrar dimensiones"><button class="active" data-dimension-filter="all">Todas</button><button data-dimension-filter="personas">Personas</button><button data-dimension-filter="seguridad">Seguridad</button><button data-dimension-filter="economia">Economía</button><button data-dimension-filter="territorio">Territorio</button><button data-dimension-filter="oportunidades">Oportunidades</button></div></div>
+        <div class="dimension-status-filters" role="group" aria-label="Filtrar por estado de evidencia"><span>Estado:</span><button class="active" data-status-filter="all">Todos</button><button data-status-filter="documented">Evidencia inicial</button><button data-status-filter="partial">Datos parciales</button><button data-status-filter="pending">Pendiente</button></div>
         <div id="dimension-groups" class="dimension-groups"><article class="panel empty-forecast">Preparando dimensiones…</article></div>
         <div class="section-heading observatory-heading"><div><div class="eyebrow">CARTOGRAFÍA</div><h2>Capas que vamos a construir</h2></div><span class="section-note">Disponibilidad y pendientes reales.</span></div>
         <div class="panel map-layer-panel"><p>El mapa debe mostrar sólo capas con origen, fecha, escala y precisión conocidos. No se inventan límites, ubicaciones de obras ni zonas de riesgo.</p><div id="map-layer-status" class="map-layer-list"></div><div class="map-layer-actions"><button class="text-button" data-view="territorio">Abrir mapa territorial →</button></div></div>
@@ -309,7 +317,7 @@
       </section>
     </main>
   </div>
-  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="assets/js/app.js"></script><script src="assets/js/cartografia-medios.js"></script><script src="assets/js/observatorio-integral.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="assets/js/app.js"></script><script src="assets/js/cartografia-medios.js"></script><script src="assets/js/observatorio-integral.js"></script><script src="assets/js/diagnostico-brechas.js"></script>
   <script src="assets/js/anticipacion.js"></script>
   <script src="assets/js/laboratorio.js"></script>
   <script src="assets/js/escenarios.js"></script>
