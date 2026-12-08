@@ -39,6 +39,28 @@ if (works?.items) {
   const sum = works.items.reduce((n, x) => n + Number(x.budget_ars || 0), 0);
   if (Math.abs(sum - Number(works.total_budget_ars || 0)) > 1) errors.push("Obras provinciales: suma de renglones no coincide con total declarado (" + sum + " vs " + works.total_budget_ars + ")");
 }
+
+const geoFile = path.join(process.cwd(), "data", "cartografia-referencias.geojson");
+try {
+  const geo = JSON.parse(fs.readFileSync(geoFile, "utf8"));
+  if (geo.type !== "FeatureCollection" || !Array.isArray(geo.features)) errors.push("cartografia-referencias.geojson: FeatureCollection inválida");
+  (geo.features || []).forEach((f, i) => {
+    const c = f.geometry?.coordinates;
+    if (f.geometry?.type !== "Point" || !Array.isArray(c) || c.length !== 2 || c.some(n => typeof n !== "number" || !Number.isFinite(n)) || Math.abs(c[0]) > 180 || Math.abs(c[1]) > 90) errors.push("GeoJSON: geometría o coordenadas inválidas en feature " + i);
+    if (f.properties?.verified_geometry !== true) warnings.push("GeoJSON: geometría de referencia no verificada independientemente (" + (f.properties?.id || i) + ")");
+  });
+} catch (e) { errors.push("No se pudo validar cartografia-referencias.geojson: " + e.message); }
+const mediaFile = path.join(process.cwd(), "data", "observatorio-medios.json");
+try {
+  const media = JSON.parse(fs.readFileSync(mediaFile, "utf8"));
+  if (!Array.isArray(media.publications)) errors.push("observatorio-medios.json: publications debe ser una lista");
+  else {
+    unique(media.publications, "publications");
+    media.publications.forEach(p => {
+      if (!p.id || !p.title || !p.source || !p.date || !p.status || !/^https?:\\/\\//.test(p.url || "")) errors.push("Publicación incompleta o URL inválida: " + (p.id || "sin ID"));
+    });
+  }
+} catch (e) { errors.push("No se pudo validar observatorio-medios.json: " + e.message); }
 const jobs = data.employment_series;
 if (jobs && jobs.periods.length !== jobs.values.length) errors.push("employment_series: períodos y valores tienen distinta longitud");
 if (data.monthly_finance_2026 && !Array.isArray(data.monthly_finance_2026)) errors.push("monthly_finance_2026 debe ser una lista");
