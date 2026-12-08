@@ -1,0 +1,30 @@
+/* SITCHA · Cartografía y observatorio de medios. Datos editoriales trazables, no feed automático. */
+(function(){
+  "use strict";
+  const publications=[
+    {date:"2026-12-05",source:"Chañar Digital",kind:"Medio local",topic:"Comunidad y servicios",title:"Nueva posta policial en el acceso al balneario municipal",summary:"El medio local informó la inauguración de un espacio cedido por el Municipio a la Policía para tareas de prevención en el acceso al balneario.",status:"Publicación periodística local. Verificar alcance operativo, horarios, recursos y resultados antes de evaluar cobertura.",url:"https://www.chanardigital.com.ar/",tags:["Servicios","Espacio público"],level:"Señal local"},
+    {date:"2026-12-01",source:"Diario Río Negro",kind:"Medio regional",topic:"Desarrollo industrial",title:"San Patricio del Chañar busca convertirse en protagonista de Vaca Muerta",summary:"Entrevista al intendente sobre un Parque Industrial Verde proyectado de 400 hectáreas, actualización urbanística, apoyo a pymes y convivencia con la producción agrícola.",status:"Proyecto y declaraciones atribuidas a una entrevista. Las 400 hectáreas no deben tratarse como parque habilitado ni inversión ejecutada; falta documentación urbanística, ambiental, dominial y de infraestructura.",url:"https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/?amp=1",tags:["Industria","Vaca Muerta","Ordenamiento"],level:"Entrevista periodística"},
+    {date:"2026-11-14",source:"Neuquén Informa",kind:"Comunicación oficial",topic:"Saneamiento e infraestructura",title:"Licitación de cloacas para 347 lotes",summary:"La Provincia informó una licitación con presupuesto oficial de $1.216.088.116 y plazo previsto de 180 días. La apertura de ofertas fue anunciada para el 16 de diciembre de 2026.",status:"Al corte del 7/12/2026, la apertura todavía es futura. No es adjudicación, inicio ni finalización de obra. Comprobar acta de apertura y expediente después de la fecha prevista.",url:"https://www.neuqueninforma.gob.ar/noticias/2026/11/14/267315-licitaran-la-red-de-cloacas-para-347-lotes-en-san-patricio-del-chanar",tags:["347 lotes","Licitación","Servicios"],level:"Anuncio oficial"},
+    {date:"2026-10-09",source:"Neuquén Informa",kind:"Comunicación oficial",topic:"Deporte y equipamiento comunitario",title:"Adjudicación del Centro Deportivo Comunitario",summary:"La Provincia comunicó la adjudicación por $4.360.200.000 a Blackhall Construcciones SRL, con plazo contractual de 365 días y edificio previsto de 1.500 m².",status:"Estado informado: adjudicado. El monto y el plazo corresponden al anuncio oficial; verificar contrato, acta de inicio, certificados y avance físico.",url:"https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",tags:["Inversión pública","Deporte","Obra"],level:"Adjudicación comunicada"},
+    {date:"2026-04-28",source:"Neuquén Informa",kind:"Comunicación oficial",topic:"Energía y gas",title:"Financiamiento provincial para energía y gas",summary:"Se anunciaron aportes reintegrables por $194.540.551,83 para materiales eléctricos en Costa Verde, Picada III, y $395.517.429,34 para la red de gas de 347 lotes.",status:"Convenios y financiamiento anunciados. No confundir fondos comprometidos con redes terminadas ni conexiones activas.",url:"https://www.neuqueninforma.gob.ar/noticias/2026/04/28/256890-la-provincia-financiara-obras-de-energia-y-gas-en-san-patricio-del-chanar",tags:["Energía","Gas","347 lotes"],level:"Convenio anunciado"}
+  ];
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  function renderMedia(){
+    const host=document.getElementById("sitcha-media-feed");if(!host)return;
+    host.innerHTML=publications.map(p=>'<article class="panel media-card"><div class="media-card-top"><span class="media-source">'+esc(p.source)+' · '+esc(p.kind)+'</span><span class="media-date">'+new Date(p.date+"T12:00:00").toLocaleDateString("es-AR")+'</span></div><div class="media-tags"><span>'+esc(p.topic)+'</span><span>'+esc(p.level)+'</span></div><h3>'+esc(p.title)+'</h3><p>'+esc(p.summary)+'</p><div class="media-status">'+esc(p.status)+'</div><a href="'+esc(p.url)+'" target="_blank" rel="noopener noreferrer">Consultar publicación original ↗</a></article>').join("");
+  }
+  function renderMap(){
+    const el=document.getElementById("sitcha-real-map");if(!el)return;
+    if(!window.L){el.innerHTML='<div class="empty-forecast">No se pudo cargar la biblioteca cartográfica. Abrí el mapa directamente en OpenStreetMap.</div>';return;}
+    if(el.dataset.ready==="1")return;
+    const map=L.map(el,{scrollWheelZoom:false}).setView([-38.625,-68.30],12);
+    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'}).addTo(map);
+    L.marker([-38.625,-68.30]).addTo(map).bindPopup("<strong>San Patricio del Chañar</strong><br>Referencia geográfica aproximada de la localidad. No representa límites oficiales.");
+    el.dataset.ready="1";
+    setTimeout(()=>map.invalidateSize(),180);
+    document.querySelectorAll('[data-view="territorio"]').forEach(b=>b.addEventListener("click",()=>setTimeout(()=>map.invalidateSize(),250)));
+    window.addEventListener("resize",()=>map.invalidateSize());
+  }
+  function init(){renderMedia();renderMap();const refresh=document.getElementById("media-refresh");if(refresh)refresh.addEventListener("click",renderMedia);document.querySelectorAll('[data-view="territorio"]').forEach(b=>b.addEventListener("click",()=>setTimeout(renderMap,100)));}
+  if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();
