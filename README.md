@@ -10,7 +10,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 
 ## Estado del proyecto
 
-**Versión de interfaz:** 0.3 · observatorio integral, cartografía y motor de decisiones anticipadas.  
+**Versión de interfaz:** 0.4 · observatorio integral, diagnóstico de cobertura, filtros por estado de evidencia, cartografía y motor de decisiones anticipadas.  
 **Fase:** prototipo analítico inicial con datos públicos estructurados, series históricas, gráficos e hipótesis de oportunidades.  
 **Cobertura prevista:** urbana, rural, productiva, industrial y parajes vinculados.  
 **Modelo funcional previsto:** uso privado de investigación y análisis; no es un portal ciudadano ni recibe aportes públicos. El repositorio continúa visible públicamente durante esta etapa de desarrollo, por lo que sólo debe contener información pública, autorizada y no sensible. La configuración de privacidad del repositorio deberá cambiarse antes de incorporar material interno.  
@@ -36,7 +36,7 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Diccionario de datos y reglas de calidad.
 - Plantillas CSV vacías para relevamiento.
 - Catálogo de módulos territoriales.
-- Observatorio integral con 21 dimensiones en cinco familias: personas, seguridad, economía, territorio y oportunidades.
+- Observatorio integral con 21 dimensiones en cinco familias: personas, seguridad, economía, territorio y oportunidades.\n- Diagnóstico ejecutivo de cobertura documental: conteo por estado de evidencia, agenda explícita de dimensiones sin medición local verificada y acceso directo a variables, mejoras y fuentes.\n- Filtros combinados por familia y estado de evidencia para explorar las 21 dimensiones sin confundir evidencia inicial con cobertura completa.
 - Catálogo de variables, señales documentadas, oportunidades de mejora y fuentes iniciales por dimensión.
 - Estado de evidencia visible: evidencia inicial, datos parciales y relevamiento pendiente.
 - Prototipo web estático, sin backend ni recolección de datos personales.
