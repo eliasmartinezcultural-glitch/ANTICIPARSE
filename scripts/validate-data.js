@@ -57,7 +57,7 @@ try {
   else {
     unique(media.publications, "publications");
     media.publications.forEach(p => {
-      if (!p.id || !p.title || !p.source || !p.date || !p.status || !/^https?:\\/\\//.test(p.url || "")) errors.push("Publicación incompleta o URL inválida: " + (p.id || "sin ID"));
+      if (!p.id || !p.title || !p.source || !p.date || !p.status || !/^https?:\/\//.test(p.url || "")) errors.push("Publicación incompleta o URL inválida: " + (p.id || "sin ID"));
     });
   }
 } catch (e) { errors.push("No se pudo validar observatorio-medios.json: " + e.message); }
