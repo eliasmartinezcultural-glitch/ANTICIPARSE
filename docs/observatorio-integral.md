@@ -3,13 +3,13 @@
 ## Propósito
 Analizar San Patricio del Chañar como un sistema de vida, producción, servicios, infraestructura, ambiente y oportunidades. El frente público de la aplicación debe ser simple; el catálogo de investigación conserva profundidad.
 
-## Las cinco familias y veinte dimensiones
+## Las cinco familias y veintiuna dimensiones
 1. Personas y bienestar: salud; educación; discapacidad y accesibilidad; seguridad ciudadana; infancias, juventudes y personas mayores.
 2. Seguridad y resiliencia: emergencias y protocolos; siniestros viales; riesgos climáticos.
 3. Economía y producción: economía y empleo; chacras/manzanas/peras/cosecha; vitivinicultura/horticultura/alimentos; industria/energía/logística; comercio y pymes.
 4. Territorio e infraestructura: vivienda y crecimiento urbano; movilidad y conectividad; agua/riego/saneamiento; ambiente/residuos/biodiversidad; gestión pública y finanzas.
 5. Calidad de vida y oportunidades: turismo rural/naturaleza/gastronomía; deporte y recreación; cultura/identidad/patrimonio.
-(La aplicación agrupa las dimensiones en cinco familias de navegación; el catálogo mantiene sus identificadores y temas detallados.)
+(La aplicación agrupa las 21 dimensiones en cinco familias de navegación; el catálogo mantiene sus identificadores y temas detallados.)
 
 ## Regla de evidencia
 - Evidencia inicial: existe una fuente pública identificable, con fecha y alcance explícitos.
