@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "name": "sitcha_referencias_geograficas",
+  "metadata": {
+    "crs": "EPSG:4326",
+    "cutoff_date": "2026-12-07",
+    "warning": "Punto de referencia aproximado de la localidad. No es límite administrativo, parcela, barrio ni ubicación catastral.",
+    "source": "Referencia cartográfica orientativa; requiere validación con cartografía oficial."
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "spc-localidad-referencia",
+        "name": "San Patricio del Chañar",
+        "kind": "locality_reference",
+        "precision": "approximate",
+        "verified_geometry": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -68.3,
+          -38.625
+        ]
+      }
+    }
+  ]
+}
