@@ -1,0 +1,21 @@
+(()=>{"use strict";
+const $=s=>document.querySelector(s), esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let db=null,filter="all",query="";
+function render(){
+ const host=$("#dimension-groups"); if(!host||!db)return;
+ const filtered=db.dimensions.filter(d=>(filter==="all"||d.group===filter)&&[d.name,d.summary,...d.variables,...d.improvements].join(" ").toLowerCase().includes(query));
+ const groups=db.groups.map(g=>{const items=filtered.filter(d=>d.group===g.id);if(!items.length)return "";
+ return `<section class="dimension-group"><div class="dimension-group-head"><div><span>${g.name}</span><p>${g.subtitle}</p></div><small>${items.length} áreas</small></div><div class="dimension-grid">${items.map(d=>`<details class="dimension-card"><summary><span class="dimension-icon" aria-hidden="true">${icon(d.icon)}</span><span class="dimension-card-title"><strong>${esc(d.name)}</strong><small>${esc(d.summary)}</small></span><span class="dimension-status ${d.status}">${status(d.status)}</span><span class="dimension-chevron">＋</span></summary><div class="dimension-detail"><div><b>Qué vamos a medir</b><ul>${d.variables.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div><div><b>Qué se podría mejorar</b><ul>${d.improvements.map(v=>`<li>${esc(v)}</li>`).join("")}</ul></div><div class="dimension-evidence"><b>Qué sabemos hoy</b><p>${esc(d.evidence)}</p></div><div class="dimension-links">${d.sources.map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>`).join("")}</div></div></details>`).join("")}</div></section>`;}).join("");
+ host.innerHTML=groups||'<div class="panel empty-forecast">No hay dimensiones que coincidan con esa búsqueda.</div>';
+ $("#dimension-count").textContent=`${filtered.length} de ${db.dimensions.length} dimensiones`;
+}
+function status(s){return s==="documented"?"Evidencia inicial":s==="partial"?"Datos parciales":"Relevamiento pendiente"}
+function icon(s){const icons={"heart-pulse":"♥","graduation-cap":"▤","accessibility":"♿","shield-check":"⬡","users":"◉","siren":"⚑","car-front":"↗","cloud-lightning":"ϟ","chart-no-axes-combined":"▥","apple":"●","grape":"◌","factory":"▦","store":"▣","mountain":"⌁","trophy":"◇","palette":"◈","house":"⌂","route":"⇢","droplets":"◍","leaf":"❋","landmark":"▤"};return icons[s]||"◉"}
+function renderSignals(){const el=$("#documented-signals");el.innerHTML=db.signals.map(s=>`<article class="signal-card"><span class="signal-date">${esc(s.date)}</span><h3>${esc(s.title)}</h3><strong>${esc(s.value)}</strong><p>${esc(s.context)}</p><small>${esc(s.state)}</small><div class="signal-implication"><b>Qué investigar</b><p>${esc(s.implication)}</p></div><a href="${esc(s.url)}" target="_blank" rel="noopener">Ver fuente ↗</a></article>`).join("")}
+function renderLayers(){const el=$("#map-layer-status");el.innerHTML=db.map_layers.map(x=>`<div class="layer-row"><span><b>${esc(x.name)}</b><small>${esc(x.source)}</small></span><em>${esc(x.status)}</em></div>`).join("")}
+function renderSources(){const el=$("#source-hubs");el.innerHTML=db.source_hubs.map(x=>`<a class="source-hub" href="${esc(x.url)}" target="_blank" rel="noopener"><b>${esc(x.name)}</b><span>${esc(x.role)}</span><i>↗</i></a>`).join("")}
+function load(){fetch("data/observatorio-integral.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw Error("HTTP "+r.status);return r.json()}).then(d=>{db=d;renderSignals();renderLayers();renderSources();render()}).catch(e=>{console.error("SITCHA observatorio:",e);$("#dimension-groups").innerHTML='<div class="panel empty-forecast">No se pudo cargar el catálogo de dimensiones.</div>'})}
+document.addEventListener("click",e=>{const b=e.target.closest("[data-dimension-filter]");if(b){filter=b.dataset.dimensionFilter;document.querySelectorAll("[data-dimension-filter]").forEach(x=>x.classList.toggle("active",x===b));render()}});
+document.addEventListener("input",e=>{if(e.target.id==="dimension-search"){query=e.target.value.trim().toLowerCase();render()}});
+load();
+})();
