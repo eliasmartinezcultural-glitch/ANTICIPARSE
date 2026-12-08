@@ -36,12 +36,18 @@ El repositorio de desarrollo se denomina **ANTICIPARSE**.
 - Diccionario de datos y reglas de calidad.
 - Plantillas CSV vacías para relevamiento.
 - Catálogo de módulos territoriales.
-- Observatorio integral con 21 dimensiones en cinco familias: personas, seguridad, economía, territorio y oportunidades.\n- Diagnóstico ejecutivo de cobertura documental: conteo por estado de evidencia, agenda explícita de dimensiones sin medición local verificada y acceso directo a variables, mejoras y fuentes.\n- Filtros combinados por familia y estado de evidencia para explorar las 21 dimensiones sin confundir evidencia inicial con cobertura completa.
+- Observatorio integral con 21 dimensiones en cinco familias: personas, seguridad, economía, territorio y oportunidades.
+- Diagnóstico ejecutivo de cobertura documental: conteo por estado de evidencia, agenda explícita de dimensiones sin medición local verificada y acceso directo a variables, mejoras y fuentes.
+- Filtros combinados por familia y estado de evidencia para explorar las 21 dimensiones sin confundir evidencia inicial con cobertura completa.
 - Catálogo de variables, señales documentadas, oportunidades de mejora y fuentes iniciales por dimensión.
 - Estado de evidencia visible: evidencia inicial, datos parciales y relevamiento pendiente.
 - Prototipo web estático, sin backend ni recolección de datos personales.
 
-## Nuevo módulo: Laboratorio de escenarios\n\nEl módulo permite registrar señales, asignar una prioridad analítica ordinal (probabilidad estimada × impacto potencial, escala 1–25), distinguir el estado de evidencia y redactar escenarios de continuidad, aceleración y ruptura. El puntaje no es una predicción ni una probabilidad estadística. Los registros se guardan sólo en el navegador local y pueden exportarse a CSV. Ver [metodología del laboratorio](docs/laboratorio-de-escenarios.md).\n\n## Principios
+## Nuevo módulo: Laboratorio de escenarios
+
+El módulo permite registrar señales, asignar una prioridad analítica ordinal (probabilidad estimada × impacto potencial, escala 1–25), distinguir el estado de evidencia y redactar escenarios de continuidad, aceleración y ruptura. El puntaje no es una predicción ni una probabilidad estadística. Los registros se guardan sólo en el navegador local y pueden exportarse a CSV. Ver [metodología del laboratorio](docs/laboratorio-de-escenarios.md).
+
+## Principios
 
 1. Trazabilidad de fuentes y fechas.
 2. Separación entre dato observado, estimación, hipótesis y opinión.
