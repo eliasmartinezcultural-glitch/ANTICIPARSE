@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "title": "Observatorio de medios y señales territoriales",
+    "cutoff_date": "2026-12-07",
+    "refresh_policy": "Curaduría manual; no es un feed en tiempo real.",
+    "method": "Cada nota es una señal documental. El estado del hecho se mantiene separado del tipo de fuente."
+  },
+  "publications": [
+    {
+      "id": "MEDIA-CHANAR-20261205",
+      "date": "2026-12-05",
+      "source": "Chañar Digital",
+      "source_type": "medio_local",
+      "topic": "Comunidad y servicios",
+      "title": "Nueva posta policial en el acceso al balneario municipal",
+      "summary": "El medio local informó la inauguración de un espacio cedido por el Municipio a la Policía para tareas de prevención en el acceso al balneario.",
+      "status": "Publicación periodística local. Verificar alcance operativo, horarios, recursos y resultados antes de evaluar cobertura.",
+      "stage": "señal_periodistica",
+      "url": "https://www.chanardigital.com.ar/",
+      "tags": [
+        "Servicios",
+        "Espacio público"
+      ],
+      "verification": "Consultar nota original y solicitar información operativa al organismo responsable."
+    },
+    {
+      "id": "MEDIA-RIONEGRO-20261201",
+      "date": "2026-12-01",
+      "source": "Diario Río Negro",
+      "source_type": "medio_regional",
+      "topic": "Desarrollo industrial",
+      "title": "San Patricio del Chañar busca convertirse en protagonista de Vaca Muerta",
+      "summary": "Entrevista al intendente sobre un Parque Industrial Verde proyectado de 400 hectáreas, actualización urbanística, apoyo a pymes y convivencia con la producción agrícola.",
+      "status": "Proyecto y declaraciones atribuidas a una entrevista. Las 400 hectáreas no deben tratarse como parque habilitado ni inversión ejecutada; falta documentación urbanística, ambiental, dominial y de infraestructura.",
+      "stage": "propuesta_reportada",
+      "url": "https://www.rionegro.com.ar/politica/gonzalo-nunez-queremos-que-san-patricio-del-chanar-sea-protagonista-y-no-solamente-un-corredor-de-vaca-muerta-4820607/?amp=1",
+      "tags": [
+        "Industria",
+        "Vaca Muerta",
+        "Ordenamiento"
+      ],
+      "verification": "Solicitar expediente, localización parcelaria, zonificación, evaluación ambiental, servicios y cronograma."
+    },
+    {
+      "id": "MEDIA-NQN-20261114-CLOACAS",
+      "date": "2026-11-14",
+      "source": "Neuquén Informa",
+      "source_type": "comunicacion_oficial",
+      "topic": "Saneamiento e infraestructura",
+      "title": "Licitación de cloacas para 347 lotes",
+      "summary": "La Provincia informó una licitación con presupuesto oficial de $1.216.088.116 y plazo previsto de 180 días. La apertura de ofertas fue anunciada para el 16 de diciembre de 2026.",
+      "status": "Al corte del 7/12/2026, la apertura todavía es futura. No es adjudicación, inicio ni finalización de obra. Comprobar acta de apertura y expediente después de la fecha prevista.",
+      "stage": "licitacion_convocada",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/11/14/267315-licitaran-la-red-de-cloacas-para-347-lotes-en-san-patricio-del-chanar",
+      "tags": [
+        "347 lotes",
+        "Licitación",
+        "Servicios"
+      ],
+      "verification": "Revisar acta de apertura del 16/12/2026, adjudicación, contrato, acta de inicio y certificados."
+    },
+    {
+      "id": "MEDIA-NQN-20261009-CDC",
+      "date": "2026-10-09",
+      "source": "Neuquén Informa",
+      "source_type": "comunicacion_oficial",
+      "topic": "Deporte y equipamiento comunitario",
+      "title": "Adjudicación del Centro Deportivo Comunitario",
+      "summary": "La Provincia comunicó la adjudicación por $4.360.200.000 a Blackhall Construcciones SRL, con plazo contractual de 365 días y edificio previsto de 1.500 m².",
+      "status": "Estado informado: adjudicado. El monto y el plazo corresponden al anuncio oficial; verificar contrato, acta de inicio, certificados y avance físico.",
+      "stage": "adjudicada_reportada",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/10/09/265377-provincia-adjudico-la-construccion-de-un-nuevo-centro-deportivo-comunitario-en-san-patricio-del-chanar",
+      "tags": [
+        "Inversión pública",
+        "Deporte",
+        "Obra"
+      ],
+      "verification": "Obtener decreto de adjudicación, contrato, acta de inicio y certificaciones de avance."
+    },
+    {
+      "id": "MEDIA-NQN-20260428-ENERGIA-GAS",
+      "date": "2026-04-28",
+      "source": "Neuquén Informa",
+      "source_type": "comunicacion_oficial",
+      "topic": "Energía y gas",
+      "title": "Financiamiento provincial para energía y gas",
+      "summary": "Se anunciaron aportes reintegrables por $194.540.551,83 para materiales eléctricos en Costa Verde, Picada III, y $395.517.429,34 para la red de gas de 347 lotes.",
+      "status": "Convenios y financiamiento anunciados. No confundir fondos comprometidos con redes terminadas ni conexiones activas.",
+      "stage": "financiamiento_anunciado",
+      "url": "https://www.neuqueninforma.gob.ar/noticias/2026/04/28/256890-la-provincia-financiara-obras-de-energia-y-gas-en-san-patricio-del-chanar",
+      "tags": [
+        "Energía",
+        "Gas",
+        "347 lotes"
+      ],
+      "verification": "Verificar desembolsos, contratación, ejecución física, recepción y cantidad de conexiones activas."
+    }
+  ]
+}
