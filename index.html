@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/styles.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><link rel="stylesheet" href="assets/css/styles.css">
 </head>
 <body>
   <div class="app-shell">
@@ -118,8 +118,18 @@
 
       <section class="page-view" id="view-territorio">
         <div class="detail-head"><div class="eyebrow">LECTURA ESPACIAL</div><h1>Territorio y mapa</h1><p>La dimensión geográfica será el soporte para relacionar barrios, parajes, infraestructura, servicios y actividad productiva.</p></div>
-        <div class="panel map-panel"><div class="map-placeholder"><div class="map-grid"></div><div class="map-crosshair">⌖</div><div class="map-message"><strong>Cartografía en preparación</strong><span>No se incorporó todavía una capa geográfica validada.</span></div></div><div class="map-legend"><span><i class="legend-dot"></i> Capas pendientes de incorporar</span><span>Formato previsto: GeoJSON / GeoPackage</span></div></div>
-        <div class="panel info-panel"><strong>Próximo paso técnico</strong><p>Definir unidades de análisis y límites de referencia con cartografía oficial. No dibujar límites administrativos ni barrios por aproximación visual.</p></div>
+        <div class="territory-map-layout">
+          <article class="panel live-map-panel">
+            <div class="map-toolbar"><div><span class="panel-kicker">CARTOGRAFÍA ABIERTA · OPENSTREETMAP</span><h3>San Patricio del Chañar y entorno</h3><p>Mapa navegable con cartografía real. El marcador identifica una referencia aproximada de la localidad, no un límite administrativo.</p></div><a href="https://www.openstreetmap.org/#map=12/-38.625/-68.30" target="_blank" rel="noopener">Abrir mapa completo ↗</a></div>
+            <div id="sitcha-real-map" class="real-map" role="application" aria-label="Mapa interactivo de San Patricio del Chañar"></div>
+            <div class="map-legend"><span><i class="legend-dot"></i> Referencia aproximada de la localidad</span><span>Base cartográfica © OpenStreetMap contributors</span></div>
+          </article>
+          <aside class="panel map-context-panel"><span class="panel-kicker">LECTURA GEOGRÁFICA</span><h3>Qué permite ver esta primera capa</h3><ul><li>Relación espacial de la localidad con rutas y entorno regional.</li><li>Orientación para futuras capas productivas, urbanas y ambientales.</li><li>Contexto geográfico para revisar anuncios de obras e inversiones.</li></ul><div class="map-warning"><strong>Límite actual</strong><p>No se incorporan parcelas, barrios, redes de servicios ni áreas protegidas sin geometría oficial y metadatos verificables.</p></div></aside>
+        </div>
+        <div class="section-heading report-heading"><div><div class="eyebrow">OBSERVATORIO DE INFORMACIÓN</div><h2>Qué está pasando: medios y fuentes</h2></div><span class="section-note">Publicaciones seleccionadas · corte 7/12/2026.</span></div>
+        <div class="media-toolbar"><p>Noticias y documentos se clasifican por tema, fecha, tipo de fuente y estado del hecho. La selección es editorial, no un monitoreo automático ni una muestra exhaustiva.</p><button id="media-refresh" class="text-button" type="button">Actualizar vista ↻</button></div>
+        <div id="sitcha-media-feed" class="media-feed"><article class="panel empty-forecast">Cargando publicaciones documentadas…</article></div>
+        <div class="panel info-panel"><strong>Protocolo de verificación</strong><p>Una publicación periodística sirve para detectar señales. Para confirmar obras, montos y estados se priorizan licitaciones, decretos, presupuestos y organismos responsables. Los anuncios no se contabilizan como obras terminadas.</p></div>
       </section>
 
       <section class="page-view" id="view-datos">
@@ -275,7 +285,7 @@
       </section>
     </main>
   </div>
-  <script src="assets/js/app.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script><script src="assets/js/app.js"></script><script src="assets/js/cartografia-medios.js"></script>
   <script src="assets/js/anticipacion.js"></script>
   <script src="assets/js/laboratorio.js"></script>
   <script src="assets/js/escenarios.js"></script>
